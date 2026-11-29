@@ -2446,3 +2446,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-11-27 | MU | BUY | $646.95 | N/A | 7/10 | Active | - | Why: Memory cycle recovery + AI server demand creates perfect setup. DRAM spot p |
 | 2026-11-27 | EEM | BUY | $44.20 | N/A | 7/10 | Active | - | Why: Extreme valuation gap vs S&P (P/E 12x vs 21x) with dollar peaking. South Ko |
 | 2026-11-28 | TICKER | BUY | $312.34 | $22.00 | 9/10 | Active | - | Why: Deep‑research (depth 6/7) shows AVGO is trading at a slight discount to its |
+| 2026-11-29 | PLTR | BUY | $172.17 | N/A | 9/10 | Active | - | Why: You are 8x over-sized on a 10/10-conviction idea. Even if PLTR is a generat |
+| 2026-11-29 | HIMS | BUY | $15.00 | N/A | 7/10 | Active | - | Why: -63.6% is not "a dip," it's the market repricing the entire business model. |
+| 2026-11-29 | AVGO | BUY | N/A | N/A | 8/10 | Active | - | Why: You want AI exposure that *isn't* NVDA/PLTR again. Broadcom is the second e |
+| 2026-11-29 | GLD | BUY | N/A | N/A | 6/10 | Active | - | Why: Your book is ~90% correlated to one AI/growth factor. You have zero assets  |
+| 2026-11-29 | EWY | BUY | N/A | N/A | 7/10 | Active | - | Why: MU just ran to $646 (+70%) on the memory supercycle — and Korea's Samsung + |
