@@ -2451,3 +2451,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-11-29 | AVGO | BUY | N/A | N/A | 8/10 | Active | - | Why: You want AI exposure that *isn't* NVDA/PLTR again. Broadcom is the second e |
 | 2026-11-29 | GLD | BUY | N/A | N/A | 6/10 | Active | - | Why: Your book is ~90% correlated to one AI/growth factor. You have zero assets  |
 | 2026-11-29 | EWY | BUY | N/A | N/A | 7/10 | Active | - | Why: MU just ran to $646 (+70%) on the memory supercycle — and Korea's Samsung + |
+| 2026-11-29 | PLTR | BUY | $172.17 | N/A | 8/10 | Active | - | Why: Palantir has been a massive winner (+174.7%) but now represents dangerous c |
+| 2026-11-29 | MU | BUY | $646.95 | N/A | 7/10 | Active | - | Why: Micron earnings in 18 days (12/17) with DRAM/NAND pricing rising. Your posi |
+| 2026-11-29 | AVGO | BUY | $312.34 | N/A | 8/10 | Active | - | Why: Broadcom dominates AI networking chips (Tomahawk 5) and is acquiring VMWare |
