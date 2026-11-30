@@ -2460,3 +2460,7 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-11-30 | CRDO | BUY | N/A | N/A | 7/10 | Active | - | Why: Credo sells Active Electrical Cables (AECs) — the connectivity layer that A |
 | 2026-11-30 | GLD | BUY | $332.15 | N/A | 7/10 | Active | - | Why: Your portfolio has one dominant risk factor: US AI-sentiment. Gold is the c |
 | 2026-11-30 | MU | BUY | $690.46 | $22.00 | 7/10 | Active | - | Why: Micron is your HBM (high-bandwidth memory) play — the memory bottleneck in  |
+| 2026-11-30 | PLTR | BUY | $168.39 | N/A | 8/10 | Active | - | Why: Palantir has been your best performer (+168.7%) but now represents dangerou |
+| 2026-11-30 | MU | BUY | $690.46 | N/A | 7/10 | Active | - | Why: Micron is your third-largest holding (+82.2%) with strong DRAM pricing powe |
+| 2026-11-30 | EIDO | BUY | $35.20 | N/A | 7/10 | Active | - | Why: Indonesia is the new China - young population, nickel/EV supply chain domin |
+| 2026-11-30 | AVGO | BUY | $1250.00 | N/A | 8/10 | Active | - | Why: Broadcom is the "picks and shovels" AI play with custom ASICs, networking g |
