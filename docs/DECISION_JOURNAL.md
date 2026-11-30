@@ -2454,3 +2454,4 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-11-29 | PLTR | BUY | $172.17 | N/A | 8/10 | Active | - | Why: Palantir has been a massive winner (+174.7%) but now represents dangerous c |
 | 2026-11-29 | MU | BUY | $646.95 | N/A | 7/10 | Active | - | Why: Micron earnings in 18 days (12/17) with DRAM/NAND pricing rising. Your posi |
 | 2026-11-29 | AVGO | BUY | $312.34 | N/A | 8/10 | Active | - | Why: Broadcom dominates AI networking chips (Tomahawk 5) and is acquiring VMWare |
+| 2026-11-30 | MU | BUY | $646.95 | N/A | 7/10 | Active | - | Why: Micron benefits from AI-driven memory demand surge, trading at just 12x for |
