@@ -2455,3 +2455,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-11-29 | MU | BUY | $646.95 | N/A | 7/10 | Active | - | Why: Micron earnings in 18 days (12/17) with DRAM/NAND pricing rising. Your posi |
 | 2026-11-29 | AVGO | BUY | $312.34 | N/A | 8/10 | Active | - | Why: Broadcom dominates AI networking chips (Tomahawk 5) and is acquiring VMWare |
 | 2026-11-30 | MU | BUY | $646.95 | N/A | 7/10 | Active | - | Why: Micron benefits from AI-driven memory demand surge, trading at just 12x for |
+| 2026-11-30 | PLTR | BUY | $168.39 | $32.00 | 9/10 | Active | - | Why: A 45% single-name position isn't conviction, it's fragility. You're +168.7% |
+| 2026-11-30 | AVGO | BUY | $312.34 | N/A | 8/10 | Active | - | Why: Broadcom is the "picks-and-shovels" way to own custom AI silicon (XPUs for  |
+| 2026-11-30 | CRDO | BUY | N/A | N/A | 7/10 | Active | - | Why: Credo sells Active Electrical Cables (AECs) — the connectivity layer that A |
+| 2026-11-30 | GLD | BUY | $332.15 | N/A | 7/10 | Active | - | Why: Your portfolio has one dominant risk factor: US AI-sentiment. Gold is the c |
+| 2026-11-30 | MU | BUY | $690.46 | $22.00 | 7/10 | Active | - | Why: Micron is your HBM (high-bandwidth memory) play — the memory bottleneck in  |
