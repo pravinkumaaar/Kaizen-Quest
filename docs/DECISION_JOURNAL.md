@@ -2464,3 +2464,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-11-30 | MU | BUY | $690.46 | N/A | 7/10 | Active | - | Why: Micron is your third-largest holding (+82.2%) with strong DRAM pricing powe |
 | 2026-11-30 | EIDO | BUY | $35.20 | N/A | 7/10 | Active | - | Why: Indonesia is the new China - young population, nickel/EV supply chain domin |
 | 2026-11-30 | AVGO | BUY | $1250.00 | N/A | 8/10 | Active | - | Why: Broadcom is the "picks and shovels" AI play with custom ASICs, networking g |
+| 2026-12-01 | NET | BUY | $408.90 | N/A | 8/10 | Active | - | Why: Cloudflare’s position as a leader in cybersecurity and content delivery net |
+| 2026-12-01 | MU | BUY | $690.46 | N/A | 8/10 | Active | - | Why: Micron stands to benefit from the recovery in memory chip pricing and incre |
+| 2026-12-01 | AVGO | BUY | $324.30 | N/A | 7/10 | Active | - | Why: Broadcom’s diversified portfolio in semiconductors and infrastructure softw |
+| 2026-12-01 | PLTR | BUY | $168.39 | N/A | 7/10 | Active | - | Why: Palantir’s AI-powered data analytics platform is gaining traction in both g |
+| 2026-12-01 | VRT | BUY | $187.74 | N/A | 7/10 | Active | - | Why: Vertex’s tax automation software is benefiting from increasing regulatory c |

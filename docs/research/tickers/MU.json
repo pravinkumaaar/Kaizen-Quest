@@ -1,29 +1,29 @@
 {
   "ticker": "MU",
   "first_researched": "2026-05-22T13:53:52.517248",
-  "last_researched": "2026-11-30T21:14:48.699085",
-  "research_count": 321,
+  "last_researched": "2026-12-01T10:40:07.217447",
+  "research_count": 322,
   "research_depth_score": 6,
   "last_research_type": "moderate",
-  "last_price": 646.95,
+  "last_price": 690.46,
   "catalysts": [
     {
       "catalyst": "Analyst estimates available",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-11-30T21:14:48.699085"
+      "last_verified": "2026-12-01T10:40:07.217447"
     },
     {
       "catalyst": "Earnings history tracked",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-11-30T21:14:48.699085"
+      "last_verified": "2026-12-01T10:40:07.217447"
     },
     {
       "catalyst": "Sector performance analyzed",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-11-30T21:14:48.699085"
+      "last_verified": "2026-12-01T10:40:07.217447"
     }
   ],
   "facts": [
@@ -1241,47 +1241,56 @@
       "first_verified": "2026-11-30T21:13:06.706563",
       "last_verified": "2026-11-30T21:14:48.699085",
       "verification_count": 1
+    },
+    {
+      "claim": "MU trading at $690.46 (+6.73%)",
+      "type": "price",
+      "initial_confidence": 0.95,
+      "source": "polygon",
+      "first_verified": "2026-12-01T10:38:47.274828",
+      "last_verified": "2026-12-01T10:40:07.217447",
+      "verification_count": 1
     }
   ],
   "thesis_history": [],
   "risks": [],
   "competitive_position": {
     "ticker": "MU",
-    "timestamp": "2026-11-30 21:14:17",
+    "timestamp": "2026-12-01 10:39:39",
     "methodology": "Competitive landscape mapping with moat assessment",
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "data_sources_used": [
-    "insider_trades_contrarian",
-    "industry_pe",
-    "treasury_rates",
-    "comps_analysis",
-    "insider_trades",
-    "balance_sheet",
+    "institutional",
+    "esg",
+    "price_target",
+    "insider_sentiment",
+    "technical_indicators",
+    "financial_ratios",
+    "earnings_momentum",
+    "valuation_multiples",
+    "supply_chain",
     "sector_rotation",
     "recommendation_trends",
-    "sector_performance",
-    "cashflow",
-    "esg",
-    "negative_news",
-    "congressional",
-    "dcf",
-    "earnings_history",
-    "aggregate_indicators",
-    "institutional",
-    "insider_sentiment",
-    "market_sentiment",
     "competitive_landscape",
-    "income_statement",
-    "valuation_multiples",
-    "risk_assessment",
-    "price_target",
-    "earnings_momentum",
+    "dcf",
     "analyst_estimates",
-    "financial_ratios",
-    "technical_indicators",
-    "supply_chain",
-    "macro_rotation"
+    "macro_rotation",
+    "cashflow",
+    "congressional",
+    "income_statement",
+    "balance_sheet",
+    "sector_performance",
+    "comps_analysis",
+    "insider_trades",
+    "industry_pe",
+    "treasury_rates",
+    "aggregate_indicators",
+    "market_sentiment",
+    "risk_assessment",
+    "insider_trades_contrarian",
+    "earnings_history",
+    "negative_news"
   ],
   "research_gaps": [],
   "contrarian_signals": []
