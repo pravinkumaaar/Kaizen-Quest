@@ -2469,3 +2469,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-01 | AVGO | BUY | $324.30 | N/A | 7/10 | Active | - | Why: Broadcom’s diversified portfolio in semiconductors and infrastructure softw |
 | 2026-12-01 | PLTR | BUY | $168.39 | N/A | 7/10 | Active | - | Why: Palantir’s AI-powered data analytics platform is gaining traction in both g |
 | 2026-12-01 | VRT | BUY | $187.74 | N/A | 7/10 | Active | - | Why: Vertex’s tax automation software is benefiting from increasing regulatory c |
+| 2026-12-02 | PLTR | BUY | $180.55 | $20.00 | 10/10 | Active | - | Why: PLTR at 41.6% of portfolio is catastrophic concentration risk. No single po |
+| 2026-12-02 | AVGO | BUY | $341.86 | $420.00 | 8/10 | Active | - | Why: Broadcom is the *picks-and-shovels* winner of AI infrastructure — custom AS |
+| 2026-12-02 | CRDO | BUY | N/A | $70.00 | 7/10 | Active | - | Why: Credo is the *only* pure-play on high-speed SerDes/DSP chips for AI cluster |
+| 2026-12-02 | GLD | BUY | N/A | $300.00 | 9/10 | Active | - | Why: Portfolio has 0% commodity/precious metals exposure. With $35T US debt, fis |
+| 2026-12-02 | SMCI | BUY | $25.62 | $15.00 | 9/10 | Active | - | Why: Accounting irregularities, auditor resignation (EY), delayed 10-K, DOJ prob |
