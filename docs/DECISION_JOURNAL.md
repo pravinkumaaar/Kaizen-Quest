@@ -2474,3 +2474,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-02 | CRDO | BUY | N/A | $70.00 | 7/10 | Active | - | Why: Credo is the *only* pure-play on high-speed SerDes/DSP chips for AI cluster |
 | 2026-12-02 | GLD | BUY | N/A | $300.00 | 9/10 | Active | - | Why: Portfolio has 0% commodity/precious metals exposure. With $35T US debt, fis |
 | 2026-12-02 | SMCI | BUY | $25.62 | $15.00 | 9/10 | Active | - | Why: Accounting irregularities, auditor resignation (EY), delayed 10-K, DOJ prob |
+| 2026-12-03 | PLTR | BUY | $183.84 | N/A | 8/10 | Active | - | Why: Extreme concentration risk. The thesis remains strong, but the position siz |
+| 2026-12-03 | FCX | BUY | N/A | N/A | 7/10 | Active | - | Why: You own the "brains" (NVDA) and the "memory" (MU). You own none of the "cop |
+| 2026-12-03 | INDA | BUY | N/A | N/A | 8/10 | Active | - | Why: To reduce US concentration, you need a high-growth alternative. India is th |
