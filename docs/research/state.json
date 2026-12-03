@@ -1,10 +1,10 @@
 {
-  "total_runs": 1192,
-  "last_run": "2026-12-03T11:10:37.222375",
+  "total_runs": 1193,
+  "last_run": "2026-12-03T15:03:25.394508",
   "last_run_tickers": [
-    "AVGO",
-    "NVDA",
-    "MU"
+    "SOFI",
+    "PLTR",
+    "TEM"
   ],
   "research_queue": [],
   "global_facts": {}

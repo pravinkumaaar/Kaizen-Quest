@@ -2477,3 +2477,5 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-03 | PLTR | BUY | $183.84 | N/A | 8/10 | Active | - | Why: Extreme concentration risk. The thesis remains strong, but the position siz |
 | 2026-12-03 | FCX | BUY | N/A | N/A | 7/10 | Active | - | Why: You own the "brains" (NVDA) and the "memory" (MU). You own none of the "cop |
 | 2026-12-03 | INDA | BUY | N/A | N/A | 8/10 | Active | - | Why: To reduce US concentration, you need a high-growth alternative. India is th |
+| 2026-12-03 | MU | BUY | $743.53 | N/A | 8/10 | Active | - | Why: Memory chip pricing recovery + AI-driven demand surge. MU is the only pure- |
+| 2026-12-03 | CIEN | BUY | $47.25 | N/A | 7/10 | Active | - | Why: Optical networking demand surging from AI data center buildouts. Trading at |

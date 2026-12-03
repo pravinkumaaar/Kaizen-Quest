@@ -1,29 +1,29 @@
 {
   "ticker": "TEM",
   "first_researched": "2026-05-22T14:47:56.790842",
-  "last_researched": "2026-12-02T10:38:38.204693",
-  "research_count": 315,
+  "last_researched": "2026-12-03T15:03:25.393220",
+  "research_count": 316,
   "research_depth_score": 6,
   "last_research_type": "moderate",
-  "last_price": 61.83,
+  "last_price": 63.14,
   "catalysts": [
     {
       "catalyst": "Analyst estimates available",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-02T10:38:38.204693"
+      "last_verified": "2026-12-03T15:03:25.393220"
     },
     {
       "catalyst": "Earnings history tracked",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-02T10:38:38.204693"
+      "last_verified": "2026-12-03T15:03:25.393220"
     },
     {
       "catalyst": "Sector performance analyzed",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-02T10:38:38.204693"
+      "last_verified": "2026-12-03T15:03:25.393220"
     }
   ],
   "facts": [
@@ -1070,47 +1070,56 @@
       "first_verified": "2026-12-02T10:36:57.640083",
       "last_verified": "2026-12-02T10:38:38.204693",
       "verification_count": 1
+    },
+    {
+      "claim": "TEM trading at $63.14 (+2.12%)",
+      "type": "price",
+      "initial_confidence": 0.95,
+      "source": "polygon",
+      "first_verified": "2026-12-03T15:00:54.413887",
+      "last_verified": "2026-12-03T15:03:25.393220",
+      "verification_count": 1
     }
   ],
   "thesis_history": [],
   "risks": [],
   "competitive_position": {
     "ticker": "TEM",
-    "timestamp": "2026-12-02 10:38:13",
+    "timestamp": "2026-12-03 15:02:52",
     "methodology": "Competitive landscape mapping with moat assessment",
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "data_sources_used": [
-    "recommendation_trends",
     "supply_chain",
-    "balance_sheet",
     "dcf",
+    "industry_pe",
+    "balance_sheet",
+    "competitive_landscape",
+    "insider_trades",
+    "sector_performance",
+    "recommendation_trends",
+    "esg",
+    "insider_trades_contrarian",
+    "risk_assessment",
+    "financial_ratios",
+    "earnings_momentum",
+    "price_target",
     "valuation_multiples",
+    "negative_news",
+    "treasury_rates",
+    "institutional",
     "macro_rotation",
+    "earnings_history",
+    "comps_analysis",
+    "congressional",
+    "cashflow",
     "aggregate_indicators",
+    "technical_indicators",
+    "market_sentiment",
     "insider_sentiment",
     "income_statement",
-    "cashflow",
-    "comps_analysis",
-    "treasury_rates",
-    "industry_pe",
-    "competitive_landscape",
-    "negative_news",
-    "earnings_momentum",
-    "institutional",
-    "insider_trades",
-    "earnings_history",
-    "insider_trades_contrarian",
-    "sector_performance",
-    "congressional",
-    "risk_assessment",
     "sector_rotation",
-    "technical_indicators",
-    "esg",
-    "price_target",
-    "analyst_estimates",
-    "market_sentiment",
-    "financial_ratios"
+    "analyst_estimates"
   ],
   "research_gaps": [],
   "contrarian_signals": []
