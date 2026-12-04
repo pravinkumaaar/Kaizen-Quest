@@ -2481,3 +2481,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-03 | CIEN | BUY | $47.25 | N/A | 7/10 | Active | - | Why: Optical networking demand surging from AI data center buildouts. Trading at |
 | 2026-12-04 | VRT | BUY | $191.10 | N/A | 7/10 | Active | - | Why: Vertiv provides critical power/cooling for data centers (AI boom beneficiar |
 | 2026-12-04 | MU | BUY | $725.05 | N/A | 7/10 | Active | - | Why: Micron is a cyclical play on memory pricing recovery with AI tailwinds. |
+| 2026-12-04 | PLTR | BUY | $179.18 | N/A | 9/10 | Active | - | Why: Palantir has been your best performer (+185.9%) but now represents 46.3% of |
+| 2026-12-04 | AVGO | BUY | $1025.67 | N/A | 8/10 | Active | - | Why: Broadcom is the "picks and shovels" AI beneficiary with 60% of AI chips usi |
+| 2026-12-04 | EWW | BUY | $57.89 | N/A | 7/10 | Active | - | Why: iShares Mexico ETF is undervalued at 12x P/E while benefiting from nearshor |
