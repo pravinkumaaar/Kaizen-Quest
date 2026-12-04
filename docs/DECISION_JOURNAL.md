@@ -2479,3 +2479,5 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-03 | INDA | BUY | N/A | N/A | 8/10 | Active | - | Why: To reduce US concentration, you need a high-growth alternative. India is th |
 | 2026-12-03 | MU | BUY | $743.53 | N/A | 8/10 | Active | - | Why: Memory chip pricing recovery + AI-driven demand surge. MU is the only pure- |
 | 2026-12-03 | CIEN | BUY | $47.25 | N/A | 7/10 | Active | - | Why: Optical networking demand surging from AI data center buildouts. Trading at |
+| 2026-12-04 | VRT | BUY | $191.10 | N/A | 7/10 | Active | - | Why: Vertiv provides critical power/cooling for data centers (AI boom beneficiar |
+| 2026-12-04 | MU | BUY | $725.05 | N/A | 7/10 | Active | - | Why: Micron is a cyclical play on memory pricing recovery with AI tailwinds. |
