@@ -1,29 +1,29 @@
 {
   "ticker": "PLTR",
   "first_researched": "2026-05-22T14:46:45.684070",
-  "last_researched": "2026-12-03T15:01:52.320730",
-  "research_count": 317,
+  "last_researched": "2026-12-04T09:04:57.873816",
+  "research_count": 318,
   "research_depth_score": 6,
   "last_research_type": "moderate",
-  "last_price": 183.84,
+  "last_price": 181.77,
   "catalysts": [
     {
       "catalyst": "Analyst estimates available",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-03T15:01:52.320730"
+      "last_verified": "2026-12-04T09:04:57.873816"
     },
     {
       "catalyst": "Earnings history tracked",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-03T15:01:52.320730"
+      "last_verified": "2026-12-04T09:04:57.873816"
     },
     {
       "catalyst": "Sector performance analyzed",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-03T15:01:52.320730"
+      "last_verified": "2026-12-04T09:04:57.873816"
     }
   ],
   "facts": [
@@ -1232,47 +1232,56 @@
       "first_verified": "2026-12-03T15:00:54.413887",
       "last_verified": "2026-12-03T15:01:52.320730",
       "verification_count": 1
+    },
+    {
+      "claim": "PLTR trading at $181.77 (-1.13%)",
+      "type": "price",
+      "initial_confidence": 0.95,
+      "source": "polygon",
+      "first_verified": "2026-12-04T09:03:57.881470",
+      "last_verified": "2026-12-04T09:04:57.873816",
+      "verification_count": 1
     }
   ],
   "thesis_history": [],
   "risks": [],
   "competitive_position": {
     "ticker": "PLTR",
-    "timestamp": "2026-12-03 15:01:08",
+    "timestamp": "2026-12-04 09:04:12",
     "methodology": "Competitive landscape mapping with moat assessment",
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "data_sources_used": [
-    "supply_chain",
-    "dcf",
-    "industry_pe",
-    "balance_sheet",
-    "competitive_landscape",
-    "insider_trades",
-    "sector_performance",
-    "recommendation_trends",
-    "esg",
-    "insider_trades_contrarian",
-    "risk_assessment",
-    "financial_ratios",
-    "earnings_momentum",
-    "price_target",
-    "valuation_multiples",
-    "negative_news",
-    "treasury_rates",
-    "institutional",
-    "macro_rotation",
-    "earnings_history",
-    "comps_analysis",
-    "congressional",
     "cashflow",
-    "aggregate_indicators",
+    "price_target",
+    "industry_pe",
+    "recommendation_trends",
+    "valuation_multiples",
+    "sector_performance",
+    "risk_assessment",
     "technical_indicators",
-    "market_sentiment",
+    "treasury_rates",
+    "dcf",
+    "competitive_landscape",
+    "negative_news",
     "insider_sentiment",
-    "income_statement",
+    "financial_ratios",
+    "market_sentiment",
     "sector_rotation",
-    "analyst_estimates"
+    "institutional",
+    "analyst_estimates",
+    "supply_chain",
+    "earnings_momentum",
+    "congressional",
+    "income_statement",
+    "esg",
+    "insider_trades",
+    "comps_analysis",
+    "insider_trades_contrarian",
+    "balance_sheet",
+    "aggregate_indicators",
+    "macro_rotation",
+    "earnings_history"
   ],
   "research_gaps": [],
   "contrarian_signals": []

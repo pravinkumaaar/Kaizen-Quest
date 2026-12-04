@@ -1,8 +1,6 @@
 ...[older entries archived in HISTORY/]
 
-tric shows 0%, the unrealized losses are heavily weighted – VRT at $348.38 is down 43.91% (≈$153k loss) and NVDA down 25.79% (≈$53k loss), signalling that a few positions dominate risk.  
-
-- **Stop‑loss / hedge gaps:** No trailing stop or hedge is active on VRT; a 15% trailing stop would have capped the loss to ≈$65k, and an alert for >30% unrealized loss has never fired, leaving the portfolio unprotected.  
+o unprotected.  
 
 - **Missed opportunity set:** The recommendation universe was limited to the 7 existing holdings; external high‑conviction ideas such as MSFT (8/10 conviction, recent AI catalyst) and AMD (7/10, earnings beat) were not evaluated, potentially adding 5‑7% portfolio upside.  
 
@@ -131,3 +129,7 @@ These concrete, data‑driven adjustments should tighten conviction calibration,
 - **Process Improvements – Options Data Integrity** – Integrate a **real‑time options chain validator** that checks for missing strikes, stale implied volatility, and correct expiration dates before generating LEAP recommendations; this will eliminate the “broken options data” complaint and improve the credibility of leveraged ideas.  
 
 These concrete, data‑driven adjustments will tighten conviction calibration, improve risk management, increase cash efficiency, and ensure the next run delivers a **high‑quality, learning‑rich report** that truly reflects the portfolio’s current state.
+
+## Run: 2026-12-04 03:54:45 ET
+- The 8/10 conviction picks show mixed results: **PLTR** $139.47 (57 shares) +26.95% vs $177.06, **TEM** $50.22 (99 shares) +23.44% vs $61.99, **SOFI** $14.62 (523 shares) -10.01% vs $13.16, and **VRT** $348.38 (28 shares) -44.60% vs $193.00 – indicating that high conviction does not guarantee positive outcomes and calibration is off.  
+- **Cash is 52 % ($49,6
