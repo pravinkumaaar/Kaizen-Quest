@@ -2484,3 +2484,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-04 | PLTR | BUY | $179.18 | N/A | 9/10 | Active | - | Why: Palantir has been your best performer (+185.9%) but now represents 46.3% of |
 | 2026-12-04 | AVGO | BUY | $1025.67 | N/A | 8/10 | Active | - | Why: Broadcom is the "picks and shovels" AI beneficiary with 60% of AI chips usi |
 | 2026-12-04 | EWW | BUY | $57.89 | N/A | 7/10 | Active | - | Why: iShares Mexico ETF is undervalued at 12x P/E while benefiting from nearshor |
+| 2026-12-05 | PLTR | BUY | $177.92 | N/A | 8/10 | Active | - | Why: Palantir Technologies (PLTR) represents 42.9% of the portfolio with +183.9% |
+| 2026-12-05 | MU | BUY | $761.10 | N/A | 7/10 | Active | - | Why: Micron Technology (MU) has strong earnings momentum and is trading at a rea |
+| 2026-12-05 | GLDM | BUY | $41.50 | N/A | 7/10 | Active | - | Why: The SPDR Gold MiniShares ETF (GLDM) provides exposure to gold as a hedge ag |
+| 2026-12-05 | AVGO | BUY | $344.08 | N/A | 7/10 | Active | - | Why: Broadcom (AVGO) is a semiconductor leader with strong AI exposure. Its rece |
+| 2026-12-05 | CASH | BUY | N/A | N/A | 6/10 | Active | - | Why: With mixed market signals and high concentration risk, holding cash provide |
