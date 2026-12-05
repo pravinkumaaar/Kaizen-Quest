@@ -2489,3 +2489,5 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-05 | GLDM | BUY | $41.50 | N/A | 7/10 | Active | - | Why: The SPDR Gold MiniShares ETF (GLDM) provides exposure to gold as a hedge ag |
 | 2026-12-05 | AVGO | BUY | $344.08 | N/A | 7/10 | Active | - | Why: Broadcom (AVGO) is a semiconductor leader with strong AI exposure. Its rece |
 | 2026-12-05 | CASH | BUY | N/A | N/A | 6/10 | Active | - | Why: With mixed market signals and high concentration risk, holding cash provide |
+| 2026-12-05 | SNPS | BUY | $525.00 | $650.00 | 8/10 | Active | - | Why: Synopsys is the world's leading electronic design automation (EDA) software |
+| 2026-12-05 | ACN | BUY | $382.00 | $475.00 | 7/10 | Active | - | Why: Accenture is the world's largest consulting firm by revenue, uniquely posit |
