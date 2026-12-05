@@ -2491,3 +2491,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-05 | CASH | BUY | N/A | N/A | 6/10 | Active | - | Why: With mixed market signals and high concentration risk, holding cash provide |
 | 2026-12-05 | SNPS | BUY | $525.00 | $650.00 | 8/10 | Active | - | Why: Synopsys is the world's leading electronic design automation (EDA) software |
 | 2026-12-05 | ACN | BUY | $382.00 | $475.00 | 7/10 | Active | - | Why: Accenture is the world's largest consulting firm by revenue, uniquely posit |
+| 2026-12-05 | NBIS | BUY | $101.65 | N/A | 7/10 | Active | - | Why: NBIS represents 5.3% of the portfolio with a 90.5% unrealized gain. The sto |
+| 2026-12-05 | EEM | BUY | $44.50 | N/A | 8/10 | Active | - | Why: Global rotation signals suggest emerging markets may outperform US equities |
+| 2026-12-05 | FCX | BUY | $43.20 | N/A | 8/10 | Active | - | Why: FCX offers exposure to copper and gold, benefiting from inflationary pressu |
+| 2026-12-05 | PLTR | BUY | $177.92 | N/A | 9/10 | Active | - | Why: PLTR is the largest holding at 45.5% of the portfolio with a 183.9% unreali |
+| 2026-12-05 | GLD | BUY | $180.50 | N/A | 7/10 | Active | - | Why: Gold serves as a hedge against inflation and market volatility. With macroe |

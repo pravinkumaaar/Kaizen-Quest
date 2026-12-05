@@ -1,29 +1,29 @@
 {
   "ticker": "VRT",
   "first_researched": "2026-05-22T16:39:38.400829",
-  "last_researched": "2026-12-04T17:52:26.935971",
-  "research_count": 271,
+  "last_researched": "2026-12-05T06:05:28.660464",
+  "research_count": 272,
   "research_depth_score": 6,
   "last_research_type": "moderate",
-  "last_price": 205.54,
+  "last_price": 191.54,
   "catalysts": [
     {
       "catalyst": "Analyst estimates available",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-04T17:52:26.935971"
+      "last_verified": "2026-12-05T06:05:28.660464"
     },
     {
       "catalyst": "Earnings history tracked",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-04T17:52:26.935971"
+      "last_verified": "2026-12-05T06:05:28.660464"
     },
     {
       "catalyst": "Sector performance analyzed",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-04T17:52:26.935971"
+      "last_verified": "2026-12-05T06:05:28.660464"
     }
   ],
   "facts": [
@@ -1196,47 +1196,56 @@
       "first_verified": "2026-12-04T17:51:37.688163",
       "last_verified": "2026-12-04T17:52:26.935971",
       "verification_count": 1
+    },
+    {
+      "claim": "VRT trading at $191.54 (-6.81%)",
+      "type": "price",
+      "initial_confidence": 0.95,
+      "source": "polygon",
+      "first_verified": "2026-12-05T06:04:38.551189",
+      "last_verified": "2026-12-05T06:05:28.660464",
+      "verification_count": 1
     }
   ],
   "thesis_history": [],
   "risks": [],
   "competitive_position": {
     "ticker": "VRT",
-    "timestamp": "2026-12-04 17:51:50",
+    "timestamp": "2026-12-05 06:04:51",
     "methodology": "Competitive landscape mapping with moat assessment",
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "data_sources_used": [
-    "industry_pe",
-    "congressional",
     "treasury_rates",
-    "insider_sentiment",
-    "esg",
-    "sector_performance",
-    "comps_analysis",
-    "insider_trades_contrarian",
-    "recommendation_trends",
-    "dcf",
-    "balance_sheet",
-    "income_statement",
-    "supply_chain",
-    "price_target",
-    "analyst_estimates",
+    "congressional",
     "technical_indicators",
-    "risk_assessment",
-    "macro_rotation",
-    "earnings_history",
-    "competitive_landscape",
-    "institutional",
-    "sector_rotation",
-    "valuation_multiples",
-    "market_sentiment",
-    "earnings_momentum",
+    "insider_sentiment",
+    "aggregate_indicators",
     "financial_ratios",
     "negative_news",
-    "insider_trades",
+    "earnings_history",
+    "comps_analysis",
+    "earnings_momentum",
+    "recommendation_trends",
+    "analyst_estimates",
     "cashflow",
-    "aggregate_indicators"
+    "industry_pe",
+    "competitive_landscape",
+    "institutional",
+    "supply_chain",
+    "income_statement",
+    "sector_rotation",
+    "macro_rotation",
+    "esg",
+    "risk_assessment",
+    "valuation_multiples",
+    "balance_sheet",
+    "market_sentiment",
+    "dcf",
+    "price_target",
+    "insider_trades_contrarian",
+    "sector_performance",
+    "insider_trades"
   ],
   "research_gaps": [],
   "contrarian_signals": []
