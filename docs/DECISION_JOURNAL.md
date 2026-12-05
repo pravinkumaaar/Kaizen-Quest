@@ -2496,3 +2496,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-05 | FCX | BUY | $43.20 | N/A | 8/10 | Active | - | Why: FCX offers exposure to copper and gold, benefiting from inflationary pressu |
 | 2026-12-05 | PLTR | BUY | $177.92 | N/A | 9/10 | Active | - | Why: PLTR is the largest holding at 45.5% of the portfolio with a 183.9% unreali |
 | 2026-12-05 | GLD | BUY | $180.50 | N/A | 7/10 | Active | - | Why: Gold serves as a hedge against inflation and market volatility. With macroe |
+| 2026-12-05 | COP | BUY | N/A | N/A | 8/10 | Active | - | THESIS: ConocoPhillips is undervalued relative to rising oil prices and its stro |
+| 2026-12-05 | SNOW | BUY | N/A | N/A | 7/10 | Active | - | THESIS: Snowflake’s accelerating ARR growth, ultra‑high net‑revenue retention, a |
+| 2026-12-05 | FCX | BUY | N/A | N/A | 7/10 | Active | - | THESIS: Copper demand is set to surge from EV and renewable‑energy build‑out; FC |
