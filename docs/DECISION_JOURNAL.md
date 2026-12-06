@@ -2507,3 +2507,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-06 | PLTR | BUY | $177.92 | N/A | 8/10 | Active | - | Why: Palantir remains your largest position at 46.4% with 183.9% unrealized gain |
 | 2026-12-06 | AVGO | BUY | $1425.00 | N/A | 7/10 | Active | - | Why: Broadcom reports earnings 12/9 - dominant position in AI chips (with VMWare |
 | 2026-12-06 | EWW | BUY | $58.20 | N/A | 7/10 | Active | - | Why: iShares Mexico ETF undervalued at 12x P/E vs EM average 15x. Nearshoring bo |
+| 2026-12-06 | PLTR | BUY | $177.92 | N/A | 8/10 | Active | - | Why: Palantir has been a massive winner (+183.9%) but now represents dangerous c |
+| 2026-12-06 | AVGO | BUY | $317.18 | N/A | 7/10 | Active | - | Why: Broadcom reports earnings in 3 days (12/9 AMC), sold off with semis but has |
+| 2026-12-06 | EWW | BUY | $58.21 | N/A | 7/10 | Active | - | Why: Nearshoring trend accelerating as US companies shift supply chains from Chi |

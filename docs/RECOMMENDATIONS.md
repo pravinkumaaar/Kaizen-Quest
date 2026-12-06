@@ -4,8 +4,8 @@
 | # | Ticker | Entry | Target | Conviction | Status | Current | P&L | Horizon | Source |
 |---|--------|-------|--------|------------|--------|---------|-----|---------|--------|
 | 1 | **PLTR** | $177.92 | TBD | 8/10 |  Active  |  $177.92  |  +0.0%  | Immediate action | Watchlist |
-| 2 | **AVGO** | $1425.00 | TBD | 7/10 |  Active  |  $1425.00  |  +0.0%  | 3-6 months | Watchlist |
-| 3 | **EWW** | $58.20 | TBD | 7/10 |  Active  |  $58.20  |  +0.0%  | 12-18 months | Watchlist |
+| 2 | **AVGO** | $317.18 | TBD | 7/10 |  Active  |  $317.18  |  +0.0%  | 2-8 weeks | Watchlist |
+| 3 | **EWW** | $58.21 | TBD | 7/10 |  Active  |  $58.21  |  +0.0%  | 6-12 months | Watchlist |
 
 ## 🏦 Alpaca Paper Trading Holdings
 | Ticker | Qty | Avg Cost | Current | P&L |
