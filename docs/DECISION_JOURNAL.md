@@ -2499,3 +2499,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-05 | COP | BUY | N/A | N/A | 8/10 | Active | - | THESIS: ConocoPhillips is undervalued relative to rising oil prices and its stro |
 | 2026-12-05 | SNOW | BUY | N/A | N/A | 7/10 | Active | - | THESIS: Snowflake’s accelerating ARR growth, ultra‑high net‑revenue retention, a |
 | 2026-12-05 | FCX | BUY | N/A | N/A | 7/10 | Active | - | THESIS: Copper demand is set to surge from EV and renewable‑energy build‑out; FC |
+| 2026-12-06 | PLTR | BUY | $177.92 | $20.00 | 10/10 | Active | - | Why: 46.4% single-position concentration is institutional-career-ending risk. Pa |
+| 2026-12-06 | AVGO | BUY | $317.18 | $385.00 | 7/10 | Active | - | Why: Broadcom is the *only* merchant silicon vendor shipping custom AI ASICs at  |
+| 2026-12-06 | CIEN | BUY | N/A | $98.00 | 6/10 | Active | - | Why: Ciena dominates 800G/1.6T coherent optics for hyperscale interconnects. AI  |
+| 2026-12-06 | GLD | BUY | N/A | $310.00 | 7/10 | Active | - | Why: Portfolio has 0% real assets. Gold breaks out when: (a) real rates fall, (b |
+| 2026-12-06 | SMCI | BUY | $24.53 | $35.00 | 9/10 | Active | - | Why: Accounting delays (10-K late), auditor resignation (EY), Hindenburg report  |
