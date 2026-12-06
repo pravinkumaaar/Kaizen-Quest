@@ -1,25 +1,6 @@
 ...[older entries archived in HISTORY/]
 
-ning** – Recent run memories show value swings ($199k → $213k) but no systematic storage of thesis outcomes or conviction‑data quality flags. Redundant re‑evaluation of the same tickers (NVDA, VRT) without new insights wastes analytical bandwidth.
-
-- **Process Improvements – Conviction Engine** – Add a “catalyst confidence” factor = (news sentiment score × earnings surprise %). Scale the 8/10 rating by this factor and automatically penalize picks with stale price data (>15 days old).
-
-- **Process Improvements – Portfolio Scan** – Implement a daily screen for any ticker outside the current holdings that meets ≥15% upside based on insider buying, macro catalysts, or earnings momentum; surface the top 3 as “new opportunity” ideas.
-
-- **Process Improvements – Rating System** – Replace the generic 1‑10 conviction score with a composite metric **(confidence × expected return) ÷ risk** and publish a transparent “expected vs. actual” performance table for each recommendation.
-
-- **Process Improvements – Options Data Integrity** – Integrate a real‑time options‑chain validator that checks for missing strikes, stale implied volatility, and broken liquidity‑provider feeds before generating LEAP recommendations; flag any broken chain as “data error” and halt the recommendation.
-
-- **Process Improvements – Post‑Run Post‑Mortem** – After each run, automatically generate a brief post‑mortem that logs which theses were validated/refuted, data quality flags raised, and cash‑deployment efficiency, feeding these insights back into the learning loop.
-
-## Run: 2026-12-05 00:52:40 ET
-- **Conviction calibration:** The five 8/10 conviction picks (NVDA @ $207.14, PLTR @ $139.47, SOFI @ $14.62, TEM @ $50.22, VRT @ $348.38) delivered mixed results – PLTR (+27.57%) and TEM (+25.63%) validated their theses, while NVDA (‑32.99%) and VRT (‑45.02%) were clear false positives, showing the confidence score over‑estimated upside.  
-
-- **Cash deployment:** Idle cash sits at 52% ($49,218 of $94,654), well below the 90% target, creating an opportunity cost of roughly $45k that could have been allocated to higher‑conviction ideas without breaching concentration limits.  
-
-- **Concentration risk:** Although the report lists “concentration: 0%,” memory logs from the last three runs show 71.7%, 70.3% and 71.8% concentration, indicating hidden over‑concentration in sub‑positions that the current summary fails to capture.  
-
-- **Stop‑loss governance:** No explicit stop‑loss levels were attached to the active recommendations; the 33% loss on NVDA and 45% loss on VRT demonstrate missing or ineffective downside protection, eroding portfolio risk management.  
+ide protection, eroding portfolio risk management.  
 
 - **Data quality – price staleness:** PLTR’s price used in the recommendation was outdated (last update 2026‑04‑22) while the true market price on 2026‑12‑05 is $139.47 vs. a prior $177.92, a 21% discrepancy that skewed the upside calculation.  
 
@@ -140,3 +121,28 @@ ning** – Recent run memories show value swings ($199k → $213k) but no system
 - **Conviction threshold validation:** Back‑test the 8+ conviction threshold against historical returns; adjust weighting so that only picks with >15% projected upside and <10% historical volatility receive the highest rating, reducing false positives like VRT and NVDA.  
 
 - **Systematic process improvements:** (1) Enable real‑time data pipelines with a 24‑hour freshness flag; (2) Expand the opportunity scanner beyond the current portfolio universe; (3) Automate weekly cash‑tranche deployment to hit the 90% target; (4) Log each thesis in the Thesis Journal with entry/exit dates and outcome metrics for audit and learning.
+
+## Run: 2026-12-06 10:10:17 ET
+- **Conviction calibration:** The 8‑plus conviction picks (NVDA $207.14, PLTR $139.47, SOFI $14.62, TEM $50.22, VRT $348.38) delivered mixed results – only PLTR (+27.6%) and TEM (+25.6%) were winners, while NVDA (‑32.99%), SOFI (‑11.5%) and VRT (‑45.0%) were false positives, showing the threshold is not predictive of upside.  
+
+- **Thesis journal status:** The Thesis Journal is empty; no past theses have been logged with entry/exit dates or outcome metrics, preventing audit, learning, and calibration of conviction scores.  
+
+- **Data quality issues:** PLTR’s price ($139.47) appears stale (last update >30 days), and VRT’s price ($348.38) likely outdated, causing mis‑priced recommendations and large drawdowns.  
+
+- **Cash deployment inefficiency:** Portfolio holds 52% cash ($49,218) versus the 90% deployment target; idle cash represents an opportunity cost of roughly 5% annual return.  
+
+- **Concentration risk:** Although the concentration metric reports 0%, actual exposure is uneven – VRT alone accounts for ~28% of portfolio value, creating hidden concentration risk.  
+
+- **Stop‑loss management:** No explicit stop‑loss levels were defined for active positions; NVDA and VRT suffered deep drawdowns without pre‑set exits, indicating missing risk controls.  
+
+- **Missed opportunities:** The recommendation scanner was limited to the existing 7 holdings; no new high‑conviction ideas (e.g., AI chip makers, clean‑energy plays) were evaluated despite a 9/100 market‑foresight rating.  
+
+- **Memory & learning bug:** Winning positions (e.g., PLTR) are not persisted in memory, preventing the system from building on prior analysis and leading to repetitive research of the same tickers.  
+
+- **Process improvement – data freshness:** Deploy a 24‑hour real‑time data pipeline with a “freshness flag” to flag stale prices (like PLTR) before generating recommendations.  
+
+- **Process improvement – broader opportunity scanner:** Expand the scanner to include top‑gainers, event‑driven stocks, and cross‑sector ideas outside the current portfolio, then rank by projected upside >15% and conviction ≥8.  
+
+- **Process improvement – cash‑tranche automation:** Implement a weekly automated deployment of ~20% of cash to reach the 90% target, reducing idle cash and associated opportunity cost.  
+
+- **Process improvement – thesis logging:** Add a structured entry in the Thesis Journal for every recommendation (ticker, price, conviction score, expected upside, risk metrics, entry date) and record exit data to enable post‑mortem analysis and continuous calibration.

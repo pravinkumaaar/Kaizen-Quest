@@ -2504,3 +2504,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-06 | CIEN | BUY | N/A | $98.00 | 6/10 | Active | - | Why: Ciena dominates 800G/1.6T coherent optics for hyperscale interconnects. AI  |
 | 2026-12-06 | GLD | BUY | N/A | $310.00 | 7/10 | Active | - | Why: Portfolio has 0% real assets. Gold breaks out when: (a) real rates fall, (b |
 | 2026-12-06 | SMCI | BUY | $24.53 | $35.00 | 9/10 | Active | - | Why: Accounting delays (10-K late), auditor resignation (EY), Hindenburg report  |
+| 2026-12-06 | PLTR | BUY | $177.92 | N/A | 8/10 | Active | - | Why: Palantir remains your largest position at 46.4% with 183.9% unrealized gain |
+| 2026-12-06 | AVGO | BUY | $1425.00 | N/A | 7/10 | Active | - | Why: Broadcom reports earnings 12/9 - dominant position in AI chips (with VMWare |
+| 2026-12-06 | EWW | BUY | $58.20 | N/A | 7/10 | Active | - | Why: iShares Mexico ETF undervalued at 12x P/E vs EM average 15x. Nearshoring bo |
