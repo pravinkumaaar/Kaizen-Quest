@@ -2518,3 +2518,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-07 | PLTR | BUY | $177.56 | N/A | 8/10 | Active | - | Why: Palantir has been your best performer (+183%) but now represents 46% of por |
 | 2026-12-07 | AVGO | BUY | $317.18 | N/A | 8/10 | Active | - | Why: Broadcom is oversold (-8% today) ahead of earnings. Dominant position in AI |
 | 2026-12-07 | EWW | BUY | $67.50 | N/A | 7/10 | Active | - | Why: iShares Mexico ETF benefits from nearshoring boom. Auto/industrial exports  |
+| 2026-12-07 | PLTR | BUY | $177.56 | N/A | 8/10 | Active | - | Why: Palantir has been your portfolio's crown jewel (+183%), but now represents  |
+| 2026-12-07 | AVGO | BUY | $1420.00 | N/A | 8/10 | Active | - | Why: Broadcom is the "picks and shovels" play for AI with 60% market share in ne |
+| 2026-12-07 | EEM | BUY | $45.20 | N/A | 7/10 | Active | - | Why: EM stocks trading at 12x P/E vs 20x for S&P 500 - widest gap since 2003. Do |

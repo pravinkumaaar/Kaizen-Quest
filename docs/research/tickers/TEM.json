@@ -1,8 +1,8 @@
 {
   "ticker": "TEM",
   "first_researched": "2026-05-22T14:47:56.790842",
-  "last_researched": "2026-12-07T07:28:59.488697",
-  "research_count": 321,
+  "last_researched": "2026-12-07T22:38:17.547213",
+  "research_count": 322,
   "research_depth_score": 6,
   "last_research_type": "moderate",
   "last_price": 63.09,
@@ -11,19 +11,19 @@
       "catalyst": "Analyst estimates available",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-07T07:28:59.488697"
+      "last_verified": "2026-12-07T22:38:17.547213"
     },
     {
       "catalyst": "Earnings history tracked",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-07T07:28:59.488697"
+      "last_verified": "2026-12-07T22:38:17.547213"
     },
     {
       "catalyst": "Sector performance analyzed",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-07T07:28:59.488697"
+      "last_verified": "2026-12-07T22:38:17.547213"
     }
   ],
   "facts": [
@@ -1103,41 +1103,41 @@
   "risks": [],
   "competitive_position": {
     "ticker": "TEM",
-    "timestamp": "2026-12-07 07:28:35",
+    "timestamp": "2026-12-07 22:37:50",
     "methodology": "Competitive landscape mapping with moat assessment",
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "data_sources_used": [
-    "income_statement",
-    "technical_indicators",
-    "valuation_multiples",
-    "recommendation_trends",
-    "dcf",
-    "macro_rotation",
-    "industry_pe",
-    "supply_chain",
-    "institutional",
     "esg",
-    "balance_sheet",
-    "aggregate_indicators",
+    "financial_ratios",
+    "sector_rotation",
     "congressional",
+    "market_sentiment",
+    "insider_trades",
     "negative_news",
-    "cashflow",
+    "institutional",
+    "income_statement",
+    "competitive_landscape",
+    "balance_sheet",
+    "insider_sentiment",
+    "price_target",
     "analyst_estimates",
+    "insider_trades_contrarian",
+    "treasury_rates",
+    "sector_performance",
+    "earnings_momentum",
+    "supply_chain",
+    "cashflow",
+    "valuation_multiples",
+    "industry_pe",
+    "comps_analysis",
+    "aggregate_indicators",
+    "macro_rotation",
+    "technical_indicators",
     "risk_assessment",
     "earnings_history",
-    "price_target",
-    "insider_trades",
-    "comps_analysis",
-    "sector_rotation",
-    "sector_performance",
-    "competitive_landscape",
-    "insider_trades_contrarian",
-    "financial_ratios",
-    "earnings_momentum",
-    "treasury_rates",
-    "market_sentiment",
-    "insider_sentiment"
+    "recommendation_trends",
+    "dcf"
   ],
   "research_gaps": [],
   "contrarian_signals": []
