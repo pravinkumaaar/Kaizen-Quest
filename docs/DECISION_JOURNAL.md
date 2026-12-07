@@ -2510,3 +2510,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-06 | PLTR | BUY | $177.92 | N/A | 8/10 | Active | - | Why: Palantir has been a massive winner (+183.9%) but now represents dangerous c |
 | 2026-12-06 | AVGO | BUY | $317.18 | N/A | 7/10 | Active | - | Why: Broadcom reports earnings in 3 days (12/9 AMC), sold off with semis but has |
 | 2026-12-06 | EWW | BUY | $58.21 | N/A | 7/10 | Active | - | Why: Nearshoring trend accelerating as US companies shift supply chains from Chi |
+| 2026-12-07 | AVGO | BUY | $178.50 | N/A | 9/10 | Active | - | Horizon: Swing 2-8 weeks → Medium 3-12 months |
+| 2026-12-07 | GLD | BUY | $248.50 | N/A | 8/10 | Active | - | Horizon: Long 1-3 years (core hedge) |
+| 2026-12-07 | PLTR | BUY | $177.92 | N/A | 10/10 | Active | - | Horizon: Immediate execution |
+| 2026-12-07 | ORCL | BUY | $182.00 | $230.00 | 8/10 | Active | - | Horizon: Swing 2-8 weeks → Medium 6-18 months |
+| 2026-12-07 | CIEN | BUY | $68.50 | $45.00 | 7/10 | Active | - | Horizon: Swing 2-8 weeks (earnings catalyst) |
