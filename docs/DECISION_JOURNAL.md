@@ -2521,3 +2521,5 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-07 | PLTR | BUY | $177.56 | N/A | 8/10 | Active | - | Why: Palantir has been your portfolio's crown jewel (+183%), but now represents  |
 | 2026-12-07 | AVGO | BUY | $1420.00 | N/A | 8/10 | Active | - | Why: Broadcom is the "picks and shovels" play for AI with 60% market share in ne |
 | 2026-12-07 | EEM | BUY | $45.20 | N/A | 7/10 | Active | - | Why: EM stocks trading at 12x P/E vs 20x for S&P 500 - widest gap since 2003. Do |
+| 2026-12-08 | ORCL | BUY | N/A | N/A | 8/10 | Active | - | Why: Oracle (ORCL) has strong cloud infrastructure exposure with accelerating re |
+| 2026-12-08 | AVDL | BUY | $24.50 | N/A | 7/10 | Active | - | Why: Avadel Pharmaceuticals (AVDL) has an FDA-approved narcolepsy drug (Lumryz)  |
