@@ -102916,5 +102916,63 @@
       "period": "1D"
     },
     "recommendations_count": 0
+  },
+  {
+    "date": "2026-12-08",
+    "portfolio": {
+      "total_return_pct": 39.32,
+      "total_return_dollar": 56462.09,
+      "portfolio_value": 200070.12,
+      "cost_basis": 143608.03
+    },
+    "benchmarks": {
+      "portfolio_return": 39.32,
+      "indices": {
+        "SPY": {
+          "name": "S&P 500",
+          "return": -0.95,
+          "diff": 40.27,
+          "price": 721.14,
+          "prev_close": 728.08
+        },
+        "QQQ": {
+          "name": "Nasdaq 100",
+          "return": -1.57,
+          "diff": 40.89,
+          "price": 644.16,
+          "prev_close": 654.41
+        },
+        "IWM": {
+          "name": "Russell 2000",
+          "return": -1.58,
+          "diff": 40.9,
+          "price": 271.44,
+          "prev_close": 275.8
+        },
+        "VTI": {
+          "name": "Total Stock Market",
+          "return": -1.06,
+          "diff": 40.38,
+          "price": 356.1,
+          "prev_close": 359.9
+        },
+        "DIA": {
+          "name": "Dow Jones",
+          "return": -0.62,
+          "diff": 39.94,
+          "price": 504.42,
+          "prev_close": 507.56
+        }
+      },
+      "outperformed": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "VTI",
+        "DIA"
+      ],
+      "period": "1D"
+    },
+    "recommendations_count": 0
   }
 ]

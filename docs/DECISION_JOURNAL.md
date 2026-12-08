@@ -2523,3 +2523,7 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-07 | EEM | BUY | $45.20 | N/A | 7/10 | Active | - | Why: EM stocks trading at 12x P/E vs 20x for S&P 500 - widest gap since 2003. Do |
 | 2026-12-08 | ORCL | BUY | N/A | N/A | 8/10 | Active | - | Why: Oracle (ORCL) has strong cloud infrastructure exposure with accelerating re |
 | 2026-12-08 | AVDL | BUY | $24.50 | N/A | 7/10 | Active | - | Why: Avadel Pharmaceuticals (AVDL) has an FDA-approved narcolepsy drug (Lumryz)  |
+| 2026-12-08 | PLTR | BUY | $184.42 | N/A | 10/10 | Active | - | Why: This is a genuinely great company (analyst stack: 20 buy / 8 hold / 1 sell; |
+| 2026-12-08 | GLD | BUY | N/A | N/A | 7/10 | Active | - | Why: You own zero assets that go *up* when the AI trade goes *down*. Gold is the |
+| 2026-12-08 | EWY | BUY | N/A | N/A | 7/10 | Active | - | Why: Your memory exposure is *only* through MU (6.2%). MU reports 12/17 — a sect |
+| 2026-12-08 | MU | BUY | $665.05 | N/A | 7/10 | Active | - | Why: You're sitting on +75% in the tightest part of the AI cycle heading into a  |
