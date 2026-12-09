@@ -6,19 +6,6 @@
     "top_recommendations": [],
     "key_learnings": [],
     "portfolio_summary": {
-      "total_value": 196440.66693506006,
-      "top_holding": "",
-      "concentration": 72.46635211590866
-    },
-    "benchmarks": {}
-  },
-  {
-    "date": "2026-12-08",
-    "model": "free",
-    "rating": 0,
-    "top_recommendations": [],
-    "key_learnings": [],
-    "portfolio_summary": {
       "total_value": 200070.11505305997,
       "top_holding": "",
       "concentration": 72.90284542462415
@@ -35,6 +22,19 @@
       "total_value": 200607.83998505998,
       "top_holding": "",
       "concentration": 72.70309538294308
+    },
+    "benchmarks": {}
+  },
+  {
+    "date": "2026-12-09",
+    "model": "free",
+    "rating": 0,
+    "top_recommendations": [],
+    "key_learnings": [],
+    "portfolio_summary": {
+      "total_value": 218052.55653506005,
+      "top_holding": "",
+      "concentration": 71.0604587087637
     },
     "benchmarks": {}
   }

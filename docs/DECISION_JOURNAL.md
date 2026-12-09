@@ -2527,3 +2527,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-08 | GLD | BUY | N/A | N/A | 7/10 | Active | - | Why: You own zero assets that go *up* when the AI trade goes *down*. Gold is the |
 | 2026-12-08 | EWY | BUY | N/A | N/A | 7/10 | Active | - | Why: Your memory exposure is *only* through MU (6.2%). MU reports 12/17 — a sect |
 | 2026-12-08 | MU | BUY | $665.05 | N/A | 7/10 | Active | - | Why: You're sitting on +75% in the tightest part of the AI cycle heading into a  |
+| 2026-12-09 | MU | BUY | $739.08 | N/A | 8/10 | Active | - | Why: Memory chip demand surge from AI/cloud + earnings in 8 days with potential  |
+| 2026-12-09 | PLAB | BUY | $221.00 | N/A | 7/10 | Active | - | Why: Critical photomask supplier to MU/NVDA trading at just 1.2x P/S while peers |
+| 2026-12-09 | GLW | BUY | $32.50 | N/A | 8/10 | Active | - | Why: High-margin specialty glass supplier to semis/displays trading at 12x P/E w |

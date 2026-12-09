@@ -1,29 +1,29 @@
 {
   "ticker": "AVGO",
   "first_researched": "2026-05-22T13:52:53.580585",
-  "last_researched": "2026-12-08T20:19:06.224717",
-  "research_count": 332,
+  "last_researched": "2026-12-09T23:21:58.983765",
+  "research_count": 333,
   "research_depth_score": 6,
   "last_research_type": "moderate",
-  "last_price": 310.22,
+  "last_price": 312.04,
   "catalysts": [
     {
       "catalyst": "Analyst estimates available",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-08T20:19:06.224717"
+      "last_verified": "2026-12-09T23:21:58.983765"
     },
     {
       "catalyst": "Earnings history tracked",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-08T20:19:06.224717"
+      "last_verified": "2026-12-09T23:21:58.983765"
     },
     {
       "catalyst": "Sector performance analyzed",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-08T20:19:06.224717"
+      "last_verified": "2026-12-09T23:21:58.983765"
     }
   ],
   "facts": [
@@ -1286,47 +1286,56 @@
       "first_verified": "2026-12-08T20:18:25.485277",
       "last_verified": "2026-12-08T20:19:06.224717",
       "verification_count": 1
+    },
+    {
+      "claim": "AVGO trading at $312.04 (+0.59%)",
+      "type": "price",
+      "initial_confidence": 0.95,
+      "source": "polygon",
+      "first_verified": "2026-12-09T23:21:23.897321",
+      "last_verified": "2026-12-09T23:21:58.983765",
+      "verification_count": 1
     }
   ],
   "thesis_history": [],
   "risks": [],
   "competitive_position": {
     "ticker": "AVGO",
-    "timestamp": "2026-12-08 20:18:35",
+    "timestamp": "2026-12-09 23:21:32",
     "methodology": "Competitive landscape mapping with moat assessment",
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "data_sources_used": [
-    "recommendation_trends",
-    "analyst_estimates",
     "financial_ratios",
-    "congressional",
+    "analyst_estimates",
+    "macro_rotation",
+    "earnings_history",
+    "negative_news",
     "market_sentiment",
-    "earnings_momentum",
-    "income_statement",
-    "cashflow",
-    "supply_chain",
+    "sector_rotation",
+    "valuation_multiples",
     "institutional",
-    "price_target",
-    "industry_pe",
+    "technical_indicators",
+    "aggregate_indicators",
+    "insider_trades",
+    "esg",
+    "insider_sentiment",
+    "congressional",
+    "earnings_momentum",
+    "competitive_landscape",
     "insider_trades_contrarian",
+    "price_target",
+    "balance_sheet",
+    "dcf",
+    "recommendation_trends",
+    "cashflow",
     "treasury_rates",
     "risk_assessment",
-    "sector_rotation",
-    "technical_indicators",
-    "negative_news",
-    "macro_rotation",
-    "esg",
-    "aggregate_indicators",
-    "valuation_multiples",
+    "supply_chain",
     "sector_performance",
-    "earnings_history",
     "comps_analysis",
-    "insider_trades",
-    "insider_sentiment",
-    "competitive_landscape",
-    "balance_sheet",
-    "dcf"
+    "income_statement",
+    "industry_pe"
   ],
   "research_gaps": [],
   "contrarian_signals": []
