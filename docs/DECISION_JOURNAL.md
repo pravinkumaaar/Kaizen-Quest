@@ -2530,3 +2530,7 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-09 | MU | BUY | $739.08 | N/A | 8/10 | Active | - | Why: Memory chip demand surge from AI/cloud + earnings in 8 days with potential  |
 | 2026-12-09 | PLAB | BUY | $221.00 | N/A | 7/10 | Active | - | Why: Critical photomask supplier to MU/NVDA trading at just 1.2x P/S while peers |
 | 2026-12-09 | GLW | BUY | $32.50 | N/A | 8/10 | Active | - | Why: High-margin specialty glass supplier to semis/displays trading at 12x P/E w |
+| 2026-12-10 | PLTR | BUY | $188.41 | N/A | 8/10 | Active | - | Why: Palantir (PLTR) has delivered 200%+ returns and now comprises 48% of the po |
+| 2026-12-10 | MU | BUY | $739.08 | N/A | 7/10 | Active | - | Why: Micron (MU) reports earnings in 7 days (12/17) amidst surging memory demand |
+| 2026-12-10 | EIDO | BUY | $41.22 | N/A | 8/10 | Active | - | Why: Indonesia's chip/EV materials sector booming (10% GDP growth in tech manufa |
+| 2026-12-10 | AXON | BUY | $289.71 | N/A | 9/10 | Active | - | Why: Body cameras/evidence management systems becoming mandatory globally. |
