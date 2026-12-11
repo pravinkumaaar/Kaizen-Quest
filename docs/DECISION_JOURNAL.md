@@ -2534,3 +2534,7 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-10 | MU | BUY | $739.08 | N/A | 7/10 | Active | - | Why: Micron (MU) reports earnings in 7 days (12/17) amidst surging memory demand |
 | 2026-12-10 | EIDO | BUY | $41.22 | N/A | 8/10 | Active | - | Why: Indonesia's chip/EV materials sector booming (10% GDP growth in tech manufa |
 | 2026-12-10 | AXON | BUY | $289.71 | N/A | 9/10 | Active | - | Why: Body cameras/evidence management systems becoming mandatory globally. |
+| 2026-12-11 | AVGO | BUY | $322.66 | N/A | 8/10 | Active | - | Why: AVGO is a leading semiconductor and infrastructure software company positio |
+| 2026-12-11 | MU | BUY | $709.77 | N/A | 7/10 | Active | - | Why: MU is a leader in memory and storage solutions, poised to benefit from DRAM |
+| 2026-12-11 | PLTR | BUY | $180.87 | N/A | 7/10 | Active | - | Why: PLTR continues to dominate government and enterprise AI analytics markets,  |
+| 2026-12-11 | RKLB | BUY | $56.67 | N/A | 7/10 | Active | - | Why: RKLB is a leading player in small satellite launch market, with vertical in |
