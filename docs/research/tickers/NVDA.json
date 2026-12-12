@@ -1,29 +1,29 @@
 {
   "ticker": "NVDA",
   "first_researched": "2026-05-22T13:54:38.930823",
-  "last_researched": "2026-12-11T02:27:37.183545",
-  "research_count": 333,
+  "last_researched": "2026-12-12T01:27:55.180016",
+  "research_count": 334,
   "research_depth_score": 6,
   "last_research_type": "moderate",
-  "last_price": 125.57,
+  "last_price": 127.53,
   "catalysts": [
     {
       "catalyst": "Analyst estimates available",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-11T02:27:37.183545"
+      "last_verified": "2026-12-12T01:27:55.180016"
     },
     {
       "catalyst": "Earnings history tracked",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-11T02:27:37.183545"
+      "last_verified": "2026-12-12T01:27:55.180016"
     },
     {
       "catalyst": "Sector performance analyzed",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-11T02:27:37.183545"
+      "last_verified": "2026-12-12T01:27:55.180016"
     }
   ],
   "facts": [
@@ -1151,47 +1151,56 @@
       "first_verified": "2026-12-11T02:25:49.615745",
       "last_verified": "2026-12-11T02:27:37.183545",
       "verification_count": 1
+    },
+    {
+      "claim": "NVDA trading at $127.53 (+1.56%)",
+      "type": "price",
+      "initial_confidence": 0.95,
+      "source": "polygon",
+      "first_verified": "2026-12-12T01:26:16.451231",
+      "last_verified": "2026-12-12T01:27:55.180016",
+      "verification_count": 1
     }
   ],
   "thesis_history": [],
   "risks": [],
   "competitive_position": {
     "ticker": "NVDA",
-    "timestamp": "2026-12-11 02:27:11",
+    "timestamp": "2026-12-12 01:27:30",
     "methodology": "Competitive landscape mapping with moat assessment",
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "data_sources_used": [
     "price_target",
-    "cashflow",
-    "dcf",
-    "earnings_momentum",
-    "market_sentiment",
-    "congressional",
-    "insider_sentiment",
-    "analyst_estimates",
-    "income_statement",
-    "supply_chain",
-    "esg",
     "insider_trades",
-    "sector_performance",
     "financial_ratios",
-    "sector_rotation",
-    "industry_pe",
-    "treasury_rates",
-    "balance_sheet",
-    "risk_assessment",
-    "institutional",
     "recommendation_trends",
-    "comps_analysis",
-    "technical_indicators",
-    "negative_news",
-    "macro_rotation",
-    "aggregate_indicators",
+    "analyst_estimates",
+    "institutional",
+    "dcf",
+    "market_sentiment",
     "insider_trades_contrarian",
-    "earnings_history",
+    "industry_pe",
+    "macro_rotation",
+    "congressional",
+    "income_statement",
     "competitive_landscape",
-    "valuation_multiples"
+    "valuation_multiples",
+    "cashflow",
+    "earnings_momentum",
+    "supply_chain",
+    "technical_indicators",
+    "sector_rotation",
+    "risk_assessment",
+    "insider_sentiment",
+    "sector_performance",
+    "comps_analysis",
+    "aggregate_indicators",
+    "earnings_history",
+    "negative_news",
+    "esg",
+    "balance_sheet",
+    "treasury_rates"
   ],
   "research_gaps": [],
   "contrarian_signals": []
