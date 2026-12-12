@@ -2538,3 +2538,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-11 | MU | BUY | $709.77 | N/A | 7/10 | Active | - | Why: MU is a leader in memory and storage solutions, poised to benefit from DRAM |
 | 2026-12-11 | PLTR | BUY | $180.87 | N/A | 7/10 | Active | - | Why: PLTR continues to dominate government and enterprise AI analytics markets,  |
 | 2026-12-11 | RKLB | BUY | $56.67 | N/A | 7/10 | Active | - | Why: RKLB is a leading player in small satellite launch market, with vertical in |
+| 2026-12-12 | PLTR | BUY | $179.83 | $140.00 | 9/10 | Active | - | Why: PLTR at 47.2% of portfolio is an existential concentration risk — no single |
+| 2026-12-12 | MU | BUY | $756.75 | N/A | 7/10 | Active | - | Why: Micron reports Dec 17 (AMC) with EPS est $39.39 / Rev $63.8B. HBM (High Ban |
+| 2026-12-12 | ORCL | BUY | N/A | $230.00 | 8/10 | Active | - | Why: Oracle is the sleeping giant of AI infrastructure: 1) OCI (Oracle Cloud Inf |
+| 2026-12-12 | INDA | BUY | N/A | $72.00 | 8/10 | Active | - | Why: Portfolio is 100% US-equities with zero international exposure. India offer |
+| 2026-12-12 | GLD | BUY | $340.79 | $385.00 | 7/10 | Active | - | Why: Portfolio has massive tech/AI concentration (PLTR, NVDA, MU, VRT, NBIS = 73 |
