@@ -2543,3 +2543,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-12 | ORCL | BUY | N/A | $230.00 | 8/10 | Active | - | Why: Oracle is the sleeping giant of AI infrastructure: 1) OCI (Oracle Cloud Inf |
 | 2026-12-12 | INDA | BUY | N/A | $72.00 | 8/10 | Active | - | Why: Portfolio is 100% US-equities with zero international exposure. India offer |
 | 2026-12-12 | GLD | BUY | $340.79 | $385.00 | 7/10 | Active | - | Why: Portfolio has massive tech/AI concentration (PLTR, NVDA, MU, VRT, NBIS = 73 |
+| 2026-12-12 | PLTR | BUY | $179.83 | N/A | 9/10 | Active | - | Why: Palantir has been a massive winner (186.9% gain) but now represents 46.3% o |
+| 2026-12-12 | MU | BUY | $756.75 | N/A | 8/10 | Active | - | Why: Micron has earnings in 5 days with strong memory cycle tailwinds. |
+| 2026-12-12 | ORCL | BUY | $112.50 | N/A | 7/10 | Active | - | Why: Oracle has earnings in 2 days with cloud momentum and AI tailwinds. |
