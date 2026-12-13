@@ -1,35 +1,6 @@
 ...[older entries archived in HISTORY/]
 
-eported as broken, causing inaccurate risk calculations.  
-
-- **Risk management:** Stop‑losses were ineffective; **VRT** suffered a 52% drawdown without a trailing ATR or price‑based exit, and **NVDA** lost 40% before any protective order, indicating that stop‑loss logic was either missing or incorrectly calibrated.  
-
-- **Cash deployment:** With cash at 54% ($49,723) and a target of 90% invested capital, the portfolio is under‑leveraged; the idle cash represents an opportunity cost of ~0.5% of portfolio value per month if deployed into the top‑ranked ideas.  
-
-- **Memory & learning:** The memory note that “VRT’s 48% loss would have been limited to ~20% with a trailing ATR stop” was not acted upon in the current run, showing that past insights are not being integrated into real‑time risk settings.  
-
-- **Process improvements – Universe expansion:** Broaden the recommendation engine to include external high‑conviction tickers (e.g., **CRM**, **TSLA**, **MRNA**) while still respecting the portfolio’s 0% concentration and 54% cash constraint, to reduce opportunity cost and move cash toward the 90% deployment goal.  
-
-- **Process improvements – Thesis & conviction tracking:** Log every thesis with a “validated/refuted” flag and tie conviction scores to historical metrics (3‑month return, beta, Sharpe) so that an 8/10 score reflects a >15% expected return and a beta <1.2, eliminating false positives like the NVDA and VRT picks.  
-
-- **Process improvements – Reporting structure:** Add a “Top Movers Today” section highlighting the biggest price moves or news catalysts (e.g., earnings, FDA approvals) and integrate portfolio‑aware suggestions that adjust position sizes based on current weightings, ensuring recommendations stay within the 7‑stock limit and cash target.  
-
-- **Overall:** The recent run (9.2/10) showed strong detail and nuance, but the core issues—stale data, mis‑calibrated convictions, absent stop‑losses, and under‑utilized cash—must be fixed before the next assessment can move from “solid” to “exceptional.”
-
-## Run: 2026-12-11 02:03:04 ET
-- **Conviction calibration:** The four 8/10 picks (PLTR $139.47 +26.9 %, SOFI $14.62 ‑14.5 %, TEM $50.22 +7.8 %, VRT $348.38 ‑51.8 %) show a false positive – VRT’s –52 % loss proves the 8/10 score was not tied to a >15 % expected return or beta < 1.2 (see empty thesis journal).  
-
-- **Data quality issues:** PLTR price used stale closing data (~$135) versus the current $139.47, causing a mis‑priced entry; VRT’s price likely outdated, and the options chain for SOFI and TEM was missing, leading to incomplete risk analysis.  
-
-- **Stop‑loss management:** No stop‑losses were set for any active position; VRT’s –52 % drawdown would have been limited to ~15 % if a 15 % trailing stop were applied, indicating a critical risk‑management gap.  
-
-- **Cash deployment & opportunity cost:** With 54 % cash ($50 k) idle and a 90 % deployment target, the portfolio is under‑leveraged; the $7.9 k P&L loss reflects missed upside from deploying that cash into higher‑conviction ideas.  
-
-- **Concentration risk:** Although the 7‑stock limit is respected, VRT (28 shares @ $348) represents ~9.7 % of total portfolio value, exceeding a prudent 5 % cap and amplifying volatility.  
-
-- **Portfolio‑aware recommendations:** All suggestions were confined to existing holdings; no new high‑momentum ideas (e.g., a biotech with a 12 % earnings beat today) were proposed, ignoring fresh catalysts that could improve the 7‑stock limit while staying within cash constraints.  
-
-- **Top‑movers & news integration:** The biggest price moves today were VRT (‑52 %) and PLTR (+27 %); a “Top Movers Today” section would have highlighted these catalysts and prompted immediate rebalancing or stop‑loss triggers.  
+ers & news integration:** The biggest price moves today were VRT (‑52 %) and PLTR (+27 %); a “Top Movers Today” section would have highlighted these catalysts and prompted immediate rebalancing or stop‑loss triggers.  
 
 - **Thesis journal gaps:** No thesis entries exist yet, so there is no record of validation/refutation; without logged theses we cannot see that the “AI‑chip demand” thesis (PLTR) was validated while the “high‑beta speculative” thesis (VRT) was refuted.  
 
@@ -139,3 +110,30 @@ These concrete steps should raise the next self‑rating well above the current 
 - **Process Improvements – Thesis & Conviction** – Build a searchable thesis journal that records each thesis, conviction score, entry price, and post‑trade outcome tag (✅/❌); this will enable post‑mortem calibration of 8+ conviction picks and reveal which sectors (AI, payments, semiconductors) have the highest success rate.  
 
 - **Process Improvements – Recommendation Scope** – Expand the scan beyond current holdings to include high‑conviction ideas outside the portfolio (e.g., AMD, CRSP, new AI‑chip entrants) and flag any “new‑stock” opportunities with clear catalysts, ensuring the 90% cash‑deployment target is met without over‑concentrating.
+
+## Run: 2026-12-13 00:29:13 ET
+- **What Worked Well** – PLTR ( $139.47 , +28.94 % ) and TEM ( $50.22 , +9.62 % ) were the only 8/10 conviction picks that actually outperformed, showing that high‑conviction calls can be accurate when the thesis aligns with recent news catalysts.  
+
+- **What Didn't Work** – NVDA ( $207.14 , ‑38.43 % ), SOFI ( $14.62 , ‑12.88 % ) and VRT ( $348.38 , ‑50.54 % ) were flagged as 8/10 conviction ideas but delivered large losses, indicating a systematic over‑estimation of upside and poor stop‑loss placement.  
+
+- **Conviction Calibration** – Out of the five 8/10 picks, only 2 (PLTR, TEM) were profitable; the other 3 were false positives, confirming that the current conviction scoring is not calibrated to reality.  
+
+- **Thesis Journal Review** – The thesis journal is empty, so no post‑mortem calibration can be performed; without recorded entry prices, conviction scores, and outcome tags (✅/❌) we cannot determine which sectors (AI, payments, semiconductors) truly have the highest success rate.  
+
+- **Missed Opportunities** – The scan was limited to the seven existing holdings, ignoring high‑conviction ideas such as AMD (AI‑chip momentum), CRSP (payment‑services turnaround) and emerging AI‑chip entrants (e.g., Graphcore, Cerebras) that could have added ~ $15k of upside and helped meet the 90 % cash‑deployment target.  
+
+- **Data Quality Issues** – PLTR price used was stale (last update > 48 h old) despite a recent 28 % gain; options chain data for several tickers (NVDA, VRT) was broken, resulting in missing implied volatility and Greeks, which undermines the options recommendations.  
+
+- **Risk Management** – No stop‑loss thresholds were attached to the losing positions (NVDA, SOFI, VRT); the 8/10 conviction flag gave a false sense of safety, and the portfolio’s effective concentration remains high (memory runs show 69‑74 % of value in a few stocks), creating tail‑risk exposure.  
+
+- **Cash Deployment** – Cash stands at 53 % (~$49.7k) while the target is 90 % deployment; the current 7‑position mix leaves ~ $30k idle, representing an opportunity cost of ~ 6 % annualized return given the recent market rally.  
+
+- **Memory & Learning** – The system pulls the latest market price for all tickers (good) but fails to factor in existing portfolio weights when generating new ideas, leading to redundant research on companies already held (e.g., re‑evaluating SOFI without new catalyst).  
+
+- **Process Improvements – Allocation** – Implement an automated cash‑allocation summary that caps idle cash at 15 % and suggests concrete dollar amounts per ticker based on conviction (e.g., allocate $5k to PLTR, $3k to TEM, $2k to a new AI‑chip play).  
+
+- **Process Improvements – Thesis & Conviction** – Build a searchable thesis journal that logs each thesis, conviction score, entry price, and post‑trade outcome tag; this will enable calibration of the 8+ conviction metric and reveal sector‑specific success rates.  
+
+- **Process Improvements – Recommendation Scope** – Expand the ticker scan beyond current holdings to include high‑conviction external ideas, flag “new‑stock” opportunities with clear catalysts, and ensure the 90 % cash‑deployment target is met without over‑concentrating (max single‑position weight ≤ 15 %).  
+
+- **Process Improvements – Rating & Options** – Refine the 1‑100 market‑foresight rating system (currently 1/100) to provide actionable granularity, and repair the broken options data feed to restore accurate Greeks and pricing for LEAP and other option strategies.

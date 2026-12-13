@@ -1,8 +1,8 @@
 {
   "ticker": "NVDA",
   "first_researched": "2026-05-22T13:54:38.930823",
-  "last_researched": "2026-12-12T13:43:44.293856",
-  "research_count": 335,
+  "last_researched": "2026-12-13T05:37:21.386557",
+  "research_count": 336,
   "research_depth_score": 6,
   "last_research_type": "moderate",
   "last_price": 127.53,
@@ -11,19 +11,19 @@
       "catalyst": "Analyst estimates available",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-12T13:43:44.293856"
+      "last_verified": "2026-12-13T05:37:21.386557"
     },
     {
       "catalyst": "Earnings history tracked",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-12T13:43:44.293856"
+      "last_verified": "2026-12-13T05:37:21.386557"
     },
     {
       "catalyst": "Sector performance analyzed",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-12T13:43:44.293856"
+      "last_verified": "2026-12-13T05:37:21.386557"
     }
   ],
   "facts": [
@@ -1166,41 +1166,41 @@
   "risks": [],
   "competitive_position": {
     "ticker": "NVDA",
-    "timestamp": "2026-12-12 13:43:19",
+    "timestamp": "2026-12-13 05:36:56",
     "methodology": "Competitive landscape mapping with moat assessment",
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "data_sources_used": [
-    "cashflow",
-    "recommendation_trends",
     "technical_indicators",
-    "market_sentiment",
-    "income_statement",
-    "financial_ratios",
-    "competitive_landscape",
-    "analyst_estimates",
-    "earnings_momentum",
-    "risk_assessment",
-    "comps_analysis",
-    "valuation_multiples",
     "insider_trades_contrarian",
     "treasury_rates",
-    "macro_rotation",
-    "negative_news",
-    "earnings_history",
     "aggregate_indicators",
-    "sector_rotation",
+    "esg",
+    "congressional",
+    "valuation_multiples",
+    "financial_ratios",
+    "sector_performance",
     "institutional",
+    "balance_sheet",
     "supply_chain",
+    "insider_sentiment",
+    "cashflow",
+    "competitive_landscape",
+    "analyst_estimates",
     "insider_trades",
     "price_target",
-    "sector_performance",
+    "earnings_momentum",
+    "sector_rotation",
+    "recommendation_trends",
+    "macro_rotation",
+    "market_sentiment",
     "dcf",
+    "earnings_history",
+    "comps_analysis",
+    "income_statement",
+    "risk_assessment",
     "industry_pe",
-    "esg",
-    "insider_sentiment",
-    "congressional",
-    "balance_sheet"
+    "negative_news"
   ],
   "research_gaps": [],
   "contrarian_signals": []

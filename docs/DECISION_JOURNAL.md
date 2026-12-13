@@ -2546,3 +2546,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-12 | PLTR | BUY | $179.83 | N/A | 9/10 | Active | - | Why: Palantir has been a massive winner (186.9% gain) but now represents 46.3% o |
 | 2026-12-12 | MU | BUY | $756.75 | N/A | 8/10 | Active | - | Why: Micron has earnings in 5 days with strong memory cycle tailwinds. |
 | 2026-12-12 | ORCL | BUY | $112.50 | N/A | 7/10 | Active | - | Why: Oracle has earnings in 2 days with cloud momentum and AI tailwinds. |
+| 2026-12-13 | PLTR | BUY | $179.83 | $20.00 | 10/10 | Active | - | Why: PLTR at 46.3% of portfolio ($92,781) creates existential concentration risk |
+| 2026-12-13 | MU | BUY | $756.75 | N/A | 8/10 | Active | - | Why: MU reports in 4 days (Dec 17, AMC). HBM3E qualification with NVIDIA Blackwe |
+| 2026-12-13 | AVGO | BUY | $350.80 | $450.00 | 8/10 | Active | - | Why: AVGO is the picks-and-shovels winner for AI infrastructure: custom ASICs (G |
+| 2026-12-13 | GLD | BUY | N/A | $300.00 | 7/10 | Active | - | Why: Portfolio is 100% risk-on tech (74% top 5, all correlated to AI/liquidity). |
+| 2026-12-13 | ORCL | BUY | $14.50 | N/A | 7/10 | Active | - | Why: ORCL reports tomorrow (Dec 14, AMC). OCI (Oracle Cloud Infrastructure) grow |
