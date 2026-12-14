@@ -2551,3 +2551,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-13 | AVGO | BUY | $350.80 | $450.00 | 8/10 | Active | - | Why: AVGO is the picks-and-shovels winner for AI infrastructure: custom ASICs (G |
 | 2026-12-13 | GLD | BUY | N/A | $300.00 | 7/10 | Active | - | Why: Portfolio is 100% risk-on tech (74% top 5, all correlated to AI/liquidity). |
 | 2026-12-13 | ORCL | BUY | $14.50 | N/A | 7/10 | Active | - | Why: ORCL reports tomorrow (Dec 14, AMC). OCI (Oracle Cloud Infrastructure) grow |
+| 2026-12-14 | PLTR | BUY | $179.83 | N/A | 8/10 | Active | - | Why: Palantir has been a massive winner (186.9% gain) but now represents dangero |
+| 2026-12-14 | MU | BUY | $756.75 | N/A | 7/10 | Active | - | Why: Micron is leveraged to AI memory demand with HBM3 chips. Earnings could sho |
+| 2026-12-14 | EEM | BUY | $47.21 | N/A | 7/10 | Active | - | Why: EM valuations at 12x vs US 20x with weaker dollar trend. Best way to add no |
