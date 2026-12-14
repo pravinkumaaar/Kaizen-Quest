@@ -2554,3 +2554,7 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-14 | PLTR | BUY | $179.83 | N/A | 8/10 | Active | - | Why: Palantir has been a massive winner (186.9% gain) but now represents dangero |
 | 2026-12-14 | MU | BUY | $756.75 | N/A | 7/10 | Active | - | Why: Micron is leveraged to AI memory demand with HBM3 chips. Earnings could sho |
 | 2026-12-14 | EEM | BUY | $47.21 | N/A | 7/10 | Active | - | Why: EM valuations at 12x vs US 20x with weaker dollar trend. Best way to add no |
+| 2026-12-14 | PLTR | BUY | $179.83 | N/A | 8/10 | Active | - | Why: Palantir Technologies (PLTR) has been a stellar performer, now comprising 4 |
+| 2026-12-14 | MU | BUY | $756.75 | N/A | 7/10 | Active | - | Why: Micron Technology (MU) is poised for earnings in 3 days, with strong moment |
+| 2026-12-14 | EEM | BUY | $51.50 | N/A | 7/10 | Active | - | Why: Emerging Markets ETF (EEM) offers diversification and potential upside as g |
+| 2026-12-14 | TEM | BUY | $55.05 | N/A | 5/10 | Active | - | Why: Tempus AI (TEM) has underperformed, down 23.3%, and lacks a clear catalyst  |
