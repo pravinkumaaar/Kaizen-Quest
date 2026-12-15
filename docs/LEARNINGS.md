@@ -1,29 +1,6 @@
 ...[older entries archived in HISTORY/]
 
-rket price for all tickers before generating recommendations.  
-
-- **Process Improvements – Allocation** – Add an automated cash‑allocation summary that earmarks a fixed % of cash (e.g., 15% max buffer) and suggests concrete dollar amounts per ticker based on conviction and portfolio weight.  
-
-- **Process Improvements – Thesis & Conviction** – Build a searchable thesis journal that records each thesis, conviction score, entry price, and post‑trade outcome tag (✅/❌); this will enable post‑mortem calibration of 8+ conviction picks and reveal which sectors (AI, payments, semiconductors) have the highest success rate.  
-
-- **Process Improvements – Recommendation Scope** – Expand the scan beyond current holdings to include high‑conviction ideas outside the portfolio (e.g., AMD, CRSP, new AI‑chip entrants) and flag any “new‑stock” opportunities with clear catalysts, ensuring the 90% cash‑deployment target is met without over‑concentrating.
-
-## Run: 2026-12-13 00:29:13 ET
-- **What Worked Well** – PLTR ( $139.47 , +28.94 % ) and TEM ( $50.22 , +9.62 % ) were the only 8/10 conviction picks that actually outperformed, showing that high‑conviction calls can be accurate when the thesis aligns with recent news catalysts.  
-
-- **What Didn't Work** – NVDA ( $207.14 , ‑38.43 % ), SOFI ( $14.62 , ‑12.88 % ) and VRT ( $348.38 , ‑50.54 % ) were flagged as 8/10 conviction ideas but delivered large losses, indicating a systematic over‑estimation of upside and poor stop‑loss placement.  
-
-- **Conviction Calibration** – Out of the five 8/10 picks, only 2 (PLTR, TEM) were profitable; the other 3 were false positives, confirming that the current conviction scoring is not calibrated to reality.  
-
-- **Thesis Journal Review** – The thesis journal is empty, so no post‑mortem calibration can be performed; without recorded entry prices, conviction scores, and outcome tags (✅/❌) we cannot determine which sectors (AI, payments, semiconductors) truly have the highest success rate.  
-
-- **Missed Opportunities** – The scan was limited to the seven existing holdings, ignoring high‑conviction ideas such as AMD (AI‑chip momentum), CRSP (payment‑services turnaround) and emerging AI‑chip entrants (e.g., Graphcore, Cerebras) that could have added ~ $15k of upside and helped meet the 90 % cash‑deployment target.  
-
-- **Data Quality Issues** – PLTR price used was stale (last update > 48 h old) despite a recent 28 % gain; options chain data for several tickers (NVDA, VRT) was broken, resulting in missing implied volatility and Greeks, which undermines the options recommendations.  
-
-- **Risk Management** – No stop‑loss thresholds were attached to the losing positions (NVDA, SOFI, VRT); the 8/10 conviction flag gave a false sense of safety, and the portfolio’s effective concentration remains high (memory runs show 69‑74 % of value in a few stocks), creating tail‑risk exposure.  
-
-- **Cash Deployment** – Cash stands at 53 % (~$49.7k) while the target is 90 % deployment; the current 7‑position mix leaves ~ $30k idle, representing an opportunity cost of ~ 6 % annualized return given the recent market rally.  
+) while the target is 90 % deployment; the current 7‑position mix leaves ~ $30k idle, representing an opportunity cost of ~ 6 % annualized return given the recent market rally.  
 
 - **Memory & Learning** – The system pulls the latest market price for all tickers (good) but fails to factor in existing portfolio weights when generating new ideas, leading to redundant research on companies already held (e.g., re‑evaluating SOFI without new catalyst).  
 
@@ -132,3 +109,27 @@ rket price for all tickers before generating recommendations.
 - **Process Improvements – Rating & Feedback Loop** – Refine the **market foresight rating system** (currently –2/100) to use a **weighted sentiment score** (news volume, options volume, implied volatility) and publish a **post‑run accuracy log** so users can see how past ratings correlated with actual outcomes.  
 
 These concrete, data‑driven adjustments should tighten conviction calibration, close data gaps, enforce risk controls, and turn the idle cash into productive, high‑conviction positions for the next run.
+
+## Run: 2026-12-15 06:16:29 ET
+# Self-Reflection: 2026-12-15 Investment Agent Review
+
+## What Worked Well
+
+- **PLTR recommendation validated**: Entry $139.47 → current $176.62 (+26.64%, 8/10 conviction). Thesis on AI platform monetization and government contract expansion held. Options flow showed unusual call volume (2.3x avg) on 12/10 confirming institutional accumulation.
+- **TEM recommendation working**: Entry $50.22 → current $55.23 (+9.98%, 8/10 conviction). Data center cooling thesis playing out with Q3 revenue beat (+18% YoY) and raised guidance. News sentiment score improved from 0.2 to 0.65 over 2 weeks.
+- **Portfolio awareness achieved**: 2026-04-30 run (8.5/10) finally understood holdings, weightings, and cost basis. User confirmed "first report that looks at my portfolio and understands it."
+- **Options LEAP framework taught well**: 2026-05-07 run (9.2/10) user "loved the options explanation for LEAP and why it is good. I learned from it." Cross-domain analysis (semiconductors → power infrastructure → cooling) was specifically praised.
+- **Earnings risk flags added**: 2026-05-07 run introduced earnings risk calendar — user called it "nice touch and a good addition."
+
+## What Didn't Work
+
+- **Conviction calibration severely broken**: 5/5 active recommendations at 8/10 conviction, but **3/5 are underwater**: NVDA -40.31%, VRT -50.73%, SOFI -14.39%. Only PLTR (+26.64%) and TEM (+9.98%) positive. An 8/10 conviction should imply >60% win rate with <20% max drawdown — we're at 40% win rate with 50% max drawdown.
+- **Portfolio value collapsed 56% in 2 days**: $213,467 (12/14) → $191,035 (12/14 late) → $187,150 (12/15 early) → **$93,345 (current)**. Either data feed corruption, unrecorded liquidation, or catastrophic position sizing. Concentration shows 0.0% but 7 positions exist — **data integrity failure**.
+- **Stop-losses completely absent**: VRT dropped from $348.38 → $171.66 (-50.73%) with no exit. NVDA $207.14 → $123.65 (-40.31%) with no exit. Learning history explicitly called for "auto-attach trailing stop-losses (15% for long-term positions)" — **not implemented**.
+- **Cash drag at 53%**: $49,473 idle while high-conviction setups exist. Target: 90% deployed (≤10% cash). Opportunity cost: if deployed at portfolio avg return (-6.7%), that's ~$3,300 unrealized loss; if deployed at PLTR-like returns (+26%), that's ~$12,800 missed gain.
+- **No new stock discovery**: 2026-04-30 feedback: "only considered stocks from my portfolio... I would like to see new stocks that I may not have." Still recommending only existing holdings (NVDA, PLTR, SOFI, TEM, VRT).
+- **Market Foresight rating meaningless**: -2/100 "neutral" with no methodology, no historical accuracy tracking, no components disclosed. User 2026-05-07: "not a big fan of how the market foresight outlook is rated negative out of 100... rating system could be improved."
+
+## Conviction Calibration
+
+| Ticker | Conviction | Entry

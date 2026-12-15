@@ -2561,3 +2561,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-15 | AVGO | BUY | $340.00 | $440.00 | 9/10 | Active | - | Why: Broadcom is a dominant supplier of networking and storage ASICs that power  |
 | 2026-12-15 | TSM | BUY | $115.00 | $165.00 | 8/10 | Active | - | Why: TSM is the world’s only pure‑play semiconductor foundry, positioned at the  |
 | 2026-12-15 | GLD | BUY | $2250.00 | $2550.00 | 7/10 | Active | - | Why: Gold remains a potent inflation hedge and safe‑haven asset as the Fed signa |
+| 2026-12-15 | PLTR | BUY | $175.89 | N/A | 8/10 | Active | - | Why: Palantir has been your best performer (+180%) but now represents 48.5% of p |
+| 2026-12-15 | MU | BUY | $739.65 | N/A | 6/10 | Active | - | Why: Micron is your second-best performer (+95%) with earnings imminent. Memory  |
+| 2026-12-15 | EEM | BUY | $41.20 | N/A | 7/10 | Active | - | Why: EM valuations at 12x P/E vs 20x for S&P. Dollar peaking + Fed cuts in 2027  |
