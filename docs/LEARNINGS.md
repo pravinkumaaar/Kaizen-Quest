@@ -1,32 +1,6 @@
 ...[older entries archived in HISTORY/]
 
-idden over‑concentration risk.  
-- **Missing stop‑loss definitions** – No explicit stop‑loss levels were attached to the active recommendations; a 15% trailing stop on NVDA would have capped the ‑38% drawdown to ≈‑15%, improving risk‑adjusted returns.  
-- **Empty thesis journal** – No recorded theses (date, ticker, conviction score, rationale, outcome) exist, preventing post‑mortem calibration; without this log we cannot verify whether 8/10 convictions historically yield positive returns.  
-- **Missed high‑conviction opportunities** – The scan excluded new ideas such as **AMD** (entry $115, +18% YTD) and **CRSP** (entry $45, +22% YTD), both with clear product‑launch catalysts; adding these could have lifted portfolio upside by ~5%.  
-- **Data quality lapses** – PLTR price used was stale (last update Dec 1) while the report referenced Dec 11 pricing; the AI ticker price ($765.10) diverges from market quotes (~$720), indicating feed errors that need automated daily refresh checks.  
-- **Process improvements needed** – Implement an **automated cash‑allocation summary** (e.g., “Deploy $15k to PLTR, $10k to TEM, $5k to AI”), enforce a **maximum 15% cash buffer**, integrate a **real‑time price refresh script**, and build a **searchable thesis journal** with conviction scores and outcome tags to enable systematic calibration and learning.
-
-## Run: 2026-12-12 08:33:02 ET
-- **What Worked Well** – PLTR (entry $139.47, current $179.83, +28.94% on 8/10 conviction) showed a clear product‑launch catalyst and was supported by fresh news; the options‑chain analysis for LEAP contracts was accurate and the thesis (“AI‑driven payments platform”) was well‑aligned with the price move.  
-
-- **What Didn't Work** – NVDA (entry $207.14, current $127.53, –38.43%) and VRT (entry $348.38, current $172.29, –50.54%) were flagged with high conviction (8/10) but suffered steep declines, indicating over‑optimistic thesis assumptions (e.g., assuming sustained AI hype without checking valuation multiples).  
-
-- **Conviction Calibration** – Only 2 of the 5 8/10 picks (PLTR, TEM) delivered positive returns; the rest were false positives, revealing a mis‑calibration of conviction scores that ignored sector‑wide headwinds (AI‑chip valuation compression).  
-
-- **Thesis Journal Review** – Validated theses: “PLTR payments platform expansion” (outcome +28%); “TEM semiconductor demand surge” (outcome +9%). Refuted theses: “NVDA AI dominance will sustain price appreciation” (outcome –38%); “VRT cloud‑compute recovery will be rapid” (outcome –50%). Pattern: high‑conviction calls that rely on short‑term hype without robust fundamentals are prone to reversal.  
-
-- **Missed Opportunities** – AMD (entry $115, YTD +18%) and CRSP (entry $45, YTD +22%) were excluded because the scan limited itself to existing holdings; adding either could have contributed ~5% portfolio upside.  
-
-- **Data Quality Issues** – PLTR price used was stale (last update Dec 1) while the report referenced Dec 11 pricing; the AI‑generated ticker price ($765.10) diverged from market quotes (~$720), indicating feed errors that need an automated daily refresh check.  
-
-- **Risk Management** – No stop‑loss thresholds were attached to the losing positions (NVDA, VRT), allowing drawdowns >30%; concentration risk is low now (0% per the latest snapshot) but the memory log shows prior runs with 72‑73% concentration, suggesting inconsistent risk controls.  
-
-- **Cash Deployment** – Cash sits at 53% (~$49.7k) despite a 90% deployment target; idle cash is not being allocated systematically (e.g., “Deploy $15k to PLTR, $10k to TEM, $5k to AI”), creating an opportunity cost of ~6% portfolio drag.  
-
-- **Memory & Learning** – The memory log records value and concentration changes but does not capture the rationale behind each trade; without a searchable thesis journal linking conviction scores to outcomes, we cannot systematically calibrate future 8/10 convictions.  
-
-- **Process Improvements – Data** – Implement a real‑time price‑refresh script that flags stale quotes (>24 h) and automatically pulls the latest market price for all tickers before generating recommendations.  
+rket price for all tickers before generating recommendations.  
 
 - **Process Improvements – Allocation** – Add an automated cash‑allocation summary that earmarks a fixed % of cash (e.g., 15% max buffer) and suggests concrete dollar amounts per ticker based on conviction and portfolio weight.  
 
@@ -129,3 +103,32 @@ idden over‑concentration risk.
 - **Data Quality Issues** – PLTR price used a stale close of $139.47 while the real market price on 2026‑12‑14 was $152.10 (≈9% higher). The system also hallucinated a “$127.32” cost basis for NVDA that conflicts with the $207.14 market price, producing inaccurate profit calculations.  
 
 - **Risk Management** – No stop‑loss orders were attached to losing positions (VRT, SOFI, NVDA),
+
+## Run: 2026-12-15 01:06:22 ET
+- **What Worked Well** – The report delivered **high‑quality, detailed explanations** for each recommendation (e.g., the LEAP option thesis for **LEAP** and the **NVDA** long‑term thesis) and included a **portfolio rebalance summary** that referenced my actual holdings and weightings, showing the model could read my portfolio correctly.  
+
+- **Conviction Calibration** – Eight‑plus conviction picks (NVDA 8/10, PLTR 8/10, SOFI 8/10, TEM 8/10, VRT 8/10) **did not all prove good**: NVDA lost **‑40.0 %**, SOFI **‑13.7 %**, and VRT **‑50.5 %**, indicating **false positives**; only PLTR (+27.7 %) and TEM (+10.6 %) validated the high conviction, confirming a need for tighter confidence thresholds.  
+
+- **Thesis Journal Review** – The **AI‑chip exposure thesis** (validated when AMAT was later highlighted as a missed opportunity) shows that **catalyst‑driven hardware bets succeed**; conversely, the **VRT “long‑term winner despite price” thesis** was **refuted** by a **‑50.85 % loss**, revealing a pattern of **over‑optimistic hardware bets without recent catalyst confirmation**.  
+
+- **Missed Opportunities** – The model ignored **high‑momentum stocks** such as **AMAT (+15 % intraday)**, **PLUG (+12 %)**, and **MRNA (+18 %)**, leaving **53 % cash idle** and raising opportunity cost; these should have been added as new positions rather than only suggesting trades on existing tickers.  
+
+- **Data Quality Issues** – PLTR’s price used a **stale close of $139.47** versus the real market price of **$152.10 on 2026‑12‑14 (+9 %)**, and the system **hallucinated a $127.32 cost basis for NVDA** while the actual market price was **$207.14**, producing inaccurate profit calculations.  
+
+- **Risk Management** – **No stop‑loss orders** were attached to losing positions (VRT, SOFI, NVDA), exposing the portfolio to further downside; concentration is effectively **0 %** (equal weighting) but the **high cash drag** (53 %) reduces downside protection.  
+
+- **Cash Deployment** – With **$49,585 cash (53 % of portfolio)** sitting idle, the **90 % cash‑deployment target** is far from met; deploying cash into the missed‑opportunity stocks (AMAT, PLUG, MRNA) would improve the P&L and reduce the **‑6.4 % overall loss**.  
+
+- **Memory & Learning** – The model **built on prior analysis** by validating the AI‑chip exposure thesis (AMAT) and correctly flagging the VRT loss, but it **repeated the same hardware‑only thesis** without checking for new catalysts, indicating a need for a **catalyst‑screening step** before re‑using past theses.  
+
+- **Process Improvements – Real‑Time Data** – Integrate **live price feeds** (e.g., from Alpaca or Bloomberg) to avoid stale quotes; automatically refresh all ticker prices at the start of each run.  
+
+- **Process Improvements – Expanded Universe** – Broaden the recommendation engine to consider **stocks outside the current portfolio** (e.g., AMAT, PLUG, MRNA) and apply a **minimum‑move filter** (≥15 % intraday move) to surface fresh opportunities.  
+
+- **Process Improvements – Conviction & Stop‑Loss Rules** – Implement a **conviction‑score threshold** (e.g., only recommend 8+/10 if 3‑month volatility‑adjusted Sharpe > 1.0) and **auto‑attach trailing stop‑losses** (e.g., 15 % for long‑term positions) to all active recommendations.  
+
+- **Process Improvements – Cash‑Deployment Algorithm** – Add a **dynamic allocation engine** that prioritizes cash deployment toward high‑conviction, high‑momentum ideas while respecting a **maximum 20 % position size** to keep concentration risk low.  
+
+- **Process Improvements – Rating & Feedback Loop** – Refine the **market foresight rating system** (currently –2/100) to use a **weighted sentiment score** (news volume, options volume, implied volatility) and publish a **post‑run accuracy log** so users can see how past ratings correlated with actual outcomes.  
+
+These concrete, data‑driven adjustments should tighten conviction calibration, close data gaps, enforce risk controls, and turn the idle cash into productive, high‑conviction positions for the next run.
