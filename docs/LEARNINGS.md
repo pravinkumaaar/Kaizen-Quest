@@ -1,8 +1,6 @@
 ...[older entries archived in HISTORY/]
 
- leaving the portfolio exposed to tail risk.  
-
-- **Concentration risk is hidden** – although the concentration metric reads 0.0 %, the seven positions each represent roughly 14 % of the portfolio, with VRT and NVDA together accounting for ~ 82 % of total risk. Reducing VRT and adding diversified exposure (e.g., AMAT, new AI‑chip play) would lower portfolio volatility.  
+tration metric reads 0.0 %, the seven positions each represent roughly 14 % of the portfolio, with VRT and NVDA together accounting for ~ 82 % of total risk. Reducing VRT and adding diversified exposure (e.g., AMAT, new AI‑chip play) would lower portfolio volatility.  
 
 - **Memory and learning are not leveraged** – recent run memory shows identical portfolio values ($200,393) across three days with no evolution, indicating that prior analysis is not being incorporated into conviction scoring or position sizing.  
 
@@ -139,3 +137,6 @@ These concrete, data‑driven adjustments should tighten conviction calibration,
 - **Process Improvements – Cash Allocation Engine** – Create a **cash‑deployment optimizer** that prioritizes high‑conviction, low‑correlation opportunities until cash falls to the 90% target, while respecting max‑position limits and sector caps.  
 
 These concrete steps will tighten conviction calibration, close data gaps, improve risk controls, and ensure idle cash is efficiently turned into high‑potential opportunities, ultimately raising the quality of future recommendations.
+
+## Run: 2026-12-16 11:55:49 ET
+- **Conviction calibration:** 5 of the 6 8/10 picks missed the mark – N

@@ -2574,3 +2574,4 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-16 | MU | BUY | $743.26 | $950.00 | 8/10 | Active | - | Why: Memory cycle inflection + HBM3E dominance for AI. Earnings TOMORROW (12/17  |
 | 2026-12-16 | FCX | BUY | N/A | $58.00 | 8/10 | Active | - | Why: Once-in-a-decade copper setup. Global deficit 500kt/yr by 2027 (IEA). AI da |
 | 2026-12-16 | GLDM | BUY | N/A | $62.00 | 9/10 | Active | - | Why: Mandatory 10% portfolio hedge. US debt/GDP 125%, interest > defense spendin |
+| 2026-12-16 | AVGO | BUY | $349.95 | $460.00 | 9/10 | Active | - | Why: Broadcom (AVGO) is a dominant supplier of semiconductor solutions for data‑ |
