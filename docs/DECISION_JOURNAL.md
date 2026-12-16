@@ -2564,3 +2564,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-15 | PLTR | BUY | $175.89 | N/A | 8/10 | Active | - | Why: Palantir has been your best performer (+180%) but now represents 48.5% of p |
 | 2026-12-15 | MU | BUY | $739.65 | N/A | 6/10 | Active | - | Why: Micron is your second-best performer (+95%) with earnings imminent. Memory  |
 | 2026-12-15 | EEM | BUY | $41.20 | N/A | 7/10 | Active | - | Why: EM valuations at 12x P/E vs 20x for S&P. Dollar peaking + Fed cuts in 2027  |
+| 2026-12-16 | PLTR | BUY | $177.96 | N/A | 8/10 | Active | - | Why: PLTR has been a stellar performer (+184%) but now represents 43.6% of the p |
+| 2026-12-16 | APLD | BUY | $36.35 | N/A | 7/10 | Active | - | Why: APLD has outperformed (+205%) but has earnings in 20 days. Given the uncert |
+| 2026-12-16 | GOOGL | BUY | $153.50 | N/A | 9/10 | Active | - | Why: Google’s DeepMind innovations and ecosystem strength create a compelling lo |
+| 2026-12-16 | MU | BUY | $743.26 | N/A | 7/10 | Active | - | Why: MU has earnings in 1 day and has been a strong performer (+96%). Given the  |
+| 2026-12-16 | AVGO | BUY | $349.95 | N/A | 9/10 | Active | - | Why: AVGO is a leader in semiconductors with strong pricing power and margin exp |
