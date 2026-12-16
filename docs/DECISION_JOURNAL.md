@@ -2569,3 +2569,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-16 | GOOGL | BUY | $153.50 | N/A | 9/10 | Active | - | Why: Google’s DeepMind innovations and ecosystem strength create a compelling lo |
 | 2026-12-16 | MU | BUY | $743.26 | N/A | 7/10 | Active | - | Why: MU has earnings in 1 day and has been a strong performer (+96%). Given the  |
 | 2026-12-16 | AVGO | BUY | $349.95 | N/A | 9/10 | Active | - | Why: AVGO is a leader in semiconductors with strong pricing power and margin exp |
+| 2026-12-16 | PLTR | BUY | $177.96 | $20.00 | 10/10 | Active | - | Why: Position sizing discipline, not bearish thesis. PLTR at 48.8% violates ever |
+| 2026-12-16 | SMCI | BUY | $21.09 | $15.00 | 9/10 | Active | - | Why: Accounting controls failure (delayed 10-K, auditor resignation), Nasdaq del |
+| 2026-12-16 | MU | BUY | $743.26 | $950.00 | 8/10 | Active | - | Why: Memory cycle inflection + HBM3E dominance for AI. Earnings TOMORROW (12/17  |
+| 2026-12-16 | FCX | BUY | N/A | $58.00 | 8/10 | Active | - | Why: Once-in-a-decade copper setup. Global deficit 500kt/yr by 2027 (IEA). AI da |
+| 2026-12-16 | GLDM | BUY | N/A | $62.00 | 9/10 | Active | - | Why: Mandatory 10% portfolio hedge. US debt/GDP 125%, interest > defense spendin |

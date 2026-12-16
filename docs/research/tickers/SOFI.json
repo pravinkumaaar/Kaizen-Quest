@@ -1,29 +1,29 @@
 {
   "ticker": "SOFI",
   "first_researched": "2026-05-22T14:47:21.227593",
-  "last_researched": "2026-12-15T11:29:17.684383",
-  "research_count": 328,
+  "last_researched": "2026-12-16T05:54:42.148204",
+  "research_count": 329,
   "research_depth_score": 6,
   "last_research_type": "moderate",
-  "last_price": 12.45,
+  "last_price": 12.04,
   "catalysts": [
     {
       "catalyst": "Analyst estimates available",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-15T11:29:17.684383"
+      "last_verified": "2026-12-16T05:54:42.148204"
     },
     {
       "catalyst": "Earnings history tracked",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-15T11:29:17.684383"
+      "last_verified": "2026-12-16T05:54:42.148204"
     },
     {
       "catalyst": "Sector performance analyzed",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-15T11:29:17.684383"
+      "last_verified": "2026-12-16T05:54:42.148204"
     }
   ],
   "facts": [
@@ -1295,47 +1295,56 @@
       "first_verified": "2026-12-15T11:28:04.139463",
       "last_verified": "2026-12-15T11:29:17.684383",
       "verification_count": 1
+    },
+    {
+      "claim": "SOFI trading at $12.04 (-3.29%)",
+      "type": "price",
+      "initial_confidence": 0.95,
+      "source": "polygon",
+      "first_verified": "2026-12-16T05:53:28.566334",
+      "last_verified": "2026-12-16T05:54:42.148204",
+      "verification_count": 1
     }
   ],
   "thesis_history": [],
   "risks": [],
   "competitive_position": {
     "ticker": "SOFI",
-    "timestamp": "2026-12-15 11:28:52",
+    "timestamp": "2026-12-16 05:54:16",
     "methodology": "Competitive landscape mapping with moat assessment",
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "data_sources_used": [
-    "insider_trades_contrarian",
-    "earnings_history",
-    "price_target",
-    "macro_rotation",
-    "competitive_landscape",
-    "congressional",
-    "valuation_multiples",
     "risk_assessment",
-    "recommendation_trends",
-    "earnings_momentum",
-    "industry_pe",
-    "analyst_estimates",
-    "insider_trades",
-    "dcf",
-    "sector_rotation",
-    "technical_indicators",
-    "treasury_rates",
-    "cashflow",
-    "aggregate_indicators",
-    "insider_sentiment",
+    "competitive_landscape",
+    "macro_rotation",
     "income_statement",
-    "balance_sheet",
-    "sector_performance",
-    "supply_chain",
+    "analyst_estimates",
+    "earnings_history",
     "institutional",
-    "market_sentiment",
+    "valuation_multiples",
+    "sector_rotation",
+    "price_target",
     "esg",
+    "insider_trades_contrarian",
+    "insider_trades",
+    "comps_analysis",
+    "dcf",
+    "technical_indicators",
+    "industry_pe",
+    "earnings_momentum",
+    "cashflow",
+    "sector_performance",
     "negative_news",
+    "balance_sheet",
     "financial_ratios",
-    "comps_analysis"
+    "aggregate_indicators",
+    "supply_chain",
+    "congressional",
+    "insider_sentiment",
+    "treasury_rates",
+    "market_sentiment",
+    "recommendation_trends"
   ],
   "research_gaps": [],
   "contrarian_signals": []
