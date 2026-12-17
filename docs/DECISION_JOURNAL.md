@@ -2581,3 +2581,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-17 | COP | BUY | N/A | N/A | 9/10 | Active | - | THESIS: ConocoPhillips is positioned to capture sustained high oil prices and di |
 | 2026-12-17 | GLD | BUY | N/A | N/A | 8/10 | Active | - | THESIS: Gold remains a compelling inflation hedge and safe‑haven asset as centra |
 | 2026-12-17 | ACN | BUY | N/A | N/A | 8/10 | Active | - | THESIS: Accenture’s strong digital‑transformation services and recurring‑revenue |
+| 2026-12-17 | PLTR | BUY | $182.96 | $38842.00 | 8/10 | Active | - | Why: Palantir Technologies has been the portfolio's runaway winner at 48.6% expo |
+| 2026-12-17 | NBIS | BUY | $93.40 | $112.00 | 7/10 | Active | - | Why: Nabis Holdings is a lesser-known AI infrastructure play (5.1% of portfolio, |
+| 2026-12-17 | EWW | BUY | N/A | N/A | 7/10 | Active | - | Why: iShares MSCI Mexico ETF offers diversification into the manufacturing reloc |

@@ -1,8 +1,6 @@
 ...[older entries archived in HISTORY/]
 
-threshold is not yet calibrated to the portfolio’s risk profile.  
-
-- **Thesis Journal Review** – The journal is empty, so we have **no baseline** to assess whether past 8‑conviction theses were validated; this lack hampers calibration and makes it impossible to see patterns of success vs. failure.  
+ailure.  
 
 - **Missed Opportunities** – The report limited suggestions to the **7 existing holdings**, ignoring **high‑conviction ideas** such as **CRWD** (cloud security, upcoming product launch) and **TSM** (semiconductor foundry with strong earnings momentum) that could have improved diversification and upside.  
 
@@ -101,3 +99,7 @@ These concrete, data‑driven adjustments will tighten conviction calibration, c
 - **Process Improvements – Memory Capture** – Integrate an event‑driven memory module that logs the specific catalyst (earnings surprise, product launch, macro news) for each price move, linking the +$9,250 gain to its source and preventing repetitive, undifferentiated research.  
 
 - **Process Improvements – Reporting Structure** – Reorder recommendations by impact (biggest news/price move first) and include a “Portfolio Fit” score that evaluates how each new idea aligns with current holdings, cash level, and concentration limits, making the report more actionable for the user.
+
+## Run: 2026-12-17 07:42:28 ET
+- **What Worked Well:** The PLTR recommendation (8/10 conviction, price $139.47 → $187.00, +34.08%) used up‑to‑date pricing and a clear AI‑payments thesis, earning a 9.2/10 rating.  
+- **What Worked Well:** The LEAP options analysis for NVDA (8/10 conviction,
