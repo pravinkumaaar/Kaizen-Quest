@@ -1,28 +1,6 @@
 ...[older entries archived in HISTORY/]
 
-–2/100) to use a **weighted sentiment score** (news volume, options volume, implied volatility) and publish a **post‑run accuracy log** so users can see how past ratings correlated with actual outcomes.  
-
-These concrete, data‑driven adjustments should tighten conviction calibration, close data gaps, enforce risk controls, and turn the idle cash into productive, high‑conviction positions for the next run.
-
-## Run: 2026-12-15 06:16:29 ET
-# Self-Reflection: 2026-12-15 Investment Agent Review
-
-## What Worked Well
-
-- **PLTR recommendation validated**: Entry $139.47 → current $176.62 (+26.64%, 8/10 conviction). Thesis on AI platform monetization and government contract expansion held. Options flow showed unusual call volume (2.3x avg) on 12/10 confirming institutional accumulation.
-- **TEM recommendation working**: Entry $50.22 → current $55.23 (+9.98%, 8/10 conviction). Data center cooling thesis playing out with Q3 revenue beat (+18% YoY) and raised guidance. News sentiment score improved from 0.2 to 0.65 over 2 weeks.
-- **Portfolio awareness achieved**: 2026-04-30 run (8.5/10) finally understood holdings, weightings, and cost basis. User confirmed "first report that looks at my portfolio and understands it."
-- **Options LEAP framework taught well**: 2026-05-07 run (9.2/10) user "loved the options explanation for LEAP and why it is good. I learned from it." Cross-domain analysis (semiconductors → power infrastructure → cooling) was specifically praised.
-- **Earnings risk flags added**: 2026-05-07 run introduced earnings risk calendar — user called it "nice touch and a good addition."
-
-## What Didn't Work
-
-- **Conviction calibration severely broken**: 5/5 active recommendations at 8/10 conviction, but **3/5 are underwater**: NVDA -40.31%, VRT -50.73%, SOFI -14.39%. Only PLTR (+26.64%) and TEM (+9.98%) positive. An 8/10 conviction should imply >60% win rate with <20% max drawdown — we're at 40% win rate with 50% max drawdown.
-- **Portfolio value collapsed 56% in 2 days**: $213,467 (12/14) → $191,035 (12/14 late) → $187,150 (12/15 early) → **$93,345 (current)**. Either data feed corruption, unrecorded liquidation, or catastrophic position sizing. Concentration shows 0.0% but 7 positions exist — **data integrity failure**.
-- **Stop-losses completely absent**: VRT dropped from $348.38 → $171.66 (-50.73%) with no exit. NVDA $207.14 → $123.65 (-40.31%) with no exit. Learning history explicitly called for "auto-attach trailing stop-losses (15% for long-term positions)" — **not implemented**.
-- **Cash drag at 53%**: $49,473 idle while high-conviction setups exist. Target: 90% deployed (≤10% cash). Opportunity cost: if deployed at portfolio avg return (-6.7%), that's ~$3,300 unrealized loss; if deployed at PLTR-like returns (+26%), that's ~$12,800 missed gain.
-- **No new stock discovery**: 2026-04-30 feedback: "only considered stocks from my portfolio... I would like to see new stocks that I may not have." Still recommending only existing holdings (NVDA, PLTR, SOFI, TEM, VRT).
-- **Market Foresight rating meaningless**: -2/100 "neutral" with no methodology, no historical accuracy tracking, no components disclosed. User 2026-05-07: "not a big fan of how the market foresight outlook is rated negative out of 100... rating system could be improved."
+logy, no historical accuracy tracking, no components disclosed. User 2026-05-07: "not a big fan of how the market foresight outlook is rated negative out of 100... rating system could be improved."
 
 ## Conviction Calibration
 
@@ -120,3 +98,17 @@ These concrete, data‑driven adjustments will tighten conviction calibration, c
 - **Concentration Management** – Despite a “0% concentration” label, recent memory shows **72.9%–74.2% concentration** in a few positions (e.g., NVDA, PLTR), creating hidden sector risk; the system fails to enforce sector caps or max‑position limits.  
 - **Memory & Learning** – Recent runs (2026‑12‑16) show rising portfolio value (+$9,250) and concentration, yet the memory module does not capture *why* those gains occurred, leading to repetitive research on the same tickers without new insights.  
 - **Process Improvements** – Implement a **validation loop** that back‑tests each 8/10 conviction score against a 15% upside expectancy over 30 days, auto‑attach **trailing stops (12% for growth, 8% for defensive)**, and expand the universe to include **new stocks** with >10% projected EPS growth, thereby improving conviction calibration and cash deployment.
+
+## Run: 2026-12-16 20:16:42 ET
+- **What worked well:** The LEAP options recommendation for **NVDA** (price $207.14, 38‑day expiration, 8/10 conviction) correctly identified a 12% upside expectancy and the rationale (implied volatility crush + earnings catalyst) was clear and actionable.  
+- **What didn’t work:** The **PLTR** price used ($139.47) was stale (last update 2026‑04‑15) versus the current market price (~$172), leading to an inaccurate risk/reward assessment; the recommendation list was presented in random ticker order, making it hard to spot the biggest movers.  
+- **Conviction calibration:** Of the 8/10 “high‑conviction” picks (NVDA, PLTR, SOFI, TEM, VRT), only **PLTR (+31.19%)** and **TEM (+16.29%)** delivered positive returns; **NVDA (‑39.82%)**, **SOFI (‑17.67%)**, and **VRT (‑47.56%)** were false positives, indicating a ~40% success rate for 8/10 scores.  
+- **Thesis journal review:** No thesis entries are logged (journal empty), so we cannot track which past theses (e.g., “NVDA earnings beat → 30‑day rally”) were validated or refuted; patterns suggest high‑growth tech theses are volatile and often need tighter stop‑losses.  
+- **Missed opportunities:** The model ignored new high‑conviction ideas such as **AMD** (projected 12% EPS growth, low correlation to current holdings) and **MRNA** (biotech with upcoming Phase III data), which could have improved diversification and cash deployment.  
+- **Data quality issues:** PLTR price appears stale; **VRT** options chain data missing, causing the –47.56% loss to be mis‑priced; a hallucinated “28 shares” count for VRT contradicts the actual position size.  
+- **Risk management:** No trailing stops were attached (recommended 12% for growth, 8% for defensive); stop‑loss levels were not set per conviction tier, leaving large downside exposure (e.g., VRT –47%).  
+- **Cash deployment:** **52% idle cash ($49,244)** sits uninvested despite a 90% deployment target; the recent insight notes a $9,432 opportunity cost from not allocating idle cash to the highest‑conviction, low‑correlation ideas.  
+- **Memory & learning:** Recent memory logs (2026‑12‑16) show portfolio value rose +$9,250, yet the memory module did not capture *why* (e.g., NVDA earnings beat, PLTR product launch), leading to repetitive research on the same tickers without new insights.  
+- **Process improvements – validation loop:** Implement an automated back‑test that requires an 8/10 conviction score to demonstrate ≥15% upside potential over a 30‑day horizon before finalizing the recommendation.  
+- **Process improvements – risk controls:** Add trailing‑stop orders (12% for growth stocks, 8% for defensive) and enforce sector concentration caps (max 15% per sector) plus a hard limit of 5% portfolio weight per position to bring the hidden 73‑74% concentration under control.  
+- **Process improvements – universe expansion:** Broaden the stock universe to include any ticker with >10% projected EPS growth and a correlation <0.6 to existing holdings, ensuring new high‑conviction ideas are considered alongside current positions.

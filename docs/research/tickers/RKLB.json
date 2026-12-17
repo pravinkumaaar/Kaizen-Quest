@@ -1,29 +1,29 @@
 {
   "ticker": "RKLB",
   "first_researched": "2026-05-22T16:42:14.313795",
-  "last_researched": "2026-12-04T19:00:35.420372",
-  "research_count": 208,
+  "last_researched": "2026-12-17T01:28:14.822393",
+  "research_count": 209,
   "research_depth_score": 6,
   "last_research_type": "moderate",
-  "last_price": 60.13,
+  "last_price": 53.79,
   "catalysts": [
     {
       "catalyst": "Analyst estimates available",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-04T19:00:35.420372"
+      "last_verified": "2026-12-17T01:28:14.822393"
     },
     {
       "catalyst": "Earnings history tracked",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-04T19:00:35.420372"
+      "last_verified": "2026-12-17T01:28:14.822393"
     },
     {
       "catalyst": "Sector performance analyzed",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-04T19:00:35.420372"
+      "last_verified": "2026-12-17T01:28:14.822393"
     }
   ],
   "facts": [
@@ -1115,47 +1115,56 @@
       "first_verified": "2026-12-04T18:59:46.449680",
       "last_verified": "2026-12-04T19:00:35.420372",
       "verification_count": 1
+    },
+    {
+      "claim": "RKLB trading at $53.79 (-5.66%)",
+      "type": "price",
+      "initial_confidence": 0.95,
+      "source": "polygon",
+      "first_verified": "2026-12-17T01:27:26.642211",
+      "last_verified": "2026-12-17T01:28:14.822393",
+      "verification_count": 1
     }
   ],
   "thesis_history": [],
   "risks": [],
   "competitive_position": {
     "ticker": "RKLB",
-    "timestamp": "2026-12-04 18:59:57",
+    "timestamp": "2026-12-17 01:27:38",
     "methodology": "Competitive landscape mapping with moat assessment",
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "data_sources_used": [
-    "aggregate_indicators",
-    "negative_news",
-    "risk_assessment",
-    "competitive_landscape",
-    "supply_chain",
-    "technical_indicators",
-    "congressional",
-    "recommendation_trends",
-    "treasury_rates",
-    "comps_analysis",
-    "industry_pe",
-    "insider_trades",
-    "valuation_multiples",
-    "macro_rotation",
-    "financial_ratios",
-    "income_statement",
-    "institutional",
-    "cashflow",
-    "earnings_momentum",
     "market_sentiment",
-    "earnings_history",
-    "analyst_estimates",
-    "insider_sentiment",
-    "sector_rotation",
+    "risk_assessment",
+    "treasury_rates",
+    "earnings_momentum",
+    "macro_rotation",
+    "supply_chain",
     "balance_sheet",
     "price_target",
     "insider_trades_contrarian",
-    "dcf",
+    "recommendation_trends",
     "esg",
-    "sector_performance"
+    "congressional",
+    "financial_ratios",
+    "negative_news",
+    "institutional",
+    "valuation_multiples",
+    "income_statement",
+    "comps_analysis",
+    "sector_performance",
+    "insider_sentiment",
+    "insider_trades",
+    "cashflow",
+    "aggregate_indicators",
+    "analyst_estimates",
+    "sector_rotation",
+    "technical_indicators",
+    "earnings_history",
+    "dcf",
+    "industry_pe",
+    "competitive_landscape"
   ],
   "research_gaps": [],
   "contrarian_signals": []

@@ -2578,3 +2578,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-17 | PLTR | BUY | $182.96 | N/A | 8/10 | Active | - | Why: Palantir has become dangerously overweight (47.4% of portfolio) despite str |
 | 2026-12-17 | MU | BUY | $801.79 | N/A | 7/10 | Active | - | Why: Micron's implied move is ±9% but memory cycle is well-telegraphed. IV crush |
 | 2026-12-17 | SNX | BUY | N/A | N/A | 7/10 | Active | - | Why: SYNNEX (now TD Synnex) trades at 0.2x revenue while peers at 0.8x. AI serve |
+| 2026-12-17 | COP | BUY | N/A | N/A | 9/10 | Active | - | THESIS: ConocoPhillips is positioned to capture sustained high oil prices and di |
+| 2026-12-17 | GLD | BUY | N/A | N/A | 8/10 | Active | - | THESIS: Gold remains a compelling inflation hedge and safe‑haven asset as centra |
+| 2026-12-17 | ACN | BUY | N/A | N/A | 8/10 | Active | - | THESIS: Accenture’s strong digital‑transformation services and recurring‑revenue |
