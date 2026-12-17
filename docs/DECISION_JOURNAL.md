@@ -2575,3 +2575,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-16 | FCX | BUY | N/A | $58.00 | 8/10 | Active | - | Why: Once-in-a-decade copper setup. Global deficit 500kt/yr by 2027 (IEA). AI da |
 | 2026-12-16 | GLDM | BUY | N/A | $62.00 | 9/10 | Active | - | Why: Mandatory 10% portfolio hedge. US debt/GDP 125%, interest > defense spendin |
 | 2026-12-16 | AVGO | BUY | $349.95 | $460.00 | 9/10 | Active | - | Why: Broadcom (AVGO) is a dominant supplier of semiconductor solutions for data‑ |
+| 2026-12-17 | PLTR | BUY | $182.96 | N/A | 8/10 | Active | - | Why: Palantir has become dangerously overweight (47.4% of portfolio) despite str |
+| 2026-12-17 | MU | BUY | $801.79 | N/A | 7/10 | Active | - | Why: Micron's implied move is ±9% but memory cycle is well-telegraphed. IV crush |
+| 2026-12-17 | SNX | BUY | N/A | N/A | 7/10 | Active | - | Why: SYNNEX (now TD Synnex) trades at 0.2x revenue while peers at 0.8x. AI serve |

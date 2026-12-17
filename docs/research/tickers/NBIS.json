@@ -1,29 +1,29 @@
 {
   "ticker": "NBIS",
   "first_researched": "2026-05-22T16:40:15.629640",
-  "last_researched": "2026-12-09T06:47:41.348089",
-  "research_count": 274,
+  "last_researched": "2026-12-17T00:06:45.000725",
+  "research_count": 275,
   "research_depth_score": 6,
   "last_research_type": "moderate",
-  "last_price": 92.535,
+  "last_price": 85.57,
   "catalysts": [
     {
       "catalyst": "Analyst estimates available",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-09T06:47:41.348089"
+      "last_verified": "2026-12-17T00:06:45.000725"
     },
     {
       "catalyst": "Earnings history tracked",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-09T06:47:41.348089"
+      "last_verified": "2026-12-17T00:06:45.000725"
     },
     {
       "catalyst": "Sector performance analyzed",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-09T06:47:41.348089"
+      "last_verified": "2026-12-17T00:06:45.000725"
     }
   ],
   "facts": [
@@ -1232,47 +1232,56 @@
       "first_verified": "2026-12-09T06:45:59.945159",
       "last_verified": "2026-12-09T06:47:41.348089",
       "verification_count": 1
+    },
+    {
+      "claim": "NBIS trading at $85.57 (+1.39%)",
+      "type": "price",
+      "initial_confidence": 0.95,
+      "source": "polygon",
+      "first_verified": "2026-12-17T00:05:06.386519",
+      "last_verified": "2026-12-17T00:06:45.000725",
+      "verification_count": 1
     }
   ],
   "thesis_history": [],
   "risks": [],
   "competitive_position": {
     "ticker": "NBIS",
-    "timestamp": "2026-12-09 06:47:07",
+    "timestamp": "2026-12-17 00:06:13",
     "methodology": "Competitive landscape mapping with moat assessment",
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "data_sources_used": [
-    "price_target",
-    "insider_sentiment",
-    "industry_pe",
-    "insider_trades_contrarian",
-    "market_sentiment",
-    "valuation_multiples",
-    "sector_performance",
-    "earnings_momentum",
-    "balance_sheet",
-    "negative_news",
-    "competitive_landscape",
-    "congressional",
-    "aggregate_indicators",
-    "treasury_rates",
-    "sector_rotation",
-    "income_statement",
-    "comps_analysis",
-    "recommendation_trends",
-    "financial_ratios",
-    "risk_assessment",
-    "esg",
-    "analyst_estimates",
-    "macro_rotation",
-    "dcf",
-    "cashflow",
-    "supply_chain",
-    "institutional",
     "earnings_history",
+    "negative_news",
+    "macro_rotation",
+    "risk_assessment",
+    "analyst_estimates",
+    "industry_pe",
+    "income_statement",
+    "recommendation_trends",
+    "earnings_momentum",
+    "cashflow",
+    "technical_indicators",
+    "balance_sheet",
+    "comps_analysis",
+    "dcf",
+    "treasury_rates",
+    "aggregate_indicators",
     "insider_trades",
-    "technical_indicators"
+    "financial_ratios",
+    "esg",
+    "insider_trades_contrarian",
+    "sector_performance",
+    "institutional",
+    "market_sentiment",
+    "supply_chain",
+    "competitive_landscape",
+    "valuation_multiples",
+    "sector_rotation",
+    "congressional",
+    "insider_sentiment",
+    "price_target"
   ],
   "research_gaps": [],
   "contrarian_signals": []
