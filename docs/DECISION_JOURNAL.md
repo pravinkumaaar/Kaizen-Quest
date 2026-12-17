@@ -2584,3 +2584,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-17 | PLTR | BUY | $182.96 | $38842.00 | 8/10 | Active | - | Why: Palantir Technologies has been the portfolio's runaway winner at 48.6% expo |
 | 2026-12-17 | NBIS | BUY | $93.40 | $112.00 | 7/10 | Active | - | Why: Nabis Holdings is a lesser-known AI infrastructure play (5.1% of portfolio, |
 | 2026-12-17 | EWW | BUY | N/A | N/A | 7/10 | Active | - | Why: iShares MSCI Mexico ETF offers diversification into the manufacturing reloc |
+| 2026-12-17 | PLTR | BUY | $189.22 | N/A | 8/10 | Active | - | Why: Palantir has been your golden goose (+201.9%), but now represents dangerous |
+| 2026-12-17 | CCL | BUY | $24.50 | N/A | 7/10 | Active | - | Why: Carnival Corp has been oversold (-32% from highs) despite record bookings a |
+| 2026-12-17 | EIDO | BUY | $38.90 | N/A | 7/10 | Active | - | Why: Indonesia is the next AI hardware hub with 1) Nickel reserves (key for batt |
