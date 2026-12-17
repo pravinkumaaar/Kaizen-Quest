@@ -2587,3 +2587,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-17 | PLTR | BUY | $189.22 | N/A | 8/10 | Active | - | Why: Palantir has been your golden goose (+201.9%), but now represents dangerous |
 | 2026-12-17 | CCL | BUY | $24.50 | N/A | 7/10 | Active | - | Why: Carnival Corp has been oversold (-32% from highs) despite record bookings a |
 | 2026-12-17 | EIDO | BUY | $38.90 | N/A | 7/10 | Active | - | Why: Indonesia is the next AI hardware hub with 1) Nickel reserves (key for batt |
+| 2026-12-17 | PLTR | BUY | $195.74 | $24.00 | 10/10 | Active | - | Why: Position is 48.5% of portfolio — a single-stock risk that violates every ri |
+| 2026-12-17 | INDA | BUY | N/A | $65.00 | 8/10 | Active | - | Why: Structural 20-year tailwind — India is the only major economy with demograp |
+| 2026-12-17 | GLD | BUY | N/A | $290.00 | 7/10 | Active | - | Why: Portfolio insurance with positive carry — zero correlation to tech/AI, bene |
+| 2026-12-17 | WS | BUY | N/A | $40.00 | 7/10 | Active | - | Why: Earnings catalyst in 6 days (Dec 23) — steel processor with exposure to aut |
+| 2026-12-17 | MU | BUY | $138.29 | N/A | 8/10 | Active | - | Why: Earnings TODAY after close — memory cycle inflection (HBM3E ramp, DRAM pric |
