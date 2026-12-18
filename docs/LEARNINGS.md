@@ -1,21 +1,6 @@
 ...[older entries archived in HISTORY/]
 
-ount for VRT contradicts the actual position size.  
-- **Risk management:** No trailing stops were attached (recommended 12% for growth, 8% for defensive); stop‑loss levels were not set per conviction tier, leaving large downside exposure (e.g., VRT –47%).  
-- **Cash deployment:** **52% idle cash ($49,244)** sits uninvested despite a 90% deployment target; the recent insight notes a $9,432 opportunity cost from not allocating idle cash to the highest‑conviction, low‑correlation ideas.  
-- **Memory & learning:** Recent memory logs (2026‑12‑16) show portfolio value rose +$9,250, yet the memory module did not capture *why* (e.g., NVDA earnings beat, PLTR product launch), leading to repetitive research on the same tickers without new insights.  
-- **Process improvements – validation loop:** Implement an automated back‑test that requires an 8/10 conviction score to demonstrate ≥15% upside potential over a 30‑day horizon before finalizing the recommendation.  
-- **Process improvements – risk controls:** Add trailing‑stop orders (12% for growth stocks, 8% for defensive) and enforce sector concentration caps (max 15% per sector) plus a hard limit of 5% portfolio weight per position to bring the hidden 73‑74% concentration under control.  
-- **Process improvements – universe expansion:** Broaden the stock universe to include any ticker with >10% projected EPS growth and a correlation <0.6 to existing holdings, ensuring new high‑conviction ideas are considered alongside current positions.
-
-## Run: 2026-12-17 00:21:06 ET
-- **What Worked Well** – The PLTR recommendation (8/10 conviction, entry $139.47, current $184.90, +32.57% unrealized) used up‑to‑date market data from Alpaca and a clear product‑launch thesis, delivering a strong upside; TEM (entry $50.22, current $59.01, +17.51%) similarly showed disciplined entry based on earnings momentum and a well‑explained options‑LEAP structure, proving that high‑conviction picks can generate real gains.  
-
-- **What Didn't Work** – PLTR’s price was quoted as $139.47 (old) while the actual market price was $184.90, causing a misleading risk/reward assessment; the recommendation list ordered tickers randomly instead of highlighting those with the biggest news or price moves, leaving the user blind to urgent repositioning signals; the portfolio’s 73‑74% hidden concentration (despite a reported 0% concentration) was never flagged, indicating a failure to monitor true exposure.  
-
-- **Conviction Calibration** – Four 8/10 picks were examined: PLTR (+32.57%) validated the high conviction, TEM (+17.51%) also validated, but SOFI (‑17.05%) and VRT (‑46.90%) were false positives, showing that an 8/10 score does not guarantee upside and that thesis validation (e.g., earnings beat, product launch) was insufficient for SOFI and VRT.  
-
-- **Thesis Journal Review** – No explicit thesis entries were recorded in the provided journal, yet the memory log shows repeated focus on the same tickers (PLTR, SOFI, TEM) without capturing the underlying drivers (e.g., NVDA earnings beat, PLTR product launch), indicating that past theses have not been systematically validated or refuted, leading to redundant research cycles.  
+cles.  
 
 - **Missed Opportunities** – The analysis ignored high‑growth ideas such as NVDA (recent earnings beat) and other sectors with >10% projected EPS growth and low correlation to existing holdings; also, no new stock suggestions were offered beyond the existing 7 positions, leaving ~52% cash idle and an opportunity cost of ~4.5% portfolio value.  
 
@@ -114,3 +99,28 @@ ount for VRT contradicts the actual position size.
 - **Need for a thesis‑validation log** – Implement a log that records each thesis’s conviction score, actual P&L, and date of last update; this will let us see that the VRT thesis (high upside) was refuted and the SOFI thesis (bearish) was overly optimistic.  
 
 - **Process improvements for next run** – 1) Integrate live price, options chain, and earnings‑calendar feeds daily; 2) Enforce a 15 % max weight per ticker and rebalance to achieve ~10 % cash; 3) Add automatic 10‑15 % stop‑loss orders; 4) Expand the recommendation engine to scan the entire investable universe for low‑correlation, high‑conviction ideas; 5) Build a research‑queue that only re‑opens a
+
+## Run: 2026-12-17 19:11:03 ET
+- **What Worked Well** – The **PLTR** (price $139.47 → $193.00, +38.38%) and **TEM** (price $50.22 → $64.45, +28.34%) were high‑conviction (8/10) long‑term picks that beat the market, showing the thesis‑driven approach can generate asymmetric upside when the catalyst (AI‑chip demand for PLTR, semiconductor cycle for TEM) materialises.  
+
+- **What Didn't Work** – **VRT** (price $348.38 → $185.90, –46.64%) and **NVDA** (price $207.14 → $134.65, –35.00%) were also 8/10 convictions but posted large losses, indicating over‑optimistic entry points and missing stop‑loss protection.  
+
+- **Conviction Calibration** – Only **2 of the 6 listed 8/10 picks** (PLTR, TEM) delivered >20% returns; the other four (NVDA, SOFI, VRT, unnamed) were false positives, confirming that an 8/10 conviction score is not a reliable predictor without tighter thesis validation.  
+
+- **Thesis Journal Review** – Validated theses: **PLTR** (AI‑platform growth), **TEM** (semiconductor recovery), **Unnamed $798 stock** (+22.46%). Refuted theses: **VRT** (high‑ upside AI‑chip play), **SOFI** (bearish fintech rally), **NVDA** (AI‑leader upside). Pattern: high‑conviction calls on sectors with clear near‑term catalysts (AI, semiconductors) succeeded; those on speculative consumer‑tech or heavily leveraged firms failed.  
+
+- **Missed Opportunities** – The run ignored **new high‑momentum ideas** such as a cloud‑AI chip maker (e.g., **AMD** or **ASML**) or a biotech with an upcoming FDA decision (e.g., **MRNA**). Adding these could have reduced cash drag and improved diversification.  
+
+- **Data Quality Issues** – The options chain for **VRT** and **NVDA** was reported as “broken” (no Greeks, stale bid‑ask spreads), and the price for **PLTR** in the earlier 4/22 alert was outdated, suggesting inconsistent live‑data feeds.  
+
+- **Risk Management** – No stop‑loss orders (≥10‑15%) were attached to any of the active positions; the **VRT** loss could have been limited to ~15% of its position size, preserving ~$2.8 k of capital.  
+
+- **Concentration Management** – Although the portfolio reports 0.0% concentration, the **VRT** holding (~$9.7 k, ~10% of total) and **PLTR** (~$8.2 k) create hidden concentration risk; a 15% max‑weight rule would cap each at ~$14.5 k, forcing a rebalance.  
+
+- **Cash Deployment** – Cash stands at **51%** ($49.4 k) of the $96.9 k portfolio, far above the 10% target. Deploying just 30% of idle cash (≈$15 k) into the two strongest ideas (PLTR, TEM) would lower cash to ~38% and move the portfolio toward the 90% deployment goal.  
+
+- **Memory & Learning** – The last three runs (Dec 17) show near‑identical portfolio values ($210 k‑$212 k) with the same 7‑position makeup, indicating **redundant research** on the same tickers without fresh catalysts; a research‑queue that only re‑opens a ticker after a new catalyst (earnings, FDA, product launch) is needed.  
+
+- **Process Improvements – Data** – Integrate real‑time price, options‑chain, and earnings‑calendar APIs (e.g., Bloomberg, Tradier) to eliminate stale quotes and broken option data.  
+
+- **Process Improvements – Position Sizing** – Enforce a **15% maximum weight
