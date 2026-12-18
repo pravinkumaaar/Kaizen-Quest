@@ -2601,3 +2601,5 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-18 | PLTR | BUY | $203.99 | N/A | 9/10 | Active | - | Why: Palantir has been a massive winner (225% unrealized gain) but now represent |
 | 2026-12-18 | MU | BUY | $770.04 | N/A | 8/10 | Active | - | Why: Micron's 10% drop post-earnings looks overdone given DRAM pricing recovery  |
 | 2026-12-18 | SNX | BUY | N/A | N/A | 7/10 | Active | - | Why: SYNNEX (IT distribution) has beaten earnings 8 straight quarters and trades |
+| 2026-12-18 | PLTR | BUY | $203.49 | N/A | 8/10 | Active | - | Why: Palantir Technologies has been a moonshot for your portfolio (+224.7%), but |
+| 2026-12-18 | MU | BUY | $809.98 | N/A | 7/10 | Active | - | Why: Reported earnings 12/17 with strong DRAM pricing (HBM3E for AI servers driv |
