@@ -2603,3 +2603,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-18 | SNX | BUY | N/A | N/A | 7/10 | Active | - | Why: SYNNEX (IT distribution) has beaten earnings 8 straight quarters and trades |
 | 2026-12-18 | PLTR | BUY | $203.49 | N/A | 8/10 | Active | - | Why: Palantir Technologies has been a moonshot for your portfolio (+224.7%), but |
 | 2026-12-18 | MU | BUY | $809.98 | N/A | 7/10 | Active | - | Why: Reported earnings 12/17 with strong DRAM pricing (HBM3E for AI servers driv |
+| 2026-12-18 | PLTR | BUY | $203.68 | N/A | 8/10 | Active | - | Why: Palantir has been a massive winner (+225%) but now represents dangerous con |
+| 2026-12-18 | MU | BUY | $802.80 | N/A | 7/10 | Active | - | Why: Micron's selloff appears overdone given: 1) HBM3 memory leadership in AI se |
+| 2026-12-18 | EEM | BUY | $44.50 | $20.00 | 7/10 | Active | - | Why: EM valuations at 20-year low vs US (12x vs 21x) with: 1) Fed pivot coming 2 |
