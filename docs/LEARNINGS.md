@@ -1,31 +1,6 @@
 ...[older entries archived in HISTORY/]
 
-PLTR (+34%)** and **TEM (+27%)** outperformed, while **NVDA (‑35%)**, **VRT
-
-## Run: 2026-12-17 13:53:53 ET
-- **What Worked Well:** The 8/10 conviction long‑term picks **PLTR** ($139.47 → $193.95, **+39.06%**) and **TEM** ($50.22 → $65.16, **+29.75%**) delivered strong returns, confirming that high‑conviction thesis alignment with earnings momentum can be profitable.  
-
-- **What Didn't Work:** The same list contained clear false positives – **VRT** ($348.38 → $191.53, **‑45.02%**) and **NVDA** (‑35% loss) – because stale price data (VRT 2‑day old) and missing options‑chain details (NVDA) inflated risk perception and led to poor risk‑adjusted outcomes.  
-
-- **Conviction Calibration:** 5 of 7 active recommendations carried 8/10 conviction, yet only **PLTR (+34%)** and **TEM (+27%)** outperformed; the remaining 5 (including **NVDA** and **VRT**) were false positives, indicating a need for tighter conviction validation against recent fundamentals.  
-
-- **Thesis Journal Review:** The thesis journal is empty, so we cannot verify which past theses were validated or refuted; however, memory insights show that previous “AI‑driven growth” theses produced mixed results, suggesting that conviction scores should be re‑calibrated using actual P&L outcomes.  
-
-- **Missed Opportunities:** The recommendation engine limited suggestions to existing holdings, ignoring new high‑potential stocks (e.g., a cloud‑AI or fintech disruptor) that could have added asymmetric upside and reduced concentration risk.  
-
-- **Data Quality Issues:** PLTR price was current, but earlier runs displayed stale pricing; **VRT** price data was 2 days old, inflating the –44% loss calculation; **NVDA** options chain lacked expiration details, leading to hallucinated premium values.  
-
-- **Risk Management:** Portfolio reports 0.0% concentration, yet the top three positions (PLTR, NVDA, VRT) represent **≈68% of portfolio value**, violating diversification goals; stop‑losses are inadequate—SOFI only has a 15% stop‑loss, while VRT and NVDA have none, leaving large unrealized losses unchecked.  
-
-- **Cash Deployment:** Idle cash sits at **51% ($9,703 target ~10%)**; deploying roughly **40% of that idle cash (~$4,000)** into the two high‑conviction winners (PLTR, TEM) could cut the –2.3% P&L by ~3.0% and move the investment ratio toward the 90% target.  
-
-- **Memory & Learning:** The system repeatedly re‑evaluates the same tickers without integrating the latest earnings reports or news, wasting analytical cycles that could be spent on fresh opportunity scouting and learning new market themes.  
-
-- **Process Improvements:**  
-  1. **Integrate live‑data feeds** to refresh prices and options chains daily, eliminating stale data.  
-  2. **Automate stop‑loss setting** at 10‑15% for all positions to enforce risk controls.  
-  3. **Enforce a max single‑position weight of 15%** to curb concentration risk and bring the 68% exposure down.  
-  4. **Add a “new‑stock” recommendation engine** that screens the universe for recent earnings surprises, high‑conviction scores (≥8), and low correlation to existing holdings.  
+new‑stock” recommendation engine** that screens the universe for recent earnings surprises, high‑conviction scores (≥8), and low correlation to existing holdings.  
   5. **Implement a thesis‑validation log** recording P&L and conviction accuracy for each thesis, enabling calibration of conviction scores and identification of systematic bias.
 
 ## Run: 2026-12-17 15:16:58 ET
@@ -116,3 +91,17 @@ PLTR (+34%)** and **TEM (+27%)** outperformed, while **NVDA (‑35%)**, **VRT
 - **Missed opportunities:** the system filtered only existing portfolio holdings, ignoring top‑moving stocks (e.g., recent >5% volume spikes in AI/biotech sectors); broaden the universe to capture new high‑conviction ideas.  
 - **Learning & memory usage:** build a catalyst‑driven research queue that re‑opens a ticker only after material events (earnings, FDA approval, product launch), preventing redundant analysis on unchanged fundamentals.  
 - **Process improvements:** (1) integrate real‑time price, options, and earnings data APIs; (2) enforce 15% position‑size caps and automatic rebalancing; (3) add dynamic 15% trailing stop‑losses for high‑conviction picks; (4) maintain an up‑to‑date thesis journal; (5) track learning outcomes to refine conviction calibration.
+
+## Run: 2026-12-18 10:35:24 ET
+- **What Worked Well** – PLTR (price $139.47, +47.06% on 2026‑12‑18) and TEM (price $50.22, +35.71%) were high‑conviction 8/10 picks that actually outperformed, showing that the model can identify genuine upside when the thesis is sound.  
+- **What Didn't Work** – NVDA (price $207.14, –34.04%) and VRT (price $348.38, –45.40%) were also rated 8/10 but delivered large losses, indicating false‑positive high‑conviction signals.  
+- **Conviction Calibration** – Only 2 of the 5 8/10 picks (PLTR, TEM) validated; the other 3 were false positives, confirming that the current conviction scores are over‑confident and need tighter thresholds (e.g., require >15% upside expectancy before assigning 8+).  
+- **Thesis Journal Review** – The thesis journal is empty, so no historical validation can be performed; this prevents learning from past outcomes and makes it impossible to spot patterns of validated vs. refuted ideas.  
+- **Missed Opportunities** – The system limited recommendations to the existing 7 holdings, ignoring top‑moving stocks such as recent >5% volume spikes in AI/biotech (e.g., a recent 7% surge in **MRNA** or **SOUN** that could have offered asymmetric entry points).  
+- **Data Quality Issues** – PLTR price data appeared stale in the 2026‑04‑22 feedback (old price vs. current $139.47), and the options chain for several tickers (e.g., NVDA) was reported as broken, causing inaccurate risk/reward calculations.  
+- **Risk Management** – No trailing stop‑losses or explicit stop‑loss levels were attached to the high‑conviction picks; the portfolio’s –1.7% P&L suggests downside risk was not adequately capped.  
+- **Cash Deployment** – Cash sits at 50% ($49,168) while the target is 90%; the idle cash represents an opportunity cost of roughly $44,000 that could be allocated to higher‑conviction ideas or to diversify beyond the current 7‑stock concentration.  
+- **Memory & Learning** – The catalyst‑driven research queue is not yet implemented; the model re‑analyzes unchanged fundamentals (e.g., repeatedly looking at NVDA’s earnings without new catalysts), leading to redundant work and stale insights.  
+- **Process Improvements – Data** – Integrate real‑time price, options, and earnings APIs (e.g., Alpaca, Polygon, Yahoo Finance) to eliminate stale quotes and broken option chains before generating recommendations.  
+- **Process Improvements – Position Sizing & Rebalancing** – Enforce a 15% maximum position‑size cap per ticker and automatically rebalance when any holding exceeds 20% of total portfolio value, reducing concentration risk and freeing cash for new ideas.  
+- **Process Improvements – Thesis & Learning Tracking** – Create a structured thesis journal (date, ticker, conviction score, entry price, exit price, outcome) and a learning log that records each recommendation’s P&L; use this data to recalibrate conviction scores and refine the model’s predictive accuracy.

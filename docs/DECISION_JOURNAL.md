@@ -2598,3 +2598,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-18 | PLTR | BUY | $194.80 | N/A | 8/10 | Active | - | Why: Palantir has delivered 210% returns and now comprises 48.3% of the portfoli |
 | 2026-12-18 | MU | BUY | $859.81 | N/A | 7/10 | Active | - | Why: Micron just reported blowout earnings (EPS $39.39 vs est $35.50) with AI-dr |
 | 2026-12-18 | STZ | BUY | $2750.00 | $35.00 | 7/10 | Active | - | Why: Constellation Brands earnings in 18 days with Mexican beer portfolio (Model |
+| 2026-12-18 | PLTR | BUY | $203.99 | N/A | 9/10 | Active | - | Why: Palantir has been a massive winner (225% unrealized gain) but now represent |
+| 2026-12-18 | MU | BUY | $770.04 | N/A | 8/10 | Active | - | Why: Micron's 10% drop post-earnings looks overdone given DRAM pricing recovery  |
+| 2026-12-18 | SNX | BUY | N/A | N/A | 7/10 | Active | - | Why: SYNNEX (IT distribution) has beaten earnings 8 straight quarters and trades |
