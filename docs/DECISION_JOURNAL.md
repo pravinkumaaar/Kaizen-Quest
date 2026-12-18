@@ -2606,3 +2606,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-18 | PLTR | BUY | $203.68 | N/A | 8/10 | Active | - | Why: Palantir has been a massive winner (+225%) but now represents dangerous con |
 | 2026-12-18 | MU | BUY | $802.80 | N/A | 7/10 | Active | - | Why: Micron's selloff appears overdone given: 1) HBM3 memory leadership in AI se |
 | 2026-12-18 | EEM | BUY | $44.50 | $20.00 | 7/10 | Active | - | Why: EM valuations at 20-year low vs US (12x vs 21x) with: 1) Fed pivot coming 2 |
+| 2026-12-18 | PLTR | BUY | $204.26 | N/A | 8/10 | Active | - | Why: Palantir Technologies has reached an extremely concentrated position in the |
+| 2026-12-18 | ACHR | BUY | $2.97 | N/A | 7/10 | Active | - | Why: Archer Aviation is poised to benefit from the emerging urban air mobility s |
+| 2026-12-18 | SMCI | BUY | $26.06 | N/A | 6/10 | Active | - | Why: Super Micro Computer faces headwinds, but the long-term thesis around its s |
