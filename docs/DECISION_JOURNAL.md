@@ -2595,3 +2595,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-18 | MU | BUY | $859.81 | N/A | 8/10 | Active | - | Why: With MU up 126.9% and comprising 7.7% of your portfolio, it’s prudent to lo |
 | 2026-12-18 | ASML | BUY | $1050.00 | $5.00 | 9/10 | Active | - | Why: The only EUV lithography provider globally with a 10-year technological moa |
 | 2026-12-18 | EEM | BUY | $48.20 | N/A | 7/10 | Active | - | Why: Extreme valuation gap vs S&P500 (12x P/E vs 20x), with weakening dollar and |
+| 2026-12-18 | PLTR | BUY | $194.80 | N/A | 8/10 | Active | - | Why: Palantir has delivered 210% returns and now comprises 48.3% of the portfoli |
+| 2026-12-18 | MU | BUY | $859.81 | N/A | 7/10 | Active | - | Why: Micron just reported blowout earnings (EPS $39.39 vs est $35.50) with AI-dr |
+| 2026-12-18 | STZ | BUY | $2750.00 | $35.00 | 7/10 | Active | - | Why: Constellation Brands earnings in 18 days with Mexican beer portfolio (Model |
