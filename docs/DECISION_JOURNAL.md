@@ -2609,3 +2609,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-18 | PLTR | BUY | $204.26 | N/A | 8/10 | Active | - | Why: Palantir Technologies has reached an extremely concentrated position in the |
 | 2026-12-18 | ACHR | BUY | $2.97 | N/A | 7/10 | Active | - | Why: Archer Aviation is poised to benefit from the emerging urban air mobility s |
 | 2026-12-18 | SMCI | BUY | $26.06 | N/A | 6/10 | Active | - | Why: Super Micro Computer faces headwinds, but the long-term thesis around its s |
+| 2026-12-19 | PLTR | BUY | $204.26 | N/A | 8/10 | Active | - | Why: Palantir has been your best performer (+225.9%) but now represents 49% of p |
+| 2026-12-19 | STZ | BUY | N/A | N/A | 7/10 | Active | - | Why: Constellation Brands (STZ) is deploying AI across its beer/supply chain (Mo |
+| 2026-12-19 | GLW | BUY | N/A | N/A | 7/10 | Active | - | Why: Corning (GLW) makes specialty glass for data centers (40% of sales). AI-dri |
