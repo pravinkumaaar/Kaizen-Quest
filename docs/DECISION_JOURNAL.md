@@ -2615,3 +2615,7 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-19 | PLTR | BUY | $204.26 | N/A | 8/10 | Active | - | Why: Palantir remains the AI/defense leader but extreme concentration risk deman |
 | 2026-12-19 | AVGO | BUY | $391.05 | N/A | 8/10 | Active | - | Why: Broadcom dominates AI networking chips (40% of revenue) trading at just 18x |
 | 2026-12-19 | EWW | BUY | $58.30 | N/A | 7/10 | Active | - | Why: Nearshoring boom with 40% of EWW in industrials/financials benefiting from  |
+| 2026-12-19 | PLTR | BUY | $204.26 | N/A | 9/10 | Active | - | Why: You are up 225%. The deep research shows the stock is in a parabolic phase. |
+| 2026-12-19 | INDA | BUY | N/A | N/A | 7/10 | Active | - | Why: Brent crude at $95 and US tech concentration are red flags. India is the pr |
+| 2026-12-19 | GLD | BUY | N/A | N/A | 8/10 | Active | - | Why: Oil is nearing $95/barrel. This is a precursor to sticky inflation and geop |
+| 2026-12-19 | VRT | BUY | $191.81 | N/A | 9/10 | Active | - | Why: You own NVDA and PLTR, but you are underweight the physical layer of AI. VR |
