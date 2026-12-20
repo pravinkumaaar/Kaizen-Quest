@@ -250019,3 +250019,46 @@
 [2026-12-20 15:47:59] INFO:    Report: REPORTS/2026-12-20-1031.md
 [2026-12-20 15:47:59] INFO:    Skills: ✅ All active
 [2026-12-20 15:47:59] INFO:    Rate this run: add_rating(score, 'optional notes') in Python
+[2026-12-20 19:46:00] INFO: ============================================================
+[2026-12-20 19:46:00] INFO: 🤖 Agent v2.2 starting — Run 1446
+[2026-12-20 19:46:00] INFO:    Model Priority: Free (Qwen/Llama) → DeepSeek Chat
+[2026-12-20 19:46:00] INFO:    Watchlist: Dynamic (portfolio) + Indices + Crypto
+[2026-12-20 19:46:00] INFO: ✓ Cleared active recommendations
+[2026-12-20 19:46:00] INFO:    Learning: Rotating weekly themes with daily deep dives
+[2026-12-20 19:46:00] INFO: ============================================================
+[2026-12-20 19:46:00] INFO: [OK] Tiered memory initialized
+[2026-12-20 19:46:00] INFO: [OK] Financial data providers initialized
+[2026-12-20 19:46:00] INFO: [OK] All skills initialized with API keys
+[2026-12-20 19:46:00] INFO: ✓ Loaded 4 portfolios: 67 unique holdings, $143,608 total cost basis
+[2026-12-20 19:46:00] INFO:   → 19 tickers consolidated from multiple portfolios
+[2026-12-20 19:46:00] INFO: [OK] Paper trading account: $98,843.44 equity
+[2026-12-20 19:46:00] INFO: 📚 Loading memory...
+[2026-12-20 19:46:00] INFO: [OK] Memory loaded: 201 chars
+[2026-12-20 19:46:00] INFO: 📈 Updating recommendation tracking...
+[2026-12-20 19:46:00] INFO: 📡 Fetching RSS feeds...
+[2026-12-20 19:46:11] INFO: Cached fresh RSS feeds
+[2026-12-20 19:46:11] INFO: 💹 Fetching market data...
+[2026-12-20 19:47:10] INFO: 📰 Fetching Finnhub news...
+[2026-12-20 19:47:10] INFO: 📝 RESEARCH mode — skipping Tavily (using cached news + free data)
+[2026-12-20 19:47:10] INFO: 📊 Analyzing portfolio positions by weightage...
+[2026-12-20 19:47:31] INFO: ✓ Portfolio analysis: Live: 60, Stale: 7, Errors: 7 (of 67 tickers)
+[2026-12-20 19:47:31] INFO: 🌡️  Analyzing market sentiment (fear/greed)...
+[2026-12-20 19:47:31] INFO:   → Analyzing market sentiment...
+[2026-12-20 19:47:36] INFO: 📅 Running comprehensive earnings intelligence (full universe + forward analysis)...
+[2026-12-20 19:47:51] INFO:   No upcoming earnings found across all layers
+[2026-12-20 19:47:51] INFO: 🔮 Running market foresight predictor...
+[2026-12-20 19:51:20] INFO: [OK] Market Foresight Score: 6/100 (neutral)
+[2026-12-20 19:51:20] INFO:   → Sector Rotation (2-8wk): Risk-on: Cyclicals outperforming defensives by 1.08% — bullish 2-8 weeks
+[2026-12-20 19:51:20] INFO:   → News Sentiment (2-4wk): News strongly bullish (1 vs 0) — positive 2-4 weeks
+[2026-12-20 19:51:20] INFO:   → Seasonal (1-3mo): December — seasonally strong (Nov-Apr)
+[2026-12-20 19:51:21] INFO: 📊 Advanced CSV portfolio management (8-strategy system)...
+[2026-12-20 19:51:49] INFO: ✓ Portfolio analysis: Live: 49, Stale: 18, Errors: 18 (of 67 tickers)
+[2026-12-20 19:51:49] INFO: [OK] CSV Portfolio: $222,118 | P&L: $+78,510 (+54.7%) | Concentration: 72.9% | Positions: 67
+[2026-12-20 19:53:22] INFO:   ✅ HOLD NVDA: Thesis intact, no better opportunity, position size appropriate | P&L: +36.1% | 9.5% of portfolio
+[2026-12-20 19:57:12] INFO:   ✅ HOLD APLD: Thesis intact, no better opportunity, position size appropriate | P&L: +3.0% | 2.0% of portfolio
+[2026-12-20 20:11:47] INFO:   ✅ HOLD SHOP: Thesis intact, no better opportunity, position size appropriate | P&L: +4.1% | 0.4% of portfolio
+[2026-12-20 20:13:19] INFO:   ✅ HOLD HOOD: Thesis intact, no better opportunity, position size appropriate | P&L: -16.4% | 0.4% of portfolio
+[2026-12-20 20:14:05] INFO:   ✅ HOLD CRDO: Thesis intact, no better opportunity, position size appropriate | P&L: -16.8% | 0.4% of portfolio
+[2026-12-20 20:14:51] INFO:   ✅ HOLD VST: Thesis intact, no better opportunity, position size appropriate | P&L: -9.2% | 0.4% of portfolio
+[2026-12-20 20:24:49] INFO:   ✅ HOLD MSFT: Thesis intact, no better opportunity, position size appropriate | P&L: +9.8% | 0.2% of portfolio
+[2026-12-20 20:27:07] INFO:   ✅ HOLD LITE: Thesis intact, no better opportunity, position size appropriate | P&L: -14.7% | 0.2% of portfolio
