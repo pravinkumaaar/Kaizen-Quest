@@ -2625,3 +2625,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-20 | PLTR | BUY | $204.26 | N/A | 8/10 | Active | - | Why: Palantir has become 44.8% of portfolio after 225% gain. While AI adoption t |
 | 2026-12-20 | VRT | BUY | $191.81 | N/A | 7/10 | Active | - | Why: Vertiv (data center infrastructure) benefits from AI power demands but rema |
 | 2026-12-20 | EME | BUY | N/A | N/A | 7/10 | Active | - | Why: Electrical/mechanical construction leader for data centers, EVs, and grid m |
+| 2026-12-20 | TEM | BUY | $67.71 | N/A | 8/10 | Active | - | Why: Tempus AI is positioned to benefit from the accelerating adoption of AI in  |
+| 2026-12-20 | PLTR | BUY | $204.26 | N/A | 7/10 | Active | - | Why: PLTR has had an incredible run, but its current valuation appears stretched |
+| 2026-12-20 | BBAI | BUY | $1.84 | N/A | 6/10 | Active | - | Why: BBAI is currently undervalued but faces significant operational challenges. |
