@@ -3,9 +3,9 @@
 ## 📋 Watchlist Recommendations
 | # | Ticker | Entry | Target | Conviction | Status | Current | P&L | Horizon | Source |
 |---|--------|-------|--------|------------|--------|---------|-----|---------|--------|
-| 1 | **TEM** | $67.71 | TBD | 8/10 |  Active  |  $67.71  |  +0.0%  | Medium 3-12mo | Watchlist |
-| 2 | **PLTR** | $204.26 | TBD | 7/10 |  Active  |  $204.26  |  +0.0%  | Immediate | Watchlist |
-| 3 | **BBAI** | $1.84 | TBD | 6/10 |  Active  |  $1.84  |  +0.0%  | Medium 3-12mo | Watchlist |
+| 1 | **PLTR** | $204.26 | TBD | 8/10 |  Active  |  $204.26  |  +0.0%  | Immediate action | Watchlist |
+| 2 | **STZ** | $312.45 | TBD | 7/10 |  Active  |  $312.45  |  +0.0%  | Swing (2-8 weeks) | Watchlist |
+| 3 | **MU** | $806.37 | TBD | 8/10 |  Active  |  $806.37  |  +0.0%  | Medium (3-12 months) | Watchlist |
 
 ## 🏦 Alpaca Paper Trading Holdings
 | Ticker | Qty | Avg Cost | Current | P&L |

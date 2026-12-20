@@ -2628,3 +2628,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-20 | TEM | BUY | $67.71 | N/A | 8/10 | Active | - | Why: Tempus AI is positioned to benefit from the accelerating adoption of AI in  |
 | 2026-12-20 | PLTR | BUY | $204.26 | N/A | 7/10 | Active | - | Why: PLTR has had an incredible run, but its current valuation appears stretched |
 | 2026-12-20 | BBAI | BUY | $1.84 | N/A | 6/10 | Active | - | Why: BBAI is currently undervalued but faces significant operational challenges. |
+| 2026-12-20 | PLTR | BUY | $204.26 | N/A | 8/10 | Active | - | Why: Palantir has delivered exceptional returns (+225.9%) but now represents dan |
+| 2026-12-20 | STZ | BUY | $312.45 | N/A | 7/10 | Active | - | Why: Constellation Brands (STZ) reports earnings 1/5 with expectations reset aft |
+| 2026-12-20 | MU | BUY | $806.37 | N/A | 8/10 | Active | - | Why: Micron's -6% post-earnings drop overlooks the coming HBM3E ramp (30% of 202 |
