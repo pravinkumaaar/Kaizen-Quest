@@ -2622,3 +2622,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-19 | PLTR | BUY | $204.26 | N/A | 8/10 | Active | - | Why: While PLTR remains a strong AI/data play, 47.3% portfolio concentration cre |
 | 2026-12-19 | MU | BUY | $806.37 | N/A | 8/10 | Active | - | Why: Memory cycle recovery + AI-driven HBM demand (high-bandwidth memory for GPU |
 | 2026-12-19 | AVGO | BUY | $391.05 | N/A | 7/10 | Active | - | Why: Underappreciated AI beneficiary with VMware synergies + custom silicon for  |
+| 2026-12-20 | PLTR | BUY | $204.26 | N/A | 8/10 | Active | - | Why: Palantir has become 44.8% of portfolio after 225% gain. While AI adoption t |
+| 2026-12-20 | VRT | BUY | $191.81 | N/A | 7/10 | Active | - | Why: Vertiv (data center infrastructure) benefits from AI power demands but rema |
+| 2026-12-20 | EME | BUY | N/A | N/A | 7/10 | Active | - | Why: Electrical/mechanical construction leader for data centers, EVs, and grid m |
