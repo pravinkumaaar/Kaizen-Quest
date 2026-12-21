@@ -2635,3 +2635,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-20 | EEM | BUY | $41.50 | N/A | 7/10 | Active | - | Why: Emerging markets are underrepresented in your portfolio and could diversify |
 | 2026-12-20 | NVDA | BUY | $141.22 | N/A | 8/10 | Active | - | Why: NVIDIA remains a cornerstone of the AI and semiconductor industries, with s |
 | 2026-12-20 | MU | BUY | $806.37 | N/A | 7/10 | Active | - | Why: Micron is up 112.8% and represents 6.9% of your portfolio. While its long-t |
+| 2026-12-21 | PLTR | BUY | $204.26 | N/A | 9/10 | Active | - | Why: Palantir has been your top performer (+225.9%) and now represents 48.7% of  |
+| 2026-12-21 | MU | BUY | $806.37 | N/A | 8/10 | Active | - | Why: Micron is your 3rd largest holding (+112.8%) in the hottest sector (semis)  |
+| 2026-12-21 | EIDO | BUY | $31.50 | $20.00 | 7/10 | Active | - | Why: Indonesia is the fastest growing major EM (5.2% GDP) with young population  |
