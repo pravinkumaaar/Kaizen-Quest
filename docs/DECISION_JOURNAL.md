@@ -2638,3 +2638,4 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-21 | PLTR | BUY | $204.26 | N/A | 9/10 | Active | - | Why: Palantir has been your top performer (+225.9%) and now represents 48.7% of  |
 | 2026-12-21 | MU | BUY | $806.37 | N/A | 8/10 | Active | - | Why: Micron is your 3rd largest holding (+112.8%) in the hottest sector (semis)  |
 | 2026-12-21 | EIDO | BUY | $31.50 | $20.00 | 7/10 | Active | - | Why: Indonesia is the fastest growing major EM (5.2% GDP) with young population  |
+| 2026-12-21 | ASTS | BUY | $34.12 | N/A | 8/10 | Active | - | Why: First mover in direct satellite-to-device connectivity, recently signed maj |
