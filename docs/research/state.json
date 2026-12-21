@@ -1,10 +1,10 @@
 {
-  "total_runs": 1254,
-  "last_run": "2026-12-21T18:46:31.187227",
+  "total_runs": 1255,
+  "last_run": "2026-12-21T23:04:38.749951",
   "last_run_tickers": [
-    "SOFI",
-    "TEM",
-    "PLTR"
+    "APLD",
+    "VRT",
+    "NBIS"
   ],
   "research_queue": [],
   "global_facts": {}
