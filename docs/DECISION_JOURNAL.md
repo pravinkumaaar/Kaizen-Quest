@@ -2649,3 +2649,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-22 | IONQ | BUY | $33.39 | $18.00 | 8/10 | Active | - | Sector: Quantum Computing (Pure Play) | Current Portfolio Exposure: 0% | Correla |
 | 2026-12-22 | MP | BUY | $40.28 | $95.00 | 8/10 | Active | - | Sector: Critical Minerals / Rare Earths | Current Portfolio Exposure: 0% | Corre |
 | 2026-12-22 | CRDO | BUY | $92.46 | $160.00 | 7/10 | Active | - | Sector: Semiconductors / Data Center Connectivity | Current Portfolio Exposure:  |
+| 2026-12-22 | PLTR | BUY | $205.75 | N/A | 8/10 | Active | - | Why: Palantir Technologies (PLTR) has become overly concentrated at 50.3% of the |
+| 2026-12-22 | INDA | BUY | $47.50 | N/A | 7/10 | Active | - | Why: iShares MSCI India ETF (INDA) offers exposure to India’s rapidly growing ec |
+| 2026-12-22 | GLD | BUY | $175.00 | N/A | 7/10 | Active | - | Why: SPDR Gold Shares (GLD) provides a hedge against inflation and currency deva |
+| 2026-12-22 | NVDA | BUY | $134.93 | N/A | 8/10 | Active | - | Why: NVIDIA Corporation (NVDA) remains a leader in AI and GPU technology, with s |
+| 2026-12-22 | APLD | BUY | $10.68 | N/A | 6/10 | Active | - | Why: AppLovin Corporation (APLD) has weak fundamentals and upcoming earnings pos |
