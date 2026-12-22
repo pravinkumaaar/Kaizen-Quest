@@ -1,8 +1,8 @@
 {
   "ticker": "MU",
   "first_researched": "2026-05-22T13:53:52.517248",
-  "last_researched": "2026-12-22T06:18:20.236221",
-  "research_count": 351,
+  "last_researched": "2026-12-22T21:30:02.586999",
+  "research_count": 352,
   "research_depth_score": 6,
   "last_research_type": "moderate",
   "last_price": 800.0,
@@ -11,19 +11,19 @@
       "catalyst": "Analyst estimates available",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-22T06:18:20.236221"
+      "last_verified": "2026-12-22T21:30:02.586999"
     },
     {
       "catalyst": "Earnings history tracked",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-22T06:18:20.236221"
+      "last_verified": "2026-12-22T21:30:02.586999"
     },
     {
       "catalyst": "Sector performance analyzed",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-22T06:18:20.236221"
+      "last_verified": "2026-12-22T21:30:02.586999"
     }
   ],
   "facts": [
@@ -1382,8 +1382,8 @@
       "type": "price",
       "initial_confidence": 0.95,
       "source": "polygon",
-      "first_verified": "2026-12-22T06:17:06.183407",
-      "last_verified": "2026-12-22T06:18:20.236221",
+      "first_verified": "2026-12-22T21:28:43.733541",
+      "last_verified": "2026-12-22T21:30:02.586999",
       "verification_count": 1
     }
   ],
@@ -1391,41 +1391,41 @@
   "risks": [],
   "competitive_position": {
     "ticker": "MU",
-    "timestamp": "2026-12-22 06:17:55",
+    "timestamp": "2026-12-22 21:29:35",
     "methodology": "Competitive landscape mapping with moat assessment",
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "data_sources_used": [
-    "supply_chain",
-    "dcf",
-    "macro_rotation",
-    "earnings_momentum",
     "insider_sentiment",
-    "comps_analysis",
-    "price_target",
-    "balance_sheet",
-    "market_sentiment",
-    "valuation_multiples",
-    "insider_trades_contrarian",
-    "sector_rotation",
-    "financial_ratios",
-    "recommendation_trends",
-    "cashflow",
-    "income_statement",
-    "industry_pe",
-    "sector_performance",
-    "negative_news",
-    "treasury_rates",
-    "analyst_estimates",
-    "risk_assessment",
     "congressional",
+    "treasury_rates",
+    "dcf",
+    "sector_performance",
+    "market_sentiment",
+    "supply_chain",
+    "income_statement",
+    "esg",
+    "earnings_history",
+    "financial_ratios",
+    "price_target",
+    "insider_trades",
+    "balance_sheet",
+    "valuation_multiples",
+    "recommendation_trends",
     "technical_indicators",
-    "aggregate_indicators",
+    "macro_rotation",
+    "industry_pe",
+    "sector_rotation",
+    "earnings_momentum",
+    "analyst_estimates",
+    "cashflow",
+    "comps_analysis",
     "competitive_landscape",
     "institutional",
-    "insider_trades",
-    "esg",
-    "earnings_history"
+    "aggregate_indicators",
+    "insider_trades_contrarian",
+    "negative_news",
+    "risk_assessment"
   ],
   "research_gaps": [],
   "contrarian_signals": []
