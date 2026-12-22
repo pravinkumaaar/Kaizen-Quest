@@ -2639,3 +2639,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-21 | MU | BUY | $806.37 | N/A | 8/10 | Active | - | Why: Micron is your 3rd largest holding (+112.8%) in the hottest sector (semis)  |
 | 2026-12-21 | EIDO | BUY | $31.50 | $20.00 | 7/10 | Active | - | Why: Indonesia is the fastest growing major EM (5.2% GDP) with young population  |
 | 2026-12-21 | ASTS | BUY | $34.12 | N/A | 8/10 | Active | - | Why: First mover in direct satellite-to-device connectivity, recently signed maj |
+| 2026-12-22 | PLTR | BUY | $207.04 | $180.00 | 9/10 | Active | - | Why: PLTR at 50% of portfolio is existential concentration risk. Deep research s |
+| 2026-12-22 | BBAI | BUY | $1.76 | N/A | 10/10 | Active | - | Why: -52.3% loss, 0.8% of portfolio. Fundamentals deteriorating: revenue contrac |
+| 2026-12-22 | SNX | BUY | N/A | $165.00 | 8/10 | Active | - | Why: NEW IDEA — Not in portfolio. Global IT distributor ($30B rev) sitting at AI |
+| 2026-12-22 | GLD | BUY | N/A | $310.00 | 7/10 | Active | - | Why: NEW IDEA — Not in portfolio. Zero commodity exposure. Portfolio is 100% US  |
+| 2026-12-22 | HIMS | BUY | N/A | N/A | 10/10 | Active | - | Why: -67.5% loss, 0.8% of portfolio. Telehealth competition intensifying (AMZN,  |
