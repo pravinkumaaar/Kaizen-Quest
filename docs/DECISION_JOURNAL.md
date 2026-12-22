@@ -2644,3 +2644,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-22 | SNX | BUY | N/A | $165.00 | 8/10 | Active | - | Why: NEW IDEA — Not in portfolio. Global IT distributor ($30B rev) sitting at AI |
 | 2026-12-22 | GLD | BUY | N/A | $310.00 | 7/10 | Active | - | Why: NEW IDEA — Not in portfolio. Zero commodity exposure. Portfolio is 100% US  |
 | 2026-12-22 | HIMS | BUY | N/A | N/A | 10/10 | Active | - | Why: -67.5% loss, 0.8% of portfolio. Telehealth competition intensifying (AMZN,  |
+| 2026-12-22 | PLTR | BUY | $204.29 | N/A | 10/10 | Active | - | Action: SELL ~$63,400 (310 shares) immediately. Redeploy to Ideas 3, 4, 5 + GLD/ |
+| 2026-12-22 | SMCI | BUY | $25.62 | $10.00 | 9/10 | Active | - | Thesis: Accounting governance collapse. Auditor resignation (EY), delayed 10-K,  |
+| 2026-12-22 | IONQ | BUY | $33.39 | $18.00 | 8/10 | Active | - | Sector: Quantum Computing (Pure Play) | Current Portfolio Exposure: 0% | Correla |
+| 2026-12-22 | MP | BUY | $40.28 | $95.00 | 8/10 | Active | - | Sector: Critical Minerals / Rare Earths | Current Portfolio Exposure: 0% | Corre |
+| 2026-12-22 | CRDO | BUY | $92.46 | $160.00 | 7/10 | Active | - | Sector: Semiconductors / Data Center Connectivity | Current Portfolio Exposure:  |
