@@ -2654,3 +2654,5 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-22 | GLD | BUY | $175.00 | N/A | 7/10 | Active | - | Why: SPDR Gold Shares (GLD) provides a hedge against inflation and currency deva |
 | 2026-12-22 | NVDA | BUY | $134.93 | N/A | 8/10 | Active | - | Why: NVIDIA Corporation (NVDA) remains a leader in AI and GPU technology, with s |
 | 2026-12-22 | APLD | BUY | $10.68 | N/A | 6/10 | Active | - | Why: AppLovin Corporation (APLD) has weak fundamentals and upcoming earnings pos |
+| 2026-12-23 | PLTR | BUY | $205.75 | N/A | 8/10 | Active | - | Why: Palantir now comprises 46.6% of your portfolio with 228% unrealized gains.  |
+| 2026-12-23 | AVGO | BUY | $388.94 | N/A | 7/10 | Active | - | Why: Broadcom dominates AI networking chips (Tomahawk 5) and benefits from VMwar |
