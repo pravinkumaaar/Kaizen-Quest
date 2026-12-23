@@ -2656,3 +2656,7 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-22 | APLD | BUY | $10.68 | N/A | 6/10 | Active | - | Why: AppLovin Corporation (APLD) has weak fundamentals and upcoming earnings pos |
 | 2026-12-23 | PLTR | BUY | $205.75 | N/A | 8/10 | Active | - | Why: Palantir now comprises 46.6% of your portfolio with 228% unrealized gains.  |
 | 2026-12-23 | AVGO | BUY | $388.94 | N/A | 7/10 | Active | - | Why: Broadcom dominates AI networking chips (Tomahawk 5) and benefits from VMwar |
+| 2026-12-23 | PLTR | BUY | $206.82 | N/A | 9/10 | Active | - | Why: First principles: No single asset should ever command 50% of a portfolio un |
+| 2026-12-23 | INDA | BUY | N/A | N/A | 7/10 | Active | - | Why: Macro diversification. India is the primary beneficiary of the "China+1" st |
+| 2026-12-23 | GLD | BUY | N/A | N/A | 8/10 | Active | - | Why: Your portfolio is 100% "Risk-On." Middle East tensions and US regulatory un |
+| 2026-12-23 | TEM | BUY | $65.15 | N/A | 7/10 | Active | - | Why: You are currently down -9.2%. Deep research shows 9 "Buy" and 12 "Hold" ana |
