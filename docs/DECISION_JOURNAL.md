@@ -2667,3 +2667,7 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-24 | CASH | BUY | $100.00 | N/A | 6/10 | Active | - | Why: With limited high-conviction opportunities and elevated market uncertainty, |
 | 2026-12-24 | PLTR | BUY | $207.83 | N/A | 9/10 | Active | - | Why: Palantir has been your portfolio's crown jewel (+231.6%) but now represents |
 | 2026-12-24 | MU | BUY | $771.03 | N/A | 8/10 | Active | - | Why: Micron is your third-largest holding (+103.5%) with strong positioning in H |
+| 2026-12-24 | PLTR | BUY | $208.06 | N/A | 8/10 | Active | - | Why: Extreme concentration risk in single position despite strong performance. T |
+| 2026-12-24 | AVGO | BUY | $399.65 | N/A | 8/10 | Active | - | Why: Best-in-class free cash flow (25% margins) trading at just 18x forward P/E. |
+| 2026-12-24 | EIDO | BUY | $31.22 | N/A | 7/10 | Active | - | Why: Geopolitical hedge as Indonesia emerges as neutral semiconductor hub. Trade |
+| 2026-12-24 | MU | BUY | $771.03 | N/A | 7/10 | Active | - | Why: Memory cycle recovery play with options premium capture. DRAM spot prices r |
