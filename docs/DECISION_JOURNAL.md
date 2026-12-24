@@ -2660,3 +2660,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-23 | INDA | BUY | N/A | N/A | 7/10 | Active | - | Why: Macro diversification. India is the primary beneficiary of the "China+1" st |
 | 2026-12-23 | GLD | BUY | N/A | N/A | 8/10 | Active | - | Why: Your portfolio is 100% "Risk-On." Middle East tensions and US regulatory un |
 | 2026-12-23 | TEM | BUY | $65.15 | N/A | 7/10 | Active | - | Why: You are currently down -9.2%. Deep research shows 9 "Buy" and 12 "Hold" ana |
+| 2026-12-24 | AVGO | BUY | $388.94 | N/A | 8/10 | Active | - | Why: Broadcom dominates the semiconductor space, especially in AI infrastructure |
+| 2026-12-24 | MU | BUY | $773.91 | N/A | 7/10 | Active | - | Why: Micron is poised to benefit from the cyclical recovery in DRAM and NAND mar |
+| 2026-12-24 | PLTR | BUY | $207.83 | N/A | 9/10 | Active | - | Why: Palantir has been a massive winner in the portfolio (+231.6%), but it now r |
+| 2026-12-24 | GLTR | BUY | $68.00 | N/A | 7/10 | Active | - | Why: With macroeconomic uncertainty and potential inflation, allocating to preci |
+| 2026-12-24 | CASH | BUY | $100.00 | N/A | 6/10 | Active | - | Why: With limited high-conviction opportunities and elevated market uncertainty, |
