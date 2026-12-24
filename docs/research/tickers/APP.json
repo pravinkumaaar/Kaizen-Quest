@@ -1,29 +1,29 @@
 {
   "ticker": "APP",
   "first_researched": "2026-11-19T00:05:34.546366",
-  "last_researched": "2026-12-23T21:57:36.208299",
-  "research_count": 10,
+  "last_researched": "2026-12-24T22:51:15.863932",
+  "research_count": 11,
   "research_depth_score": 6,
   "last_research_type": "moderate",
-  "last_price": 497.6,
+  "last_price": 496.49,
   "catalysts": [
     {
       "catalyst": "Analyst estimates available",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-23T21:57:36.208299"
+      "last_verified": "2026-12-24T22:51:15.863932"
     },
     {
       "catalyst": "Earnings history tracked",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-23T21:57:36.208299"
+      "last_verified": "2026-12-24T22:51:15.863932"
     },
     {
       "catalyst": "Sector performance analyzed",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-23T21:57:36.208299"
+      "last_verified": "2026-12-24T22:51:15.863932"
     }
   ],
   "facts": [
@@ -98,47 +98,56 @@
       "first_verified": "2026-12-23T21:56:19.725979",
       "last_verified": "2026-12-23T21:57:36.208299",
       "verification_count": 1
+    },
+    {
+      "claim": "APP trading at $496.49 (-0.22%)",
+      "type": "price",
+      "initial_confidence": 0.95,
+      "source": "polygon",
+      "first_verified": "2026-12-24T22:49:33.944184",
+      "last_verified": "2026-12-24T22:51:15.863932",
+      "verification_count": 1
     }
   ],
   "thesis_history": [],
   "risks": [],
   "competitive_position": {
     "ticker": "APP",
-    "timestamp": "2026-12-23 21:57:10",
+    "timestamp": "2026-12-24 22:50:42",
     "methodology": "Competitive landscape mapping with moat assessment",
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "data_sources_used": [
-    "balance_sheet",
-    "market_sentiment",
+    "aggregate_indicators",
     "risk_assessment",
-    "income_statement",
-    "industry_pe",
-    "institutional",
-    "valuation_multiples",
-    "insider_trades",
-    "analyst_estimates",
     "technical_indicators",
+    "earnings_momentum",
+    "dcf",
+    "negative_news",
+    "market_sentiment",
+    "competitive_landscape",
+    "valuation_multiples",
+    "price_target",
+    "cashflow",
     "treasury_rates",
+    "analyst_estimates",
     "insider_trades_contrarian",
     "comps_analysis",
-    "congressional",
-    "sector_performance",
-    "macro_rotation",
-    "earnings_momentum",
-    "competitive_landscape",
-    "esg",
-    "aggregate_indicators",
-    "price_target",
-    "earnings_history",
-    "cashflow",
-    "financial_ratios",
-    "recommendation_trends",
     "sector_rotation",
-    "supply_chain",
-    "dcf",
     "insider_sentiment",
-    "negative_news"
+    "macro_rotation",
+    "congressional",
+    "esg",
+    "supply_chain",
+    "institutional",
+    "balance_sheet",
+    "industry_pe",
+    "income_statement",
+    "financial_ratios",
+    "earnings_history",
+    "recommendation_trends",
+    "sector_performance",
+    "insider_trades"
   ],
   "research_gaps": [],
   "contrarian_signals": [],
