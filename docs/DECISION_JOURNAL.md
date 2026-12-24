@@ -2671,3 +2671,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-24 | AVGO | BUY | $399.65 | N/A | 8/10 | Active | - | Why: Best-in-class free cash flow (25% margins) trading at just 18x forward P/E. |
 | 2026-12-24 | EIDO | BUY | $31.22 | N/A | 7/10 | Active | - | Why: Geopolitical hedge as Indonesia emerges as neutral semiconductor hub. Trade |
 | 2026-12-24 | MU | BUY | $771.03 | N/A | 7/10 | Active | - | Why: Memory cycle recovery play with options premium capture. DRAM spot prices r |
+| 2026-12-24 | EEM | BUY | $42.50 | N/A | 8/10 | Active | - | Why: Emerging markets are undervalued relative to US equities, with EEM trading  |
+| 2026-12-24 | PLTR | BUY | $207.83 | N/A | 9/10 | Active | - | Why: PLTR is now 46.6% of the portfolio, creating extreme concentration risk. Wh |
+| 2026-12-24 | SOFI | BUY | $13.30 | N/A | 7/10 | Active | - | Why: SOFI is executing well on their fintech disruption thesis, with acceleratin |
+| 2026-12-24 | GLD | BUY | $185.00 | N/A | 7/10 | Active | - | Why: With inflationary pressures persisting and fiscal risks rising, gold serves |
+| 2026-12-24 | CASH | BUY | $100.00 | N/A | 6/10 | Active | - | Why: With mixed market signals and limited high-conviction ideas, maintaining ca |
