@@ -2665,3 +2665,5 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-24 | PLTR | BUY | $207.83 | N/A | 9/10 | Active | - | Why: Palantir has been a massive winner in the portfolio (+231.6%), but it now r |
 | 2026-12-24 | GLTR | BUY | $68.00 | N/A | 7/10 | Active | - | Why: With macroeconomic uncertainty and potential inflation, allocating to preci |
 | 2026-12-24 | CASH | BUY | $100.00 | N/A | 6/10 | Active | - | Why: With limited high-conviction opportunities and elevated market uncertainty, |
+| 2026-12-24 | PLTR | BUY | $207.83 | N/A | 9/10 | Active | - | Why: Palantir has been your portfolio's crown jewel (+231.6%) but now represents |
+| 2026-12-24 | MU | BUY | $771.03 | N/A | 8/10 | Active | - | Why: Micron is your third-largest holding (+103.5%) with strong positioning in H |
