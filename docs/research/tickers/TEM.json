@@ -1,8 +1,8 @@
 {
   "ticker": "TEM",
   "first_researched": "2026-05-22T14:47:56.790842",
-  "last_researched": "2026-12-24T21:57:57.249998",
-  "research_count": 342,
+  "last_researched": "2026-12-25T13:34:24.127902",
+  "research_count": 343,
   "research_depth_score": 6,
   "last_research_type": "moderate",
   "last_price": 67.18,
@@ -11,19 +11,19 @@
       "catalyst": "Analyst estimates available",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-24T21:57:57.249998"
+      "last_verified": "2026-12-25T13:34:24.127902"
     },
     {
       "catalyst": "Earnings history tracked",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-24T21:57:57.249998"
+      "last_verified": "2026-12-25T13:34:24.127902"
     },
     {
       "catalyst": "Sector performance analyzed",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-24T21:57:57.249998"
+      "last_verified": "2026-12-25T13:34:24.127902"
     }
   ],
   "facts": [
@@ -1211,41 +1211,41 @@
   "risks": [],
   "competitive_position": {
     "ticker": "TEM",
-    "timestamp": "2026-12-24 21:57:33",
+    "timestamp": "2026-12-25 13:33:59",
     "methodology": "Competitive landscape mapping with moat assessment",
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "data_sources_used": [
-    "balance_sheet",
-    "comps_analysis",
-    "recommendation_trends",
-    "financial_ratios",
-    "competitive_landscape",
-    "insider_trades_contrarian",
-    "aggregate_indicators",
-    "price_target",
-    "sector_rotation",
-    "macro_rotation",
-    "insider_sentiment",
-    "congressional",
     "valuation_multiples",
-    "institutional",
+    "competitive_landscape",
+    "macro_rotation",
+    "income_statement",
+    "earnings_momentum",
     "cashflow",
     "esg",
-    "earnings_history",
-    "market_sentiment",
     "analyst_estimates",
-    "sector_performance",
-    "industry_pe",
     "risk_assessment",
-    "insider_trades",
-    "dcf",
-    "earnings_momentum",
-    "negative_news",
+    "market_sentiment",
+    "aggregate_indicators",
     "supply_chain",
-    "income_statement",
+    "insider_trades",
+    "balance_sheet",
+    "treasury_rates",
+    "dcf",
+    "earnings_history",
+    "comps_analysis",
     "technical_indicators",
-    "treasury_rates"
+    "insider_sentiment",
+    "negative_news",
+    "price_target",
+    "congressional",
+    "sector_rotation",
+    "recommendation_trends",
+    "institutional",
+    "industry_pe",
+    "financial_ratios",
+    "sector_performance",
+    "insider_trades_contrarian"
   ],
   "research_gaps": [],
   "contrarian_signals": []

@@ -2676,3 +2676,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-24 | SOFI | BUY | $13.30 | N/A | 7/10 | Active | - | Why: SOFI is executing well on their fintech disruption thesis, with acceleratin |
 | 2026-12-24 | GLD | BUY | $185.00 | N/A | 7/10 | Active | - | Why: With inflationary pressures persisting and fiscal risks rising, gold serves |
 | 2026-12-24 | CASH | BUY | $100.00 | N/A | 6/10 | Active | - | Why: With mixed market signals and limited high-conviction ideas, maintaining ca |
+| 2026-12-25 | PLTR | BUY | $208.16 | N/A | 8/10 | Active | - | Why: 50% portfolio concentration in a single stock creates extreme idiosyncratic |
+| 2026-12-25 | ASML | BUY | $1025.67 | N/A | 8/10 | Active | - | Why: Monopoly on EUV lithography machines essential for next-gen chips. |
+| 2026-12-25 | ONDS | BUY | $5.17 | N/A | 7/10 | Active | - | Why: Undervalued 5G/IoT play with military contracts. |
