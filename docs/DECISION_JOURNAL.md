@@ -2679,3 +2679,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-25 | PLTR | BUY | $208.16 | N/A | 8/10 | Active | - | Why: 50% portfolio concentration in a single stock creates extreme idiosyncratic |
 | 2026-12-25 | ASML | BUY | $1025.67 | N/A | 8/10 | Active | - | Why: Monopoly on EUV lithography machines essential for next-gen chips. |
 | 2026-12-25 | ONDS | BUY | $5.17 | N/A | 7/10 | Active | - | Why: Undervalued 5G/IoT play with military contracts. |
+| 2026-12-25 | PLTR | BUY | $208.20 | N/A | 9/10 | Active | - | Why: Palantir has been your golden goose (+232%), but now represents dangerous c |
+| 2026-12-25 | EEM | BUY | $44.82 | N/A | 7/10 | Active | - | Why: EM valuations at 12x P/E vs S&P 500 at 21x. Dollar weakening cycle beginnin |
+| 2026-12-25 | STZ | BUY | $256.89 | N/A | 7/10 | Active | - | Why: High-end spirits resilient in recessions. Tequila/whiskey portfolio gaining |

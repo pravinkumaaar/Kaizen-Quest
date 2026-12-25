@@ -1,6 +1,6 @@
 ...[older entries archived in HISTORY/]
 
- 1‑10 conviction scale; publish the breakdown for each pick (e.g., PLTR: upside 9, catalyst 8, risk 6) to enable transparent calibration and reduce false positives.
+ch pick (e.g., PLTR: upside 9, catalyst 8, risk 6) to enable transparent calibration and reduce false positives.
 
 - **Process Improvements – Mandatory Thesis Log** – Enforce a **thesis entry** for every recommendation (hypothesis, conviction score, entry price, stop‑loss level, expected catalyst, time horizon). This will create a searchable audit trail, allowing post‑mortem analysis of both winners (PLTR, TEM) and losers (SOFI, VRT).
 
@@ -126,3 +126,6 @@ These bullets provide a concrete, data‑driven self‑reflection that ties dire
 - **Process improvement – stop‑loss & risk rules:** Introduce a rule‑based stop‑loss (e.g., 15% trailing for long‑term stocks, 8% for high‑volatility names) and a maximum position‑size cap (e.g., 15% of portfolio) to keep concentration in check and protect against tail risks.  
 
 These concrete, data‑driven adjustments directly address the weaknesses highlighted in the feedback, memory insights, and recent run metrics, and will move the next self‑reflection toward a higher average rating and more robust portfolio performance.
+
+## Run: 2026-12-25 11:13:49 ET
+- **Cash is idle at
