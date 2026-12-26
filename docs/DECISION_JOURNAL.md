@@ -2690,3 +2690,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-26 | MU | BUY | $760.19 | N/A | 7/10 | Active | - | Why: Micron is your 3rd largest holding with 100% gains. Memory cycle is early ( |
 | 2026-12-26 | EEM | BUY | $41.50 | N/A | 7/10 | Active | - | Why: EM valuations at 12x P/E vs S&P 20x. Dollar peaking + Fed pivot provides ta |
 | 2026-12-26 | ASML | BUY | $750.00 | N/A | 8/10 | Active | - | Why: The only EUV lithography provider with 100% market share. Your tech-heavy p |
+| 2026-12-26 | PLTR | BUY | $208.16 | N/A | 8/10 | Active | - | Why: Palantir remains a dominant AI/defense play but now represents 46.5% of por |
+| 2026-12-26 | ASML | BUY | $1024.75 | N/A | 9/10 | Active | - | Why: Sole producer of EUV machines needed for next-gen chips. 2027 shortage cata |
+| 2026-12-26 | EEM | BUY | $52.10 | $30.00 | 7/10 | Active | - | Why: EM at 15-yr lows vs S&P. Dollar peak + Fed cuts = tailwinds. |
