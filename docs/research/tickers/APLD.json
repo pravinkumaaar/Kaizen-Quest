@@ -1,8 +1,8 @@
 {
   "ticker": "APLD",
   "first_researched": "2026-05-22T16:40:57.853888",
-  "last_researched": "2026-12-25T16:28:09.335125",
-  "research_count": 282,
+  "last_researched": "2026-12-26T23:32:24.562250",
+  "research_count": 283,
   "research_depth_score": 6,
   "last_research_type": "moderate",
   "last_price": 11.76,
@@ -11,19 +11,19 @@
       "catalyst": "Analyst estimates available",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-25T16:28:09.335125"
+      "last_verified": "2026-12-26T23:32:24.562250"
     },
     {
       "catalyst": "Earnings history tracked",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-25T16:28:09.335125"
+      "last_verified": "2026-12-26T23:32:24.562250"
     },
     {
       "catalyst": "Sector performance analyzed",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-21T23:04:38.748861"
+      "last_verified": "2026-12-26T23:32:24.562250"
     }
   ],
   "facts": [
@@ -1130,41 +1130,41 @@
   "risks": [],
   "competitive_position": {
     "ticker": "APLD",
-    "timestamp": "2026-12-25 16:27:35",
+    "timestamp": "2026-12-26 23:31:56",
     "methodology": "Competitive landscape mapping with moat assessment",
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "data_sources_used": [
     "aggregate_indicators",
-    "financial_ratios",
-    "macro_rotation",
-    "insider_sentiment",
-    "comps_analysis",
-    "income_statement",
-    "earnings_history",
-    "sector_rotation",
-    "market_sentiment",
-    "competitive_landscape",
-    "institutional",
-    "esg",
-    "recommendation_trends",
-    "valuation_multiples",
-    "congressional",
-    "analyst_estimates",
-    "cashflow",
-    "treasury_rates",
-    "industry_pe",
-    "price_target",
     "sector_performance",
-    "balance_sheet",
+    "valuation_multiples",
+    "institutional",
+    "cashflow",
+    "esg",
+    "financial_ratios",
+    "income_statement",
     "dcf",
+    "congressional",
+    "treasury_rates",
+    "macro_rotation",
+    "recommendation_trends",
+    "industry_pe",
+    "competitive_landscape",
     "risk_assessment",
     "supply_chain",
+    "market_sentiment",
+    "insider_sentiment",
     "insider_trades_contrarian",
+    "comps_analysis",
+    "price_target",
+    "sector_rotation",
     "earnings_momentum",
-    "insider_trades",
+    "technical_indicators",
+    "earnings_history",
     "negative_news",
-    "technical_indicators"
+    "balance_sheet",
+    "analyst_estimates",
+    "insider_trades"
   ],
   "research_gaps": [],
   "contrarian_signals": []
