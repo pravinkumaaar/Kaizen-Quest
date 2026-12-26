@@ -2686,3 +2686,7 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-25 | MU | BUY | $760.19 | N/A | 7/10 | Active | - | Why: Micron's HBM3E chips are sold out through 2027 (CEO Mehrotra 12/12) at 2.5x |
 | 2026-12-26 | ASML | BUY | $800.00 | $1050.00 | 8/10 | Active | - | Why: ASML is the sole supplier of EUV lithography machines, the only technology  |
 | 2026-12-26 | SNOW | BUY | $150.00 | $225.00 | 8/10 | Active | - | Why: Snowflake’s Data Cloud platform is the fastest‑growing SaaS solution for AI |
+| 2026-12-26 | PLTR | BUY | $208.16 | N/A | 8/10 | Active | - | Why: Palantir remains your largest position (49.2%) with 232% unrealized gains.  |
+| 2026-12-26 | MU | BUY | $760.19 | N/A | 7/10 | Active | - | Why: Micron is your 3rd largest holding with 100% gains. Memory cycle is early ( |
+| 2026-12-26 | EEM | BUY | $41.50 | N/A | 7/10 | Active | - | Why: EM valuations at 12x P/E vs S&P 20x. Dollar peaking + Fed pivot provides ta |
+| 2026-12-26 | ASML | BUY | $750.00 | N/A | 8/10 | Active | - | Why: The only EUV lithography provider with 100% market share. Your tech-heavy p |
