@@ -2684,3 +2684,5 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-25 | STZ | BUY | $256.89 | N/A | 7/10 | Active | - | Why: High-end spirits resilient in recessions. Tequila/whiskey portfolio gaining |
 | 2026-12-25 | PLTR | BUY | $208.16 | N/A | 8/10 | Active | - | Why: Palantir remains the AI/defense leader but extreme concentration risk deman |
 | 2026-12-25 | MU | BUY | $760.19 | N/A | 7/10 | Active | - | Why: Micron's HBM3E chips are sold out through 2027 (CEO Mehrotra 12/12) at 2.5x |
+| 2026-12-26 | ASML | BUY | $800.00 | $1050.00 | 8/10 | Active | - | Why: ASML is the sole supplier of EUV lithography machines, the only technology  |
+| 2026-12-26 | SNOW | BUY | $150.00 | $225.00 | 8/10 | Active | - | Why: Snowflake’s Data Cloud platform is the fastest‑growing SaaS solution for AI |
