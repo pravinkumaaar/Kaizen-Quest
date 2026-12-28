@@ -255713,3 +255713,143 @@
 [2026-12-28 16:19:34] INFO:    Report: REPORTS/2026-12-28-1059.md
 [2026-12-28 16:19:34] INFO:    Skills: ✅ All active
 [2026-12-28 16:19:34] INFO:    Rate this run: add_rating(score, 'optional notes') in Python
+[2026-12-28 19:44:22] INFO: ============================================================
+[2026-12-28 19:44:22] INFO: 🤖 Agent v2.2 starting — Run 1444
+[2026-12-28 19:44:22] INFO:    Model Priority: Free (Qwen/Llama) → DeepSeek Chat
+[2026-12-28 19:44:22] INFO:    Watchlist: Dynamic (portfolio) + Indices + Crypto
+[2026-12-28 19:44:22] INFO: ✓ Cleared active recommendations
+[2026-12-28 19:44:22] INFO:    Learning: Rotating weekly themes with daily deep dives
+[2026-12-28 19:44:22] INFO: ============================================================
+[2026-12-28 19:44:22] INFO: [OK] Tiered memory initialized
+[2026-12-28 19:44:22] INFO: [OK] Financial data providers initialized
+[2026-12-28 19:44:22] INFO: [OK] All skills initialized with API keys
+[2026-12-28 19:44:22] INFO: ✓ Loaded 4 portfolios: 67 unique holdings, $143,608 total cost basis
+[2026-12-28 19:44:22] INFO:   → 19 tickers consolidated from multiple portfolios
+[2026-12-28 19:44:23] INFO: [OK] Paper trading account: $98,390.24 equity
+[2026-12-28 19:44:23] INFO: 📚 Loading memory...
+[2026-12-28 19:44:23] INFO: [OK] Memory loaded: 201 chars
+[2026-12-28 19:44:23] INFO: 📈 Updating recommendation tracking...
+[2026-12-28 19:44:23] INFO: 📡 Fetching RSS feeds...
+[2026-12-28 19:44:27] INFO: Cached fresh RSS feeds
+[2026-12-28 19:44:27] INFO: 💹 Fetching market data...
+[2026-12-28 19:45:38] INFO: 📰 Fetching Finnhub news...
+[2026-12-28 19:45:53] ERROR: Finnhub news fetch failed (HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=)
+[2026-12-28 19:45:53] INFO: 📝 RESEARCH mode — skipping Tavily (using cached news + free data)
+[2026-12-28 19:45:53] INFO: 📊 Analyzing portfolio positions by weightage...
+[2026-12-28 19:46:34] INFO: ✓ Portfolio analysis: Live: 59, Stale: 8, Errors: 8 (of 67 tickers)
+[2026-12-28 19:46:34] INFO: 🌡️  Analyzing market sentiment (fear/greed)...
+[2026-12-28 19:46:34] INFO:   → Analyzing market sentiment...
+[2026-12-28 19:46:36] INFO: 📅 Running comprehensive earnings intelligence (full universe + forward analysis)...
+[2026-12-28 19:46:37] INFO: ✓ Portfolio earnings: **📅 Earnings — Your Portfolio Holdings:**
+  🔔 RR — Earnings in 16d (2027-01-13) Rev est: $2M
+  🔔 APL
+[2026-12-28 19:46:37] INFO: ✓ Related/supply chain earnings: **📅 Earnings — Related / Supply Chain Companies:**
+  🔔 C — Earnings in 17d (2027-01-14) (amc) EPS es
+[2026-12-28 19:46:37] INFO: ✓ Sector earnings: **📅 Earnings — Comprehensive Sector Coverage:**
+  🔔 DHI — Earnings in 21d (2027-01-18) EPS est: $1.3
+[2026-12-28 19:46:37] INFO: 🔮 Running market foresight predictor...
+[2026-12-28 19:46:58] INFO: [OK] Market Foresight Score: 1/100 (neutral)
+[2026-12-28 19:46:58] INFO:   → Seasonal (1-3mo): December — seasonally strong (Nov-Apr)
+[2026-12-28 19:46:59] INFO: 📊 Advanced CSV portfolio management (8-strategy system)...
+[2026-12-28 19:47:39] INFO: ✓ Portfolio analysis: Live: 60, Stale: 7, Errors: 7 (of 67 tickers)
+[2026-12-28 19:47:39] INFO: [OK] CSV Portfolio: $177,500 | P&L: $+33,892 (+23.6%) | Concentration: 69.4% | Positions: 67
+[2026-12-28 19:47:43] INFO:   ✅ HOLD NVDA: Thesis intact, no better opportunity, position size appropriate | P&L: +36.4% | 12.0% of portfolio
+[2026-12-28 19:47:51] INFO:   ✅ HOLD APLD: Thesis intact, no better opportunity, position size appropriate | P&L: -2.6% | 2.4% of portfolio
+[2026-12-28 19:47:53] INFO:   ✅ HOLD SOFI: Thesis intact, no better opportunity, position size appropriate | P&L: +9.3% | 2.2% of portfolio
+[2026-12-28 19:47:55] INFO:   ✅ HOLD TEM: Thesis intact, no better opportunity, position size appropriate | P&L: -9.5% | 2.1% of portfolio
+[2026-12-28 19:48:27] INFO:   ✅ HOLD SHOP: Thesis intact, no better opportunity, position size appropriate | P&L: +9.2% | 0.6% of portfolio
+[2026-12-28 19:48:29] INFO:   ✅ HOLD HOOD: Thesis intact, no better opportunity, position size appropriate | P&L: -15.4% | 0.5% of portfolio
+[2026-12-28 19:48:43] INFO:   ✅ HOLD OSCR: Thesis intact, no better opportunity, position size appropriate | P&L: -13.7% | 0.4% of portfolio
+[2026-12-28 19:48:46] INFO:   ✅ HOLD VST: Thesis intact, no better opportunity, position size appropriate | P&L: -14.5% | 0.4% of portfolio
+[2026-12-28 19:49:49] INFO:   ✅ HOLD POWL: Thesis intact, no better opportunity, position size appropriate | P&L: -8.3% | 0.0% of portfolio
+[2026-12-28 19:49:59] INFO:   ✅ HOLD FIGR: Thesis intact, no better opportunity, position size appropriate | P&L: +6.0% | 0.0% of portfolio
+[2026-12-28 19:50:04] INFO:   ✅ HOLD CLS: Thesis intact, no better opportunity, position size appropriate | P&L: -10.3% | 0.0% of portfolio
+[2026-12-28 19:50:07] INFO:   ✅ HOLD SPAXX: Thesis intact, no better opportunity, position size appropriate | P&L: +0.0% | 0.0% of portfolio
+[2026-12-28 19:50:12] INFO: [OK] CSV portfolio actions generated: 55 items
+[2026-12-28 19:50:12] INFO:   ✂️ TRIM PLTR: Concentration: 41.2% of portfolio exceeds 20% max — trimming to manage risk
+[2026-12-28 19:50:12] INFO:   ➕ BUY_MORE MU: Uptrend +96.4%, thesis intact, only 7.8% of portfolio — adding to winner
+[2026-12-28 19:50:12] INFO:   ➕ BUY_MORE NBIS: Uptrend +74.0%, thesis intact, only 5.5% of portfolio — adding to winner
+[2026-12-28 19:50:12] INFO:   ➕ BUY_MORE VRT: Uptrend +27.3%, thesis intact, only 2.9% of portfolio — adding to winner
+[2026-12-28 19:50:12] INFO:   ➕ BUY_MORE RKLB: Uptrend +41.5%, thesis intact, only 2.0% of portfolio — adding to winner
+[2026-12-28 19:50:12] INFO: 📊 Monitoring Alpaca paper trading account...
+[2026-12-28 19:50:13] INFO: [OK] Alpaca: $98,389 | Cash: 50% | Positions: 7
+[2026-12-28 19:50:13] INFO:   💰 CASH DRAG: 50% cash ($49,428). Excess: $34,669. Est. daily opportunity cost: $13.87
+[2026-12-28 19:50:13] INFO:   → Agent should deploy excess cash into high-conviction picks to reduce drag
+[2026-12-28 19:50:13] INFO: 💼 Alpaca paper trading — buy/sell decisions handled by conviction-based trading in section 10
+[2026-12-28 19:50:13] INFO: ✍️  Running sub-agents...
+[2026-12-28 19:50:13] INFO:   → Generating news digest...
+[2026-12-28 19:50:13] WARN: ⚠ owl-alpha: Model not available (404)
+[2026-12-28 19:50:55] INFO: ✓ Model nemotron-3-nano-omni-30b-a3b-reasoning:free succeeded (after 1 attempt(s))
+[2026-12-28 19:51:09] WARN: ⚠ nemotron-3-nano-omni-30b-a3b-reasoning:free: Failed, trying next...
+[2026-12-28 19:51:10] WARN: ⚠ laguna-xs.2:free: Model not available (404)
+[2026-12-28 19:51:11] WARN: ⚠ laguna-m.1:free: Model not available (404)
+[2026-12-28 19:51:12] WARN: ⚠ ling-2.6-1t:free: Model not available (404)
+[2026-12-28 19:51:13] WARN: ⚠ hunyuan-3-preview:free: Failed, trying next...
+[2026-12-28 19:51:14] WARN: ⚠ qianfan-ocr-fast:free: Model not available (404)
+[2026-12-28 19:51:18] WARN: ⚠ gemma-4-26b-a4b-it:free: Rate limited (429)
+[2026-12-28 19:51:25] WARN: ⚠ gemma-4-31b-it:free: Rate limited (429)
+[2026-12-28 19:51:28] WARN: ⚠ nemotron-3-super-120b-a12b:free: Model not available (404)
+[2026-12-28 19:51:29] WARN: ⚠ minimax-m2.5:free: Model not available (404)
+[2026-12-28 19:51:37] INFO: ✓ Model free succeeded (after 10 attempt(s))
+[2026-12-28 19:51:37] WARN: ⚠ free: Failed, trying next...
+[2026-12-28 19:51:38] WARN: ⚠ lfm-2.5-1.2b-thinking:free: Model not available (404)
+[2026-12-28 19:51:39] WARN: ⚠ lfm-2.5-1.2b-instruct:free: Model not available (404)
+[2026-12-28 19:51:40] WARN: ⚠ nemotron-3-nano-30b-a3b:free: Model not available (404)
+[2026-12-28 19:51:41] WARN: ⚠ nemotron-nano-12b-v2-vl:free: Model not available (404)
+[2026-12-28 19:51:42] WARN: ⚠ qwen3-next-80b-a3b-instruct:free: Model not available (404)
+[2026-12-28 19:51:43] WARN: ⚠ nemotron-nano-9b-v2:free: Model not available (404)
+[2026-12-28 19:51:44] WARN: ⚠ llama-3.3-70b-instruct:free: Model not available (404)
+[2026-12-28 19:51:45] WARN: ⚠ mistral-large:free: Model not available (404)
+[2026-12-28 19:51:46] WARN: ⚠ mixtral-8x7b-instruct:free: Model not available (404)
+[2026-12-28 19:51:54] INFO: ✓ Model deepseek-chat succeeded (after 20 attempt(s))
+[2026-12-28 19:51:54] INFO: 📝 RESEARCH mode — skipping options data fetch
+[2026-12-28 19:51:54] INFO: 🏦 Analyzing smart money activity...
+[2026-12-28 19:51:57] INFO: [OK] Smart money analysis complete
+[2026-12-28 19:51:57] INFO: 🔄 Analyzing sector rotation & emerging themes...
+[2026-12-28 19:57:16] INFO: [OK] Sector rotation analysis complete
+[2026-12-28 19:57:16] INFO: 📺 Parsing YouTube channel recommendations...
+[2026-12-28 19:57:17] INFO:   No YouTube picks found (API key may not be configured)
+[2026-12-28 19:57:17] INFO: 📊 Running benchmark comparison (multi-period, global, commodities)...
+[2026-12-28 19:58:39] INFO: [OK] Benchmark comparison complete (US + Global + Commodities)
+[2026-12-28 19:58:40] INFO:   ⏭️ Skipping AVGO: research is fresh (researched within 12h)
+[2026-12-28 19:58:40] INFO:   ⏭️ Skipping MU: research is fresh (researched within 12h)
+[2026-12-28 19:58:40] INFO:   ⏭️ Skipping NVDA: research is fresh (researched within 12h)
+[2026-12-28 19:58:40] INFO: 🔬 Deep research on 3 tickers: PLTR, SOFI, TEM
+[2026-12-28 19:59:44] INFO:   ✅ Deep research complete: PLTR (depth=6, facts=1, contrarian=0)
+[2026-12-28 20:00:42] INFO:   ✅ Deep research complete: SOFI (depth=6, facts=1, contrarian=0)
+[2026-12-28 20:01:39] INFO:   ✅ Deep research complete: TEM (depth=6, facts=1, contrarian=0)
+[2026-12-28 20:01:39] INFO: [OK] Deep research context: 3922 chars
+[2026-12-28 20:01:39] INFO:   → Generating investment ideas...
+[2026-12-28 20:04:15] INFO: [OK] Alpaca holding: AVGO x20 @ $390.80 → $400.87 (+2.57%)
+[2026-12-28 20:04:15] INFO: [OK] Alpaca holding: MU x7 @ $651.61 → $742.76 (+13.99%)
+[2026-12-28 20:04:15] INFO: [OK] Alpaca holding: NVDA x38 @ $207.14 → $141.96 (-31.47%)
+[2026-12-28 20:04:15] INFO: [OK] Alpaca holding: PLTR x57 @ $139.47 → $206.95 (+48.38%)
+[2026-12-28 20:04:15] INFO: [OK] Alpaca holding: SOFI x523 @ $14.62 → $13.15 (-10.05%)
+[2026-12-28 20:04:15] INFO: [OK] Alpaca holding: TEM x99 @ $50.22 → $65.01 (+29.45%)
+[2026-12-28 20:04:15] INFO: [OK] Alpaca holding: VRT x28 @ $348.38 → $185.90 (-46.64%)
+[2026-12-28 20:04:15] INFO: [OK] Recommendations synced: 7 Alpaca holdings + watchlist separated
+[2026-12-28 20:04:15] INFO: [OK] Options context: 7 existing positions injected
+[2026-12-28 20:04:15] INFO:   → Generating options ideas...
+[2026-12-28 20:06:03] INFO: 📝 RESEARCH mode — skipping report generation and Telegram report
+[2026-12-28 20:06:03] INFO: 📝 RESEARCH mode — skipping Telegram alerts
+[2026-12-28 20:06:03] INFO: 🪞 Deep self-reflection & learning...
+[2026-12-28 20:06:03] INFO:   → Deep self-reflection & learning...
+[2026-12-28 20:06:43] INFO: [OK] Tiered memory updated (hot + warm)
+[2026-12-28 20:06:47] INFO: [OK] Portfolio: $216,233 value / $143,608 cost = +50.57% total return
+[2026-12-28 20:06:47] INFO:   Today's return: +0.00%
+[2026-12-28 20:06:47] INFO:   vs SPY (S&P 500): +0.00% today @ $0.00 → diff: +0.00%
+[2026-12-28 20:06:47] INFO:   vs QQQ (Nasdaq 100): +0.00% today @ $0.00 → diff: +0.00%
+[2026-12-28 20:06:47] INFO:   vs IWM (Russell 2000): +0.00% today @ $0.00 → diff: +0.00%
+[2026-12-28 20:06:47] INFO:   vs VTI (Total Stock Market): +0.00% today @ $0.00 → diff: +0.00%
+[2026-12-28 20:06:47] INFO:   vs DIA (Dow Jones): +0.00% today @ $0.00 → diff: +0.00%
+[2026-12-28 20:06:48] INFO:   Total return comparison:
+[2026-12-28 20:06:48] INFO:     vs SPY: portfolio +50.57% vs index +0.00% → diff: +50.57%
+[2026-12-28 20:06:48] INFO:     vs QQQ: portfolio +50.57% vs index +0.00% → diff: +50.57%
+[2026-12-28 20:06:48] INFO:     vs IWM: portfolio +50.57% vs index +0.00% → diff: +50.57%
+[2026-12-28 20:06:48] INFO:     vs VTI: portfolio +50.57% vs index +0.00% → diff: +50.57%
+[2026-12-28 20:06:48] INFO:     vs DIA: portfolio +50.57% vs index +0.00% → diff: +50.57%
+[2026-12-28 20:06:50] INFO: [OK] Benchmark log updated
+[2026-12-28 20:06:51] INFO: ✅ Agent run complete.
+[2026-12-28 20:06:51] INFO:    Report: REPORTS/2026-12-28-1444.md
+[2026-12-28 20:06:51] INFO:    Skills: ✅ All active
+[2026-12-28 20:06:51] INFO:    Rate this run: add_rating(score, 'optional notes') in Python

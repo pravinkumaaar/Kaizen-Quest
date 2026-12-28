@@ -2693,3 +2693,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-26 | PLTR | BUY | $208.16 | N/A | 8/10 | Active | - | Why: Palantir remains a dominant AI/defense play but now represents 46.5% of por |
 | 2026-12-26 | ASML | BUY | $1024.75 | N/A | 9/10 | Active | - | Why: Sole producer of EUV machines needed for next-gen chips. 2027 shortage cata |
 | 2026-12-26 | EEM | BUY | $52.10 | $30.00 | 7/10 | Active | - | Why: EM at 15-yr lows vs S&P. Dollar peak + Fed cuts = tailwinds. |
+| 2026-12-28 | CRWD | BUY | $252.33 | $315.00 | 8/10 | Active | - | Why: CrowdStrike is a market‑leading cloud‑native cybersecurity platform with re |
+| 2026-12-28 | ENPH | BUY | $200.00 | $260.00 | 7/10 | Active | - | Why: Enphase Energy is the dominant micro‑inverter provider in the fast‑growing  |
+| 2026-12-28 | LULU | BUY | $380.00 | $500.00 | 7/10 | Active | - | Why: lululemon’s premium athleisure brand enjoys strong pricing power and a loya |

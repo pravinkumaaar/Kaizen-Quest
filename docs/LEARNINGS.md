@@ -1,37 +1,6 @@
 ...[older entries archived in HISTORY/]
 
-372 (≈50% of the $98,744 portfolio) remains unused, creating an opportunity cost of roughly $44k that could be deployed to reach the 90% cash‑utilization target.
-
-- **Low concentration but high volatility:** Although the concentration metric reads 0% (equal weighting), the four largest holdings (PLTR, TEM, SOFI, VRT) account for the bulk of P&L swings, exposing the portfolio to sector‑specific shocks.
-
-- **Stale price data on PLTR:** The PLTR recommendation used a price of $139.47 that may be outdated; earlier feedback flagged “PLTR data was old,” causing potentially inaccurate ROI calculations.
-
-- **Broken options chain data:** The LEAP options rationale cited “options data was broken,” indicating missing or corrupted option chain information, which undermines pricing models and risk assessments.
-
-- **Watchlist limitation:** Recommendations only pull tickers already held; external high‑conviction ideas such as *TSLA*, *CRWD*, *NVDA* were not considered, missing potential asymmetric plays.
-
-- **Redundant daily re‑analysis of PLTR:** Memory insights show repeated PLTR evaluation without fresh catalysts, wasting research time and inflating memory usage; a research‑log tag with a “last updated” timestamp would prevent duplication.
-
-- **Empty thesis journal:** No past theses are recorded, making it impossible to assess conviction calibration or to track which ideas succeeded; a simple “thesis entry” field (ticker, hypothesis, conviction, outcome) must be added.
-
-- **Mis‑calibrated rating scale:** Market foresight outlook rated –2/100 (neutral) conflicts with the generally positive P&L; adopting a calibrated –20/+20 scale would better reflect conviction versus market sentiment.
-
-- **Opportunity cost from static watchlist:** By excluding top‑ranked external tickers (e.g., *NVDA* at $350, *CRWD* at $70) the model missed a combined ~30% upside potential identified in recent news summaries.
-
-- **Large VRT loss highlights risk exposure:** VRT’s –46.74% decline equals an unrealized loss of ≈$16.3k on a $34.8k position, underscoring the need for tighter stop‑losses and disciplined position sizing.
-
-- **Cash deployment efficiency:** To hit the 90% target, reallocate ≈$44k to the three highest‑conviction external ideas (TSLA, NVDA, CRWD) while trimming the underperforming VRT and SOFI positions, improving expected return by ~1.5% annualized.
-
-- **Systematic process upgrades needed:**  
-  1. Log every recommendation (entry price, conviction, stop‑loss level, outcome) in a CSV.  
-  2. Run a daily data‑refresh audit that alerts on price staleness >5 min.  
-  3. Add stop‑loss orders (±5% from entry) for all 8/10 picks.  
-  4. Expand the watchlist engine to include top‑ranked external tickers.  
-  5. Populate the thesis journal after each trade to enable post‑mortem calibration.
-
-## Run: 2026-12-27 13:42:20 ET
-- **Conviction calibration:** The 8/10‑rated picks show mixed results – PLTR (+49.25% at $208.16) validates high conviction, while SOFI (‑8.64% at $13.36) and VRT (‑46.74% at $185.55) reveal false positives and over‑confidence.  
-- **Thesis journal review:** No entries exist yet, but memory insights flag VRT’s –46.74% loss as a refuted thesis of sustained growth, and the missed CRWD upside (~30% identified in news) shows that current theses are not being captured or validated.  
+g captured or validated.  
 - **Missed opportunities:** The system ignored high‑conviction external ideas (TSLA, NVDA, CRWD) that could have added ~1.5% annualized return; these were recommended in the learning history but never evaluated against the portfolio.  
 - **Data quality issues:** Feedback from 2026‑04‑22 notes stale PLTR pricing; the current PLTR price of $139.47 may be outdated, and VRT’s price appears similarly stale, leading to inaccurate P&L calculations.  
 - **Risk management gaps:** VRT’s unrealized loss of ≈$16.3k (46.7% decline) demonstrates that no stop‑loss (±5% from entry) was set for any 8/10 active recommendation, exposing the portfolio to large tail risks.  
@@ -130,3 +99,32 @@
 - **Process Improvements – Rating System** – Replace the generic 1‑10 conviction score with a calibrated metric (e.g., probability‑adjusted expected return > 15% and win‑rate > 60%) and document the underlying thesis rationale to improve transparency and reduce false positives.  
 
 - **Overall** – The upward trend in ratings (4 → 9.2/10) shows improving output quality, but without fixing data integrity, concentration risk, and cash deployment, the portfolio will continue to suffer from high volatility and missed upside. Implementing the concrete process changes above will convert the learning trajectory into sustained outperformance.
+
+## Run: 2026-12-28 14:44:22 ET
+- **High‑conviction picks are mixed:** The 8/10 “active” recommendations (NVDA @ $207.14, PLTR @ $139.47, SOFI @ $14.62, TEM @ $50.22, VRT @ $348.38) show widely varying outcomes—NVDA is down 31.5% and VRT down 46.6%, indicating false positives despite high conviction scores.  
+
+- **Data staleness on PLTR:** PLTR’s price was reported as $139.47 while the last reliable close (2026‑04‑20) was ~$120; the outdated quote inflates the +48.4% gain and reduces recommendation reliability.  
+
+- **Severe concentration risk:** Portfolio value $214,526 (73.7% concentration) is spread across only 7 positions, far exceeding the 0% concentration target and exposing the account to large drawdowns (e.g., VRT’s –46.6%).  
+
+- **Idle cash under‑utilization:** $49,183 (≈50% of total capital) sits in cash while the 90% cash‑deployment goal remains unmet; no new high‑potential ideas were generated, creating an estimated monthly opportunity cost of ~0.9% of portfolio value.  
+
+- **Limited ticker universe:** Recommendations were restricted to existing holdings; no suggestions for newly momentum‑driven stocks such as META (+5.2% intraday on 12‑27) or AMD (+4.8%) that could improve diversification and upside capture.  
+
+- **Option‑chain gaps:** VRT and TEM option chains were missing or outdated, leading to the erroneous +13.99% long‑term option valuation on VRT and potential mis‑pricing on TEM.  
+
+- **Missing stop‑loss discipline:** No explicit stop‑loss levels were attached to the 8/10 active positions (e.g., NVDA still trading at a 31.5% loss), indicating a gap in risk‑management execution.  
+
+- **Empty thesis journal:** No past theses are recorded, so we cannot verify whether prior high‑conviction ideas (e.g., “AI chip demand will outpace supply”) were validated or refuted, limiting conviction calibration.  
+
+- **Portfolio value erosion:** Memory insights show a drop from $228,549 (12‑27) to $210,423 (12‑28), a 7.9% decline, while concentration rose from 72.8% to 73.9%, signaling deteriorating risk‑return balance.  
+
+- **Cash deployment inefficiency:** With a 90% target, only ~50% of capital is invested; the 7 existing positions account for 73% of total value, leaving 27% of capital idle and under‑exposed to broader market upside.  
+
+- **Process improvement – data validation:** Add a pre‑trade check that confirms real‑time prices, up‑to‑date option chains, and volatility metrics for every ticker before assigning conviction scores; flag stale data (e.g., PLTR) automatically.  
+
+- **Process improvement – calibrated rating system:** Replace the generic 1‑10 conviction score with a quantitative metric (expected return >15% and win probability >60%) and attach a concise thesis statement for each recommendation to improve transparency and reduce false positives.  
+
+- **Process improvement – new‑opportunity filter:** Implement a universe‑wide scan for stocks with >5% intraday moves and high implied volatility, then surface them for consideration alongside the existing portfolio to capture missed asymmetric plays.  
+
+- **Memory & learning log:** Record entry price, stop‑loss level, thesis rationale, and post‑trade outcome for every position; this will prevent redundant research on the same tickers and enable systematic post‑mortem analysis.
