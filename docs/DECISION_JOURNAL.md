@@ -2699,3 +2699,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-29 | PLTR | BUY | $206.82 | N/A | 8/10 | Active | - | Why: Palantir has been a massive winner (+230%), but extreme concentration (50%+ |
 | 2026-12-29 | VRT | BUY | $187.58 | N/A | 8/10 | Active | - | Why: AI data center buildout is accelerating, and Vertiv is the "picks and shove |
 | 2026-12-29 | HAL | BUY | N/A | $20.00 | 7/10 | Active | - | Why: Energy sector is 0% of your portfolio while oil fundamentals tighten. HAL h |
+| 2026-12-29 | PLTR | BUY | $206.82 | N/A | 8/10 | Active | - | Why: Palantir has been a massive winner (+230%), but now represents dangerous co |
+| 2026-12-29 | HAL | BUY | $64.50 | N/A | 7/10 | Active | - | Why: Halliburton is positioned for a 2027 energy infrastructure boom as US shale |
+| 2026-12-29 | EIDO | BUY | $36.20 | N/A | 7/10 | Active | - | Why: Indonesia controls 40% of global nickel supply (critical for EV batteries)  |
