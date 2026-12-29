@@ -2705,3 +2705,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-29 | HOMB | BUY | $299.00 | N/A | 8/10 | Active | - | Why: HOMB is a well-capitalized regional bank that stands to benefit from potent |
 | 2026-12-29 | JKS | BUY | $240.00 | N/A | 7/10 | Active | - | Why: JKS is a leading Chinese solar panel manufacturer poised to benefit from in |
 | 2026-12-29 | PLTR | BUY | $206.82 | N/A | 7/10 | Active | - | Why: PLTR retains strong secular growth prospects in government and enterprise A |
+| 2026-12-29 | PLTR | BUY | $208.53 | N/A | 8/10 | Active | - | Why: Palantir has been your best performer (+232.7%) but now represents dangerou |
+| 2026-12-29 | MU | BUY | $746.26 | N/A | 7/10 | Active | - | Why: Micron is well-positioned for memory chip recovery with HBM3 adoption for A |
+| 2026-12-29 | CACI | BUY | N/A | N/A | 7/10 | Active | - | Why: CACI International provides mission-critical IT to US defense/intel agencie |
