@@ -2696,3 +2696,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-28 | CRWD | BUY | $252.33 | $315.00 | 8/10 | Active | - | Why: CrowdStrike is a market‑leading cloud‑native cybersecurity platform with re |
 | 2026-12-28 | ENPH | BUY | $200.00 | $260.00 | 7/10 | Active | - | Why: Enphase Energy is the dominant micro‑inverter provider in the fast‑growing  |
 | 2026-12-28 | LULU | BUY | $380.00 | $500.00 | 7/10 | Active | - | Why: lululemon’s premium athleisure brand enjoys strong pricing power and a loya |
+| 2026-12-29 | PLTR | BUY | $206.82 | N/A | 8/10 | Active | - | Why: Palantir has been a massive winner (+230%), but extreme concentration (50%+ |
+| 2026-12-29 | VRT | BUY | $187.58 | N/A | 8/10 | Active | - | Why: AI data center buildout is accelerating, and Vertiv is the "picks and shove |
+| 2026-12-29 | HAL | BUY | N/A | $20.00 | 7/10 | Active | - | Why: Energy sector is 0% of your portfolio while oil fundamentals tighten. HAL h |
