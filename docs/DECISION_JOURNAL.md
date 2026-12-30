@@ -2708,3 +2708,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-29 | PLTR | BUY | $208.53 | N/A | 8/10 | Active | - | Why: Palantir has been your best performer (+232.7%) but now represents dangerou |
 | 2026-12-29 | MU | BUY | $746.26 | N/A | 7/10 | Active | - | Why: Micron is well-positioned for memory chip recovery with HBM3 adoption for A |
 | 2026-12-29 | CACI | BUY | N/A | N/A | 7/10 | Active | - | Why: CACI International provides mission-critical IT to US defense/intel agencie |
+| 2026-12-30 | PLTR | BUY | $208.53 | $20.00 | 10/10 | Active | - | Thesis: PLTR is a genuine AI platform winner, but a 48.6% single-stock position  |
+| 2026-12-30 | SMCI | BUY | $26.34 | $35.00 | 9/10 | Active | - | Thesis: The accounting/auditor crisis (EY resignation, delayed 10-K, Nasdaq non- |
+| 2026-12-30 | JPM | BUY | N/A | $295.00 | 8/10 | Active | - | Thesis: Best-in-class global bank trading at 12x P/E, 1.8x TBV, with $3.5T balan |
+| 2026-12-30 | GLD | BUY | N/A | $310.00 | 7/10 | Active | - | Thesis: Gold at all-time highs in *every currency except USD* signals central ba |
+| 2026-12-30 | INTC | BUY | N/A | $35.00 | 7/10 | Active | - | Thesis: Intel is a call option on US semiconductor sovereignty. Foundry (IFS) ex |
