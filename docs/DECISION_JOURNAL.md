@@ -2713,3 +2713,7 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-30 | JPM | BUY | N/A | $295.00 | 8/10 | Active | - | Thesis: Best-in-class global bank trading at 12x P/E, 1.8x TBV, with $3.5T balan |
 | 2026-12-30 | GLD | BUY | N/A | $310.00 | 7/10 | Active | - | Thesis: Gold at all-time highs in *every currency except USD* signals central ba |
 | 2026-12-30 | INTC | BUY | N/A | $35.00 | 7/10 | Active | - | Thesis: Intel is a call option on US semiconductor sovereignty. Foundry (IFS) ex |
+| 2026-12-30 | PLTR | BUY | $208.53 | N/A | 10/10 | Active | - | Why: PLTR at 44.9% of portfolio ($107,600) is existential concentration risk. No |
+| 2026-12-30 | GLD | BUY | N/A | $320.00 | 8/10 | Active | - | Why: Portfolio has 0% precious metals, 0% international, 100% US tech correlatio |
+| 2026-12-30 | EWY | BUY | N/A | $85.00 | 7/10 | Active | - | Why: Korea = 60% of global memory (Samsung, SK Hynix) + 20% of foundry (Samsung  |
+| 2026-12-30 | PANW | BUY | N/A | $520.00 | 8/10 | Active | - | Why: AI-driven cybersecurity spending is a new structural budget line (per diges |

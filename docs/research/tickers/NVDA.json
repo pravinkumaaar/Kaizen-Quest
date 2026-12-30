@@ -1,8 +1,8 @@
 {
   "ticker": "NVDA",
   "first_researched": "2026-05-22T13:54:38.930823",
-  "last_researched": "2026-12-29T22:44:28.316248",
-  "research_count": 362,
+  "last_researched": "2026-12-30T14:05:09.129457",
+  "research_count": 363,
   "research_depth_score": 6,
   "last_research_type": "moderate",
   "last_price": 141.83,
@@ -11,19 +11,19 @@
       "catalyst": "Analyst estimates available",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-29T22:44:28.316248"
+      "last_verified": "2026-12-30T14:05:09.129457"
     },
     {
       "catalyst": "Earnings history tracked",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-29T22:44:28.316248"
+      "last_verified": "2026-12-30T14:05:09.129457"
     },
     {
       "catalyst": "Sector performance analyzed",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-29T22:44:28.316248"
+      "last_verified": "2026-12-30T14:05:09.129457"
     }
   ],
   "facts": [
@@ -1220,41 +1220,41 @@
   "risks": [],
   "competitive_position": {
     "ticker": "NVDA",
-    "timestamp": "2026-12-29 22:44:03",
+    "timestamp": "2026-12-30 14:04:45",
     "methodology": "Competitive landscape mapping with moat assessment",
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "data_sources_used": [
-    "sector_performance",
-    "technical_indicators",
-    "market_sentiment",
-    "institutional",
-    "earnings_momentum",
-    "insider_sentiment",
-    "negative_news",
-    "income_statement",
-    "comps_analysis",
-    "balance_sheet",
+    "recommendation_trends",
     "earnings_history",
+    "negative_news",
     "valuation_multiples",
-    "congressional",
-    "treasury_rates",
-    "dcf",
+    "insider_sentiment",
+    "industry_pe",
+    "risk_assessment",
     "esg",
+    "institutional",
+    "macro_rotation",
     "sector_rotation",
     "financial_ratios",
     "analyst_estimates",
+    "sector_performance",
+    "income_statement",
+    "technical_indicators",
     "cashflow",
-    "competitive_landscape",
-    "industry_pe",
-    "supply_chain",
-    "macro_rotation",
     "insider_trades",
-    "insider_trades_contrarian",
-    "aggregate_indicators",
-    "recommendation_trends",
+    "earnings_momentum",
+    "dcf",
+    "market_sentiment",
     "price_target",
-    "risk_assessment"
+    "balance_sheet",
+    "treasury_rates",
+    "congressional",
+    "supply_chain",
+    "comps_analysis",
+    "aggregate_indicators",
+    "insider_trades_contrarian",
+    "competitive_landscape"
   ],
   "research_gaps": [],
   "contrarian_signals": []
