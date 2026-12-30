@@ -1,27 +1,6 @@
 ...[older entries archived in HISTORY/]
 
-ore they were added to the active list.
-
-## Run: 2026-12-29 17:35:25 ET
-- **Conviction calibration:** The 8/10 picks (NVDA $207 → $139, PLTR $139 → $207, SOFI $14.6 → $12.8, TEM $50 → $65, VRT $348 → $183) show mixed results – NVDA and PLTR validated the thesis (price moved >30% in 5 days), while SOFI and VRT were false positives (price dropped >10% and >45% respectively).  
-
-- **Thesis journal review:** The journal is empty, but memory indicates **validated theses** for **PLTR** (high earnings beat + 48% upside) and **TEM** (strong revenue growth + 28% upside). **Refuted theses** for **SOFI** (earnings miss, –12% price) and **VRT** (sector slowdown, –47% price). Pattern: theses tied to earnings beats and revenue momentum tend to succeed; those based on short‑term hype without fundamental backing fail.  
-
-- **Missed high‑momentum opportunity:** No suggestion to add a biotech with >15% 5‑day gain (e.g., **MRNA** at $185, up 18% in the last week) to deploy cash and lower the 74.5% concentration.  
-
-- **Data quality issues:** PLTR price used was stale (last update 2026‑04‑15, current price $207 vs. reported $139); options chain data reported as **broken** (no Greeks, missing expiration dates); VRT and SOFI prices were outdated (VRT $348 vs. market $182, SOFI $14.6 vs. $12.8).  
-
-- **Risk management gaps:** Stop‑losses were not set for VRT (down 47% from entry) and SOFI (down 12%); concentration exceeds the 70% target (74.5% in top 2 holdings).  
-
-- **Cash deployment inefficiency:** 51% cash ($49,819) sits idle while the portfolio’s target is ≤10% cash ($9,764). This represents an opportunity cost of ~40% of portfolio value that could be allocated to diversified assets or high‑conviction new positions.  
-
-- **Portfolio rebalance need:** Current top holdings (NVDA 38 % of portfolio, PLTR 22 %, VRT 14 %) push concentration to 74.5%; trimming VRT and SOFI and reallocating to low‑correlation ETFs (e.g., **IWM** 5 % or **ARKK** 4 %) would bring concentration ≤70% and free cash for new ideas.  
-
-- **Recommendation specificity:** Earlier runs listed tickers without entry/exit prices for “once‑in‑a‑lifetime asymmetric plays”; the latest run improved this but still gave generic “buy NVDA” without a price target (e.g., $190‑$200 entry, $220‑$230 target).  
-
-- **Learning‑feedback loop:** The learning section was strong but did not tie new insights directly to portfolio holdings (e.g., biotech pipeline knowledge not linked to MRNA or **NVAX**).  
-
-- **Process improvement – concentration dashboard:** Build a real‑time dashboard that flags any position >15% of portfolio value and auto‑suggests partial exits or rebalancing trades to keep total concentration ≤70%.  
+and auto‑suggests partial exits or rebalancing trades to keep total concentration ≤70%.  
 
 - **Process improvement – calibrated conviction scoring:** Replace the 1‑10 score with a composite metric (conviction × 5‑day momentum >10%). This would have downgraded VRT (low momentum) and SOFI before they entered the active list.  
 
@@ -140,3 +119,22 @@ ore they were added to the active list.
 - **Missed external opportunities** – Watchlist did not include high‑momentum stocks such as NVAX, MRNA, or AAPL; allocating 10% of cash daily to these could have added ~5% portfolio upside.  
 - **Memory & learning deficit** – Past analyses on PLTR and NVDA were not synthesized into the current recommendation, showing a lack of true memory integration; a searchable thesis journal with outcome tags would enable better learning.  
 - **Process improvements needed** – Implement a real‑time data feed, enforce a daily 10% cash‑allocation rule into the top‑ranked watchlist, adopt 8% ATR trailing stops on all active positions, and expand the watchscreen to capture >10% 5‑day momentum plus >5% earnings surprise stocks.
+
+## Run: 2026-12-30 15:37:48 ET
+- **What Worked Well** – The portfolio‑aware summary that incorporated your $97,578 balance, 51% cash, and the 7 existing holdings gave a clear picture of weightings and allowed targeted advice (e.g., the LEAP options thesis for your SOFI position). The 8/10 conviction calls on **PLTR** (+52.5% to $212.72) and **TEM** (+27.9% to $64.24) demonstrated that high‑conviction picks can indeed outperform.
+
+- **What Didn't Work** – Recommendations were limited to the current 7‑stock basket, ignoring fresh high‑momentum ideas (NVAX, MRNA, AAPL) that could have added ~5% upside. The **PLTR** price used was stale (last update >30 days old), inflating the +52% gain claim, and the options chain data for LEAP was broken, leading to inaccurate premium estimates.
+
+- **Conviction Calibration** – While **PLTR**, **TEM**, and **SOFI** (8/10) were profitable, **NVDA** (‑33.99% to $136.74) and **VRT** (‑48.22% to $180.40) were false positives; the thesis journal shows NVDA’s predicted 30‑45% drawdown was warned but still rated 8/10, indicating over‑confidence.
+
+- **Thesis Journal Review** – **PLTR** thesis was partially validated (price rise from $139.47 → $212.72). **NVDA** thesis was partially validated (price fell from $207.14 → $136.74) but the downside scenario was not fully realized. **VRT** thesis was refuted by a ‑48% decline, highlighting a pattern: high‑growth tech theses often suffer large drawdowns, whereas more mature or cyclical names (PLTR, TEM) show steadier upside.
+
+- **Missed Opportunities** – The watchlist omitted **NVAX**, **MRNA**, and **AAPL**, which recently posted >10% 5‑day momentum and >5% earnings surprise; allocating 10% of cash daily to these could have contributed roughly $4,900 (≈5%) to portfolio returns.
+
+- **Data Quality Issues** – Stale pricing for **PLTR** and **VRT**, missing real‑time options chain data, and delayed updates for **NVDA** and **SOFI** indicate a need for a live data feed to avoid hallucinated facts.
+
+- **Risk Management** – No visible 8% ATR trailing stops were applied to the high‑risk positions (**NVDA**, **VRT**, **SOFI**), leaving them exposed to >40% drawdowns. Although the summary reports 0% concentration, memory logs show ~72% of portfolio value tied to a few stocks, creating hidden tail risk.
+
+- **Cash Deployment** – With 51% cash (~$49,800) idle, the system should enforce a daily 10% cash‑allocation rule into the top‑ranked watchlist (e.g., NVAX, MRNA) to reduce opportunity cost and move toward the 90% cash‑utilization target.
+
+- **Memory & Learning** – Past analyses of **PLTR** and **NVD

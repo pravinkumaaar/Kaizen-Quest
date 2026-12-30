@@ -2717,3 +2717,5 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-30 | GLD | BUY | N/A | $320.00 | 8/10 | Active | - | Why: Portfolio has 0% precious metals, 0% international, 100% US tech correlatio |
 | 2026-12-30 | EWY | BUY | N/A | $85.00 | 7/10 | Active | - | Why: Korea = 60% of global memory (Samsung, SK Hynix) + 20% of foundry (Samsung  |
 | 2026-12-30 | PANW | BUY | N/A | $520.00 | 8/10 | Active | - | Why: AI-driven cybersecurity spending is a new structural budget line (per diges |
+| 2026-12-30 | FCX | BUY | $16.20 | $10908.00 | 5/10 | Active | - | Why: Copper is the primary metal for EV batteries and grid‑scale storage; FCX is |
+| 2026-12-30 | INTC | BUY | $38.00 | $10908.00 | 5/10 | Active | - | Why: Intel’s IDM 2.0 manufacturing expansion and upcoming fab capacity create a  |
