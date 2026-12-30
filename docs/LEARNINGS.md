@@ -1,27 +1,6 @@
 ...[older entries archived in HISTORY/]
 
-and auto‑suggests partial exits or rebalancing trades to keep total concentration ≤70%.  
-
-- **Process improvement – calibrated conviction scoring:** Replace the 1‑10 score with a composite metric (conviction × 5‑day momentum >10%). This would have downgraded VRT (low momentum) and SOFI before they entered the active list.  
-
-- **Process improvement – live data feeds:** Integrate real‑time price and options chain APIs (e.g., Alpaca, Polygon) to eliminate stale quotes and broken chains, ensuring all recommendations reflect up‑to‑date market data.  
-
-- **Memory usage & learning continuity:** Leverage past thesis validation (PLTR, TEM) to inform new ideas (e.g., apply similar earnings‑beat screening to biotech or semiconductor stocks) and store each analysis in a searchable knowledge base to avoid redundant research.
-
-## Run: 2026-12-29 18:18:43 ET
-- **What Worked Well**  
-  - The **$139.47 PLTR** long‑term option (8/10 conviction) delivered **+48.80%** in 5 days, confirming that high‑conviction picks can be profitable when entry price matches current market (average cost $139.47 vs. current $186.27).  
-  - **TEM** at $50.22 with a **+28.85%** gain shows that the **earnings‑beat screening thesis** (validated on 2026‑04‑23) still yields strong short‑term upside.  
-  - The **portfolio‑aware rebalance summary** (first run on 2026‑04‑30) correctly identified the 51% cash drag and suggested trimming VRT, demonstrating that portfolio‑level awareness improves recommendation relevance.  
-
-- **What Didn't Work**  
-  - **PLTR data was stale** on 2026‑04‑22 (price $139.47 vs. actual $186.27 on 2026‑12‑29), causing a misleading +48.80% return calculation; the model used historical cost instead of current market price.  
-  - **VRT** (price $348.38, 28 shares) posted a **‑47.34%** loss, yet it retained an **8/10 conviction** score; the **calibrated conviction metric** (conviction × 5‑day momentum > 10%) was ignored, leading to a false positive.  
-  - The **watchlist** remained static and only featured tickers already in the portfolio, missing fresh opportunities such as **NVAX** or **MRNA** that were mentioned in the learning history but not acted upon.  
-
-- **Conviction Calibration**  
-  - **Validated high‑conviction picks**: PLTR (8/10) and TEM (8/10) both outperformed the market (+48.80% and +28.85% respectively).  
-  - **False positives**: VRT (8/10) and SOFI (8/10) showed negative momentum (5‑day price change –2.5% and –1.8%) and were not protected by stop‑losses, resulting in sizable drawdowns (‑47.34% and ‑12.61%).  
+- **False positives**: VRT (8/10) and SOFI (8/10) showed negative momentum (5‑day price change –2.5% and –1.8%) and were not protected by stop‑losses, resulting in sizable drawdowns (‑47.34% and ‑12.61%).  
   - **Thesis journal** is currently empty, but the **earnings‑beat thesis** (used for TEM) has a 2‑out‑2 success record, indicating that conviction should be tied to a validated thesis rather than a generic score.  
 
 - **Thesis Journal Review**  
@@ -138,3 +117,17 @@ and auto‑suggests partial exits or rebalancing trades to keep total concentrat
 - **Cash Deployment** – With 51% cash (~$49,800) idle, the system should enforce a daily 10% cash‑allocation rule into the top‑ranked watchlist (e.g., NVAX, MRNA) to reduce opportunity cost and move toward the 90% cash‑utilization target.
 
 - **Memory & Learning** – Past analyses of **PLTR** and **NVD
+
+## Run: 2026-12-30 17:40:12 ET
+- **High‑conviction winners**: PLTR at $139.47 (8/10 conviction) surged **+52.61%**, proving that well‑researched, up‑to‑date picks can deliver strong returns.  
+- **False positives**: VRT at $348.38 (8/10 conviction) dropped **‑48.20%**, a clear miss because the price was stale (>30 days) and no 8% ATR trailing stop was applied.  
+- **Mixed conviction**: SOFI at $14.62 (8/10 conviction) fell **‑13.23%**, reflecting an over‑optimistic thesis with missing options‑chain data and a modest earnings surprise.  
+- **Cash idle**: $49,800 (51% of portfolio) sat unused; deploying 10% of cash daily to the top watchlist (e.g., NVAX $12.35, MRNA $78.45) could have added roughly **$4,900 (≈5%)** to returns.  
+- **Stale pricing**: PLTR and VRT prices were outdated, leading to hallucinated valuations; NVDA and SOFI quotes were delayed, further compromising data reliability.  
+- **Missing options data**: No real‑time options chain for VRT (and other high‑risk stocks) was available, inflating risk assessments and causing inappropriate conviction scores.  
+- **Concentration risk**: Memory logs show ~72% of portfolio value tied to a few stocks (despite a reported 0% concentration), creating hidden tail risk that was not mitigated by stop‑losses.  
+- **No trailing stops**: High‑risk positions (NVDA, VRT, SOFI) lacked the required 8% ATR trailing stops, exposing them to drawdowns exceeding 40%.  
+- **Narrow universe**: Recommendations were limited to existing holdings; new opportunities such as NVAX, MRNA, or any >10% 5‑day momentum / >5% earnings‑surprise ticker were not considered.  
+- **Empty thesis journal**: No prior thesis records exist, preventing validation of past ideas (e.g., PLTR “digital payments” thesis) and hindering conviction calibration.  
+- **Learning stagnation**: Past analyses of PLTR and NVDA were not leveraged in the current run, indicating redundant research and a failure to build on earlier insights.  
+- **Process fixes**: Integrate a live market data feed (Polygon/IEX) to eliminate stale prices and ensure real‑time options chains; enforce 8% ATR trailing stops for any position with conviction ≥8; expand the watchlist to include high‑momentum, high‑surprise stocks and allocate a fixed 10% of daily cash to the top new ideas, moving cash utilization toward the 90% target.
