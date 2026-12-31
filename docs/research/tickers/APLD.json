@@ -1,29 +1,29 @@
 {
   "ticker": "APLD",
   "first_researched": "2026-05-22T16:40:57.853888",
-  "last_researched": "2026-12-30T22:52:28.413898",
-  "research_count": 287,
+  "last_researched": "2026-12-31T20:57:13.403369",
+  "research_count": 288,
   "research_depth_score": 6,
   "last_research_type": "moderate",
-  "last_price": 11.69,
+  "last_price": 10.94,
   "catalysts": [
     {
       "catalyst": "Analyst estimates available",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-30T22:52:28.413898"
+      "last_verified": "2026-12-31T20:57:13.403369"
     },
     {
       "catalyst": "Earnings history tracked",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-30T22:52:28.413898"
+      "last_verified": "2026-12-31T20:57:13.403369"
     },
     {
       "catalyst": "Sector performance analyzed",
       "confidence": 0.8,
       "source": "research",
-      "last_verified": "2026-12-30T22:52:28.413898"
+      "last_verified": "2026-12-31T20:57:13.403369"
     }
   ],
   "facts": [
@@ -1151,47 +1151,56 @@
       "first_verified": "2026-12-30T22:51:39.138911",
       "last_verified": "2026-12-30T22:52:28.413898",
       "verification_count": 1
+    },
+    {
+      "claim": "APLD trading at $10.94 (-6.42%)",
+      "type": "price",
+      "initial_confidence": 0.95,
+      "source": "polygon",
+      "first_verified": "2026-12-31T20:56:05.778347",
+      "last_verified": "2026-12-31T20:57:13.403369",
+      "verification_count": 1
     }
   ],
   "thesis_history": [],
   "risks": [],
   "competitive_position": {
     "ticker": "APLD",
-    "timestamp": "2026-12-30 22:51:51",
+    "timestamp": "2026-12-31 20:56:48",
     "methodology": "Competitive landscape mapping with moat assessment",
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "data_sources_used": [
-    "aggregate_indicators",
-    "valuation_multiples",
-    "dcf",
-    "macro_rotation",
-    "institutional",
-    "insider_trades_contrarian",
-    "cashflow",
-    "comps_analysis",
-    "balance_sheet",
-    "esg",
-    "insider_trades",
     "recommendation_trends",
-    "financial_ratios",
-    "technical_indicators",
-    "market_sentiment",
-    "income_statement",
-    "earnings_history",
-    "analyst_estimates",
-    "negative_news",
-    "congressional",
-    "earnings_momentum",
-    "sector_performance",
+    "esg",
     "insider_sentiment",
+    "comps_analysis",
+    "insider_trades",
+    "financial_ratios",
+    "income_statement",
+    "congressional",
+    "analyst_estimates",
+    "institutional",
+    "market_sentiment",
+    "balance_sheet",
+    "valuation_multiples",
     "competitive_landscape",
-    "supply_chain",
-    "sector_rotation",
-    "treasury_rates",
+    "insider_trades_contrarian",
     "price_target",
+    "earnings_history",
+    "industry_pe",
+    "earnings_momentum",
+    "supply_chain",
+    "cashflow",
+    "sector_rotation",
+    "macro_rotation",
+    "sector_performance",
+    "dcf",
+    "technical_indicators",
     "risk_assessment",
-    "industry_pe"
+    "treasury_rates",
+    "aggregate_indicators",
+    "negative_news"
   ],
   "research_gaps": [],
   "contrarian_signals": []

@@ -2724,3 +2724,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-31 | GLDM | BUY | $38.72 | N/A | 7/10 | Active | - | Why: Portfolio has 0% commodities exposure. Gold historically outperforms during |
 | 2026-12-31 | SLV | BUY | $38.23 | N/A | 7/10 | Active | - | Why: Silver benefiting from dual industrial/precious demand. Solar panel product |
 | 2026-12-31 | INTC | BUY | $32.50 | N/A | 8/10 | Active | - | Why: New CEO restructuring with $30B CHIPS Act funding. 18A node on track for 20 |
+| 2026-12-31 | PLTR | BUY | $210.85 | N/A | 10/10 | Active | - | Action: SELL 40% of position (reduce from 46% → ~28% of portfolio) |
+| 2026-12-31 | FCX | BUY | N/A | $58.00 | 8/10 | Active | - | Action: BUY — New Position |
+| 2026-12-31 | GLD | BUY | N/A | $320.00 | 9/10 | Active | - | Action: BUY — New Position |
+| 2026-12-31 | INTC | BUY | N/A | $36.00 | 7/10 | Active | - | Action: BUY — New Position (Small, High Conviction) |
+| 2026-12-31 | INDA | BUY | N/A | $75.00 | 8/10 | Active | - | Action: BUY — New Position |
