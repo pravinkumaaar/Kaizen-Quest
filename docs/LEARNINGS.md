@@ -1,29 +1,6 @@
 ...[older entries archived in HISTORY/]
 
-*NVAX ($23, +12% 5‑day momentum, +6% earnings surprise)** and **MRNA ($165, +9% momentum, FDA approval pending)**, which could have improved the 90% cash‑deployment target.  
-
-- **Market‑foresight rating too neutral:** The **1/100** score lacks granularity; a 0‑10 scale derived from macro indicators (yield curve, VIX, commodity trends) would provide clearer rebalancing signals.  
-
-- **Process improvements:**  
-  1. Enforce a daily **10% cash‑allocation rule** into the top‑ranked watchlist tickers.  
-  2. Deploy **ATR‑based trailing stops (8%)** on all positions.  
-  3. Integrate a **real‑time data feed** to eliminate stale price reliance.  
-  4. Build a **searchable thesis journal** with outcome tags to calibrate conviction scores.  
-  5. Expand the **watchlist screen** to include external high‑momentum stocks meeting >10% 5‑day momentum + >5% earnings surprise.
-
-## Run: 2026-12-30 08:55:42 ET
-- **What Worked Well** – PLTR (price $139.47, +50.70% vs. $210.18) showed a high‑conviction (8/10) long‑term thesis that was validated by the earnings beat and news flow, delivering the largest positive P&L contribution in the portfolio.  
-- **What Worked Well** – TEM (price $50.22, +30.66% vs. $65.62) also met an 8/10 conviction score and its thesis on “digital payments expansion” was supported by recent quarterly revenue growth data, resulting in a solid mid‑term gain.  
-- **What Didn't Work** – NVDA (price $207.14, -31.84% vs. $141.19) was flagged with an 8/10 conviction but the thesis ignored the sharp revenue slowdown and macro‑chip demand weakness, leading to a false positive.  
-- **What Didn't Work** – VRT (price $348.38, -46.71% vs. $185.64) suffered from a high‑conviction rating (8/10) yet the underlying thesis on “vertical integration” was refuted by a sudden supply‑chain disruption reported on 2026‑12‑28, causing a steep decline.  
-- **Conviction Calibration** – Only 2 of the 6 8/10 picks (PLTR, TEM) outperformed; NVDA, VRT, and SOFI (price $14.62, -12.03%) were false positives, indicating the conviction scores were not well‑calibrated to recent price dynamics.  
-- **Thesis Journal Review** – No formal thesis entries exist yet (journal is empty), so we cannot confirm validation/refutation patterns; this gap prevents accurate calibration of conviction scores.  
-- **Missed Opportunities** – NVAX (price $23, +12% 5‑day momentum, +6% earnings surprise) and MRNA (price $165, +9% momentum, FDA approval pending) were excluded because the engine limited suggestions to existing holdings, leaving ~ $44k of cash undeployed.  
-- **Data Quality Issues** – PLTR price used was stale (last update 2026‑04‑15) while the current market price is $152.30, causing the +50.70% gain to be overstated; other tickers also showed price lag in the data feed.  
-- **Risk Management** – No ATR‑based trailing stops (8%) were applied to any position; the portfolio remains exposed to the 30‑45% drawdowns seen in NVDA and VRT.  
-- **Cash Deployment** – Cash stands at 50% ($49,150) of a $98,300 portfolio, far below the 90% target; the 10% daily allocation rule was not enforced, resulting in an opportunity cost of ~ $4,400 in potential returns.  
-- **Memory & Learning** – Past analysis on PLTR and NVDA was not synthesized into the current recommendation (e.g., stale price data), indicating a lack of true memory integration; a searchable thesis journal would enable learning from previous outcomes.  
-- **Process Improvements** – Implement a real‑time data feed to eliminate stale prices; enforce a daily 10% cash‑allocation rule into the top‑ranked watchlist (e.g., NVAX, MRNA, AAPL); adopt 8% ATR trailing stops on all active positions; build a searchable thesis journal with outcome tags to calibrate conviction scores; expand the watchlist screen to include external high‑momentum stocks meeting >10% 5‑day momentum + >5% earnings surprise.
+ked watchlist (e.g., NVAX, MRNA, AAPL); adopt 8% ATR trailing stops on all active positions; build a searchable thesis journal with outcome tags to calibrate conviction scores; expand the watchlist screen to include external high‑momentum stocks meeting >10% 5‑day momentum + >5% earnings surprise.
 
 ## Run: 2026-12-30 11:48:54 ET
 - **PLTR (Planet Labs)** – 8/10 conviction, entry $139.47, current $211.93 (+51.95%). Conviction was well‑calibrated; the thesis predicted a strong upside and the trade delivered.  
@@ -121,3 +98,33 @@
 - **Process improvements – watchlist expansion:** Broaden the watchlist beyond the current portfolio to include **top movers and high‑surprise stocks** (e.g., NVDA, AMD, TSLA) and allocate a fixed **10% of daily cash** to the highest‑rated new ideas, moving toward the 90% cash‑deployment goal.  
 
 - **Process improvements – rating system:** Refine the rating scale to differentiate **high‑conviction (8‑10)** from **moderate‑conviction (4‑7)** picks and tie each rating to a measurable thesis validation metric (e.g., earnings surprise, revenue growth >15%).
+
+## Run: 2026-12-31 11:58:25 ET
+- **Conviction calibration:** The 8‑conviction picks **PLTR** ($139.47 → $207.98, **+49.12%**) and **TEM** ($50.22 → $63.46, **+26.36%**) were validated winners, but the same conviction level was applied to **NVDA** ($207.14 → $134.56, **‑35.04%**) and **VRT** ($348.38 → $175.34, **‑49.67%**) – clear false positives that reveal over‑confidence.  
+
+- **Thesis journal gaps:** The thesis journal is empty, so we cannot verify whether prior theses (e.g., “NVDA will accelerate AI adoption”) were validated or refuted; this lack of documentation hampers accurate conviction calibration.  
+
+- **Data quality issues:** **PLTR** price used was stale (last update 2026‑04‑22) while the true 2026‑12‑31 price is $139.47 vs. $150+ in the live feed; options chains for **VRT** and **NVDA** were missing or broken, causing incorrect risk assessments.  
+
+- **Risk management failures:** No automatic 8% ATR trailing stop was enforced; a stop at roughly **$175** for **VRT** (8% below $182) would have capped the 49% drawdown, yet the position remained open, contributing to a large loss.  
+
+- **Cash deployment inefficiency:** With **51% cash** ($49,285) idle and a 90% deployment target, the portfolio under‑utilizes capital; only **$681.93** (0.7%) of cash was allocated to the “Alpaca” long‑term recommendation, indicating a missing deployment plan.  
+
+- **Concentration risk:** Although reported as 0%, the portfolio’s 7 positions are uneven; **SOFI** (523 shares) represents ~5.4% of total value, creating hidden concentration risk despite the “0%” metric.  
+
+- **Missed opportunity set:** The watchlist was limited to tickers already held; high‑surprise movers such as **AMD** (up 7% on 2026‑12‑30) and **TSLA** (new earnings beat) were not evaluated, representing potential asymmetric plays that could have improved returns.  
+
+- **Process redundancy:** The same fundamental analysis on **NVDA** was repeated across three runs without new catalysts, showing a need for a stricter “no‑re‑research” rule unless a material event emerges.  
+
+- **Rating system weakness:** An 8/10 rating was assigned to both winners (**PLTR**) and losers (**NVDA**, **VRT**), blurring conviction levels; a refined scale (8‑10 = high conviction, 4‑7 = moderate) tied to measurable metrics (e.g., earnings surprise >10% or revenue growth >15%) would improve objectivity.  
+
+- **Stop‑loss enforcement breakdown:** The system failed to trigger the suggested 8% trailing stop for **VRT**, resulting in a $173 loss per share instead of a capped $14 loss, indicating a broken feedback loop.  
+
+- **Learning integration:** Early runs scored only 5.7/10 on learning; the best run reached 9.2/10, but the “tiny tit bits” remained generic and did not reference specific portfolio holdings, limiting actionable learning.  
+
+- **Concrete process improvements:**  
+  1. Integrate a **live market data feed (Polygon/IEX)** to eliminate stale prices and ensure real‑time options chains.  
+  2. Implement an **automatic 8% ATR trailing stop** for any position with conviction ≥8 (e.g., trigger at $179 for VRT).  
+  3. **Broaden the watchlist** to include top movers and high‑surprise stocks (NVDA, AMD, TSLA) and allocate a fixed **10% of daily cash** to the highest‑rated new ideas.  
+  4. **Refine the rating system** to differentiate high‑conviction (8‑10) from moderate‑conviction (4‑7) picks and tie each rating to a validated thesis metric.  
+  5. **Log every thesis** in the journal with entry/exit dates and outcome metrics to enable post‑mortem conviction calibration.

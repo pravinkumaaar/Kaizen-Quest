@@ -2722,3 +2722,5 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-31 | PLTR | BUY | $212.92 | N/A | 9/10 | Active | - | Why: Palantir has been your best performer (+239.7%) but now represents 50.3% of |
 | 2026-12-31 | ASML | BUY | $798.50 | N/A | 8/10 | Active | - | Why: Sole producer of EUV lithography machines needed for advanced chips. Tradin |
 | 2026-12-31 | GLDM | BUY | $38.72 | N/A | 7/10 | Active | - | Why: Portfolio has 0% commodities exposure. Gold historically outperforms during |
+| 2026-12-31 | SLV | BUY | $38.23 | N/A | 7/10 | Active | - | Why: Silver benefiting from dual industrial/precious demand. Solar panel product |
+| 2026-12-31 | INTC | BUY | $32.50 | N/A | 8/10 | Active | - | Why: New CEO restructuring with $30B CHIPS Act funding. 18A node on track for 20 |
