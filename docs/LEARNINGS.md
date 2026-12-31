@@ -1,37 +1,6 @@
 ...[older entries archived in HISTORY/]
 
-- **False positives**: VRT (8/10) and SOFI (8/10) showed negative momentum (5‑day price change –2.5% and –1.8%) and were not protected by stop‑losses, resulting in sizable drawdowns (‑47.34% and ‑12.61%).  
-  - **Thesis journal** is currently empty, but the **earnings‑beat thesis** (used for TEM) has a 2‑out‑2 success record, indicating that conviction should be tied to a validated thesis rather than a generic score.  
-
-- **Thesis Journal Review**  
-  - No formal thesis entries exist yet; however, the **earnings‑beat screening** (applied to TEM) is the only documented thesis and has been **validated** (positive return, low volatility).  
-  - The lack of a **refutation log** means we cannot track which theses failed, limiting calibration of conviction scores.  
-
-- **Missed Opportunities**  
-  - **NVAX** and **MRNA** were referenced in the learning history as high‑conviction biotech ideas but were never added to the watchlist or recommendation list, representing an **opportunity cost** of ~5% of portfolio cash.  
-  - **New high‑momentum stocks** (e.g., a recent 10% breakout in the semiconductor sector) were not flagged because the **real‑time data feed** integration is missing.  
-
-- **Data Quality Issues**  
-  - **Stale price data** for PLTR (April 22 vs. December 29) caused inaccurate P&L reporting.  
-  - **Broken options chains** for SOFI and VRT (quoted premiums that do not exist in the market) led to misleading risk/reward assessments.  
-  - **Missing historical price series** for cash‑weight calculations; the model used “average purchase price” rather than current market price for all holdings.  
-
-- **Risk Management**  
-  - **Stop‑losses** were not triggered on VRT (price fell 47% from entry) and SOFI (12% loss), indicating that the **risk‑management engine** is either disabled or uses outdated thresholds.  
-  - **Concentration risk** is effectively zero now (0% per the report) but the **dashboard** to auto‑flag >15% positions is not yet built, leaving the portfolio vulnerable if a single stock later exceeds that threshold.  
-
-- **Cash Deployment**  
-  - **51% cash** sits idle, far above the **90% deployment target**; the **cash‑utilization efficiency** metric is low, resulting in an **opportunity cost** of roughly **$4,900** (5% of $97,716) over the last month.  
-  - The **rebalance suggestion** to trim VRT and re‑allocate to higher‑momentum ideas was not executed, indicating a gap in automated cash‑deployment logic.  
-
-- **Memory & Learning**  
-  - Past analyses of **PLTR** and **TEM** (earnings‑beat thesis) are stored only in the “learning history” text and have not been linked to a **searchable knowledge base**, causing redundant research on similar biotech/tech setups.  
-  - The **process improvement** to integrate a **real‑time dashboard** would turn historical insights into actionable alerts, reducing duplicated effort.  
-
-- **Process Improvements**  
-  1. **Implement a calibrated conviction metric**: `conviction_score × 5‑day momentum > 10%` to filter out low‑momentum false positives (e.g., VRT, SOFI).  
-  2. **Integrate real‑time price and options APIs** (Alpaca, Polygon) to eliminate stale quotes and broken chains; automatically refresh all recommendation data before each run.  
-  3. **Build a concentration dashboard** that flags any position >15% of portfolio value and suggests partial exits or rebalancing trades to keep total concentration ≤70%.  
+of portfolio value and suggests partial exits or rebalancing trades to keep total concentration ≤70%.  
   4. **Create a searchable thesis journal** (e.g., SQLite or Notion) where each thesis is tagged with outcome (validated/refuted) and linked to the underlying data; this will enable rapid retrieval of proven patterns.  
   5. **Expand watchlist generation** to include external high‑momentum tickers (e.g., NVAX, MRNA, recent semiconductor breakout) using a **screening rule**: >10% 5‑day price momentum + earnings surprise >5%.  
   6. **Automate stop‑loss triggers** based on a dynamic trailing‑stop (e.g., 8% trailing) tied to each position’s volatility (ATR‑based).  
@@ -131,3 +100,26 @@
 - **Empty thesis journal**: No prior thesis records exist, preventing validation of past ideas (e.g., PLTR “digital payments” thesis) and hindering conviction calibration.  
 - **Learning stagnation**: Past analyses of PLTR and NVDA were not leveraged in the current run, indicating redundant research and a failure to build on earlier insights.  
 - **Process fixes**: Integrate a live market data feed (Polygon/IEX) to eliminate stale prices and ensure real‑time options chains; enforce 8% ATR trailing stops for any position with conviction ≥8; expand the watchlist to include high‑momentum, high‑surprise stocks and allocate a fixed 10% of daily cash to the top new ideas, moving cash utilization toward the 90% target.
+
+## Run: 2026-12-30 21:20:38 ET
+- **What Worked Well** – The **PLTR** long‑term recommendation (entry $139.47, current $214.23, +53.6%) was a high‑conviction (8/10) pick that outperformed, showing that the options‑chain analysis for LEAP contracts was accurate and the thesis “digital payments backbone” was validated by the price move.
+
+- **What Didn't Work** – **NVDA** (entry $207.14, current $136.69, –34.01%) and **VRT** (entry $348.38, current $180.56, –48.17%) were also rated 8/10 but suffered large drawdowns, indicating false‑positive conviction; the model failed to enforce the 8% ATR trailing stop that was recommended in the learning history.
+
+- **Conviction Calibration** – Only **PLTR** ( +53.6%) among the 8/10 picks delivered a positive return; the rest posted losses of 13%–48%, confirming a calibration problem: high conviction does not guarantee success when underlying thesis data are stale or market events change rapidly.
+
+- **Thesis Journal Review** – The thesis journal is empty, so no past theses (e.g., the “digital payments” thesis for PLTR or the “AI chip demand” thesis for NVDA) can be validated; this prevents proper conviction calibration and leads to repeated mistakes.
+
+- **Missed Opportunities** – The system ignored several high‑momentum, high‑surprise tickers that appeared in the memory insights (e.g., **NVAX**, **MRNA**, any >10% 5‑day momentum / >5% earnings‑surprise stock), limiting upside and leaving ~51% cash idle.
+
+- **Data Quality Issues** – The **PLTR** price used in the recommendation appears outdated (feedback from 2026‑04‑22 noted stale data); similarly, options chains for several tickers were reported broken, causing inaccurate Greeks and mis‑priced LEAP suggestions.
+
+- **Risk Management** – No trailing‑stop orders were triggered despite >40% drawdowns on NVDA and VRT; the 8% ATR stop rule from the learning history was not applied, exposing the portfolio to excessive risk.
+
+- **Concentration Management** – The portfolio shows 0% concentration (equal‑weighted) yet the memory snapshot lists a 73% concentration, indicating a mismatch; the current 7‑position layout creates hidden concentration risk if any single holding falls further.
+
+- **Cash Deployment** – With cash at 51% ($49,862 of $97,725) and a target of 90% deployment, roughly $44,300 of idle cash remains uninvested; the recent “once‑in‑a‑lifetime asymmetric plays” were not acted upon, creating opportunity cost.
+
+- **Memory & Learning** – Past analyses of **PLTR** and **NVDA** were not referenced in the current run, resulting in redundant research; the system failed to incorporate the 8% ATR stop rule and the “new‑stock” watchlist expansion recommended in the memory insights.
+
+- **Process Improvements** – 1) Integrate a live market data feed (Polygon/IEX) to eliminate stale prices and ensure real‑time options chains. 2) Enforce 8% ATR trailing stops for any position with conviction ≥8. 3) Build a thesis journal to capture and validate past ideas, enabling conviction calibration. 4) Expand the watchlist to include high‑momentum, high‑surprise stocks and allocate a fixed 10% of daily cash to the top new ideas. 5) Refine the rating system to differentiate between “high‑conviction” (8‑10) and “moderate‑conviction” (4‑7) picks, and tie ratings to specific thesis validation metrics.

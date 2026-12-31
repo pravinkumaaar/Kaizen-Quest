@@ -2719,3 +2719,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-30 | PANW | BUY | N/A | $520.00 | 8/10 | Active | - | Why: AI-driven cybersecurity spending is a new structural budget line (per diges |
 | 2026-12-30 | FCX | BUY | $16.20 | $10908.00 | 5/10 | Active | - | Why: Copper is the primary metal for EV batteries and grid‑scale storage; FCX is |
 | 2026-12-30 | INTC | BUY | $38.00 | $10908.00 | 5/10 | Active | - | Why: Intel’s IDM 2.0 manufacturing expansion and upcoming fab capacity create a  |
+| 2026-12-31 | PLTR | BUY | $212.92 | N/A | 9/10 | Active | - | Why: Palantir has been your best performer (+239.7%) but now represents 50.3% of |
+| 2026-12-31 | ASML | BUY | $798.50 | N/A | 8/10 | Active | - | Why: Sole producer of EUV lithography machines needed for advanced chips. Tradin |
+| 2026-12-31 | GLDM | BUY | $38.72 | N/A | 7/10 | Active | - | Why: Portfolio has 0% commodities exposure. Gold historically outperforms during |
