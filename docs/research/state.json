@@ -1,10 +1,9 @@
 {
-  "total_runs": 1307,
-  "last_run": "2027-01-01T21:28:31.511075",
+  "total_runs": 1308,
+  "last_run": "2027-01-01T23:25:57.552896",
   "last_run_tickers": [
-    "SES",
-    "VRT",
-    "NBIS"
+    "APLD",
+    "RKLB"
   ],
   "research_queue": [],
   "global_facts": {}

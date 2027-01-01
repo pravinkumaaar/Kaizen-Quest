@@ -2734,3 +2734,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2027-01-01 | NVDA | BUY | $134.85 | N/A | 8/10 | Active | - | Why: NVIDIA Corporation (NVDA) has shown resilience with a +30.0% unrealized gai |
 | 2027-01-01 | SES | BUY | $6.40 | N/A | 7/10 | Active | - | Why: SES AI Corp (SES) is a leader in AI-driven battery technology, essential fo |
 | 2027-01-01 | PLD | BUY | N/A | N/A | 7/10 | Active | - | Why: Prologis Inc. (PLD) is a leading player in logistics real estate, benefitin |
+| 2027-01-01 | PLTR | BUY | $210.54 | N/A | 9/10 | Active | - | Why: Palantir has been your best performer (+235.9%) but now represents 49.4% of |
+| 2027-01-01 | EEM | BUY | $41.20 | N/A | 7/10 | Active | - | Why: EM valuations at 12x vs S&P 20x, dollar weakening, and manufacturing PMIs t |
+| 2027-01-01 | MU | BUY | $680.03 | N/A | 8/10 | Active | - | Why: Micron is your 3rd largest holding (+79.5%) - DRAM prices rising 15% QoQ, H |
