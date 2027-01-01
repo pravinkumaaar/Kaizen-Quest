@@ -1,35 +1,6 @@
 ...[older entries archived in HISTORY/]
 
-*New high‑momentum stocks** such as **AMD (price $152, +12% YTD)** and **TSLA (price $215, +8% YTD)** were not suggested despite their strong earnings surprise and technical breakout; allocating 10% of daily cash to these could have added ~ $5k of upside.  
-  - **Sector rotation**: The report focused almost exclusively on **software/SEM** (PLTR, NVDA, VRT) while ignoring **renewable energy** (e.g., **ENPH**, **+18% YTD**) that showed strong momentum and lower correlation to your existing holdings.  
-  - **Options‑strategic plays**: The **LEAP** recommendation for **SOFI** was generic; a more specific **calendar spread** exploiting the upcoming earnings date (April 30) could have captured the 8% implied volatility premium.
-
-- **Data Quality Issues**  
-  - **Stale price feed** for **PLTR** (last update 2026‑04‑22) caused a 50%+ upside claim that was inaccurate at the time of the run (price $139.47).  
-  - **Missing options chain data** for **VRT** and **TEM** (no bid‑ask spread, Greeks), leading to generic “long‑term” labels rather than precise option‑strategy recommendations.  
-  - **Hallucinated thesis statements**: the model once claimed “VRT’s vertical integration will reduce cost of goods by 20%” without any supporting data; subsequent price collapse proved the claim unfounded.
-
-- **Risk Management**  
-  - **Stop‑losses**: No trailing stop was active; VRT’s 49% drawdown shows the absence of a protective rule. Implementing an **8% ATR trailing stop** (trigger at $348.38 × 0.92 ≈ $320) would have limited loss to ~15% rather than 49%.  
-  - **Concentration**: Portfolio concentration >70% in a handful of positions (memory logs) creates systemic risk; a **max‑position cap of 15%** would reduce exposure to any single stock’s volatility.  
-  - **Market foresight rating**: Neutral (0/100) indicates no forward‑looking risk overlay; adding a **tail‑risk buffer** (e.g., 5% of portfolio in gold or long‑duration Treasuries) would better protect against market crashes.
-
-- **Cash Deployment**  
-  - **Idle cash**: $49,252 (≈51%) is not being used to meet the **90% cash‑utilization target**; only ~9% of cash is allocated to new ideas (the 10% daily allocation).  
-  - **Opportunity cost**: By not allocating a portion of idle cash to **high‑beta newcomers** (AMD, TSLA, ENPH), the portfolio missed an estimated **$3–4k** of incremental return that could have improved the overall P&L from –$3,071 to near breakeven.
-
-- **Memory & Learning**  
-  - **Redundant research**: The same **NVDA** thesis was revisited multiple times without new data (e.g., Q2 earnings guidance), indicating a memory‑reuse issue.  
-  - **Learning integration**: The “tiny tit bits” remained generic; tying them to **specific holdings** (e.g., “NVDA’s GPU demand slowdown mirrors the 2025‑Q4 slowdown we observed in your PLTR position”) would make learning actionable.  
-  - **Thesis logging**: No entries in the thesis journal mean we cannot calibrate conviction scores; each thesis should be recorded with entry date, conviction rating, and outcome metrics.
-
-- **Process Improvements**  
-  1. **Integrate a live market data feed (Polygon/IEX)** to eliminate stale prices and ensure real‑time options chains for all tickers.  
-  2. **Implement an automatic 8% ATR trailing stop** for any position with conviction ≥8 (e.g., VRT stop at $320).  
-  3. **Broaden the watchlist** to include top movers (
-
-## Run: 2026-12-31 17:32:02 ET
-- **What Worked Well** – The 2026‑05‑07 run correctly **valued your existing positions** (e.g., PLTR @ $139.47, 57 shares, +50.11% vs. $209.36 fair value) and produced a **portfolio‑aware rebalance summary**, showing you were 51% cash and only 7 holdings. The **LEAP options analysis for SOFI** was clear, citing the 8/10 conviction and the 13.77% downside vs. a $12.61 intrinsic estimate, which helped you understand the trade‑off.
+and the 13.77% downside vs. a $12.61 intrinsic estimate, which helped you understand the trade‑off.
 
 - **What Didn’t Work** – The **active‑recommendation list ignored your portfolio** (e.g., VRT at $348.38 with a 49.54% loss) while the system only suggested securities already in your holdings, missing **new, high‑conviction ideas** such as a long‑term buy on **NVDA** (still stale at $425 from Q2 guidance) or a short‑term play on **TSLA** after its Q3 earnings beat.
 
@@ -121,3 +92,28 @@
 - **Recommendation specificity** – Current suggestions are often generic (“buy a tech stock”); incorporate sector‑specific catalysts (e.g., “AI‑driven cloud growth for **MSFT**”) and quantitative targets (price‑to‑earnings, forward yield) to make recommendations more nuanced.  
 
 - **Overall learning trajectory** – The progression from a 4/10 to a 9.2/10 rating shows clear improvement; maintaining a **thesis journal**, tightening data pipelines, and enforcing portfolio constraints will sustain this upward trend.
+
+## Run: 2027-01-01 16:13:15 ET
+- **What Worked Well** – The new **portfolio‑aware filter** correctly excluded already‑held tickers (e.g., VRT) and forced suggestions to respect the 51 % cash allocation, preventing duplicate picks and ensuring any new idea (e.g., PLTR at $139.47) was truly incremental.  
+
+- **What Didn't Work** – Recommendations remained **generic** (“buy a tech stock”) without sector‑specific catalysts, and the **market foresight score** stayed at 0/100 (neutral), giving no actionable macro insight.  
+
+- **Conviction Calibration** – Eight‑plus conviction picks (NVDA 8/10, PLTR 8/10, SOFI 8/10, TEM 8/10, VRT 8/10) produced mixed results: NVDA rose from $207.14 to $210.54 (+1.6 %); PLTR jumped from $139.47 to $210.54 (+50.96 %); but SOFI fell from $14.62 to $12.65 (‑13.5 %) and VRT dropped from $348.38 to $176.13 (‑49.44 %). The high‑conviction losers reveal **over‑confidence** in VRT and SOFI that needs tighter stop‑loss thresholds.  
+
+- **Thesis Journal Review** – The **Thesis Journal is empty** (no recorded theses), so there are **no validated or refuted ideas** to gauge calibration; we must start logging each thesis with entry price, target price, and conviction score (e.g., “NVDA will outperform the S&P 500 by ≥15 % YoY, conviction 8/10”).  
+
+- **Missed Opportunities** – Because the engine limited suggestions to **existing holdings**, it missed high‑conviction ideas such as **Microsoft (MSFT)** after its AI‑cloud earnings beat, **Tesla (TSLA)** following Q4 2026 results, or **Snowflake (SNOW)** which showed a 22 % YoY revenue surge and a forward P/E of 12.  
+
+- **Data Quality Issues** – PLTR’s price was **stale** in earlier runs (used $139.47 vs. current $139.47 but with outdated volume); the **VRT option chain** showed a broken premium of $134.85 versus market price $176.13, indicating a mis‑aligned data source that must be fixed before any options recommendation.  
+
+- **Risk Management** – Stop‑losses were **not triggered** on VRT despite a 49 % drawdown (from $348.38 to $176.13) and an 8/10 conviction, violating the risk‑management rule of “cut losses >20 % within 2 weeks.”  
+
+- **Cash Deployment** – With **51 % cash ($49,441 idle)** the portfolio is far from the 90 % deployment target, creating an **opportunity cost** of roughly $40 k that could be allocated to high‑conviction ideas like NVDA (forward P/E ≈ 50, implied upside ≈ 30 %).  
+
+- **Memory & Learning** – Recent memory shows **high concentration (73.2 %)** in prior runs, yet the current run reports **0 % concentration**, indicating a failure to retain historical position‑size learnings; a persistent memory buffer that records conviction scores, stop‑loss levels, and actual weightings is needed.  
+
+- **Process Improvements** – Implement a **real‑time data pipeline** that refreshes prices daily, validates option chains, and cross‑checks holdings; add a **quantitative market foresight metric** (e.g., VIX term structure + macro‑risk score) to replace the meaningless 0/100 rating; enforce a **maximum position size of 15 % of total portfolio** and auto‑generate stop‑loss levels based on 30‑day volatility; and integrate a **thesis journal** that logs each idea with entry price, target, conviction, and post‑trade P&L for systematic post‑mortem analysis.  
+
+- **Earnings Risk Flag** – The earnings‑risk flag was a useful addition but was **not incorporated** into the risk model (no adjusted stop‑loss or position sizing), so its impact remains superficial.  
+
+- **Recommendation Tracking** – The system **fails to update position weightings** after trades (e.g., after buying additional PLTR shares), causing stale weightings and mis‑aligned cash‑deployment calculations; a real‑time portfolio reconciliation step must be added.

@@ -1,3 +1,24 @@
+# 📊 Recommendation Tracking & Decision Journal
+
+## 📋 Watchlist Recommendations
+| # | Ticker | Entry | Target | Conviction | Status | Current | P&L | Horizon | Source |
+|---|--------|-------|--------|------------|--------|---------|-----|---------|--------|
+| 1 | **PLTR** | $210.54 | TBD | 8/10 |  Active  |  $210.54  |  +0.0%  | Swing 2-8wk | Watchlist |
+| 2 | **SLV** | $38.03 | TBD | 7/10 |  Active  |  $38.03  |  +0.0%  | Medium 3-12mo | Watchlist |
+| 3 | **NVDA** | $134.85 | TBD | 8/10 |  Active  |  $134.85  |  +0.0%  | Medium 3-12mo | Watchlist |
+| 4 | **SES** | $6.40 | TBD | 7/10 |  Active  |  $6.40  |  +0.0%  | Medium 3-12mo | Watchlist |
+| 5 | **PLD** | Market | TBD | 7/10 |  Active  |  Fetching...  |  +0.0%  | Medium 3-12mo | Watchlist |
+
+## 🏦 Alpaca Paper Trading Holdings
+| Ticker | Qty | Avg Cost | Current | P&L |
+|--------|-----|----------|---------|-----|
+| **AVGO** | 20 | $390.80 | $386.85 | -0.0% |
+| **MU** | 7 | $651.61 | $680.03 | +0.0% |
+| **NVDA** | 38 | $207.14 | $134.85 | -0.3% |
+| **PLTR** | 57 | $139.47 | $210.54 | +0.5% |
+| **SOFI** | 523 | $14.62 | $12.65 | -0.1% |
+| **TEM** | 99 | $50.22 | $64.15 | +0.3% |
+| **VRT** | 28 | $348.38 | $176.13 | -0.5% |
 
 
 ## 🏦 Alpaca Holdings (Actual Positions)
@@ -8,6 +29,3 @@
 - 2027-01-01 | SOFI | $14.62 | 523 | 8/10 | Active | $12.65 | -13.50% | Long-term (Alpaca)
 - 2027-01-01 | TEM | $50.22 | 99 | 8/10 | Active | $64.15 | +27.74% | Long-term (Alpaca)
 - 2027-01-01 | VRT | $348.38 | 28 | 8/10 | Active | $176.13 | -49.44% | Long-term (Alpaca)
-
-## 📋 Watchlist Recommendations
-<!-- Agent will update this section with current recommendations -->

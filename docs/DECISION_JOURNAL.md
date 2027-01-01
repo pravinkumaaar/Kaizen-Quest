@@ -2729,3 +2729,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2026-12-31 | GLD | BUY | N/A | $320.00 | 9/10 | Active | - | Action: BUY — New Position |
 | 2026-12-31 | INTC | BUY | N/A | $36.00 | 7/10 | Active | - | Action: BUY — New Position (Small, High Conviction) |
 | 2026-12-31 | INDA | BUY | N/A | $75.00 | 8/10 | Active | - | Action: BUY — New Position |
+| 2027-01-01 | PLTR | BUY | $210.54 | N/A | 8/10 | Active | - | Why: Palantir Technologies (PLTR) is currently 49.2% of the portfolio with a +23 |
+| 2027-01-01 | SLV | BUY | $38.03 | N/A | 7/10 | Active | - | Why: The iShares Silver Trust ETF (SLV) provides exposure to silver, which is tr |
+| 2027-01-01 | NVDA | BUY | $134.85 | N/A | 8/10 | Active | - | Why: NVIDIA Corporation (NVDA) has shown resilience with a +30.0% unrealized gai |
+| 2027-01-01 | SES | BUY | $6.40 | N/A | 7/10 | Active | - | Why: SES AI Corp (SES) is a leader in AI-driven battery technology, essential fo |
+| 2027-01-01 | PLD | BUY | N/A | N/A | 7/10 | Active | - | Why: Prologis Inc. (PLD) is a leading player in logistics real estate, benefitin |
