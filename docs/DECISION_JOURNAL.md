@@ -2737,3 +2737,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2027-01-01 | PLTR | BUY | $210.54 | N/A | 9/10 | Active | - | Why: Palantir has been your best performer (+235.9%) but now represents 49.4% of |
 | 2027-01-01 | EEM | BUY | $41.20 | N/A | 7/10 | Active | - | Why: EM valuations at 12x vs S&P 20x, dollar weakening, and manufacturing PMIs t |
 | 2027-01-01 | MU | BUY | $680.03 | N/A | 8/10 | Active | - | Why: Micron is your 3rd largest holding (+79.5%) - DRAM prices rising 15% QoQ, H |
+| 2027-01-02 | PLTR | BUY | $210.54 | $25.00 | 10/10 | Active | - | Why: PLTR is 50.4% of your portfolio ($108.8K) with a +235.9% gain. No single po |
+| 2027-01-02 | SMCI | BUY | $25.65 | $10.00 | 9/10 | Active | - | Why: -35% unrealized loss, accounting red flags (auditor resignation, delayed 10 |
+| 2027-01-02 | INTC | BUY | N/A | $35.00 | 8/10 | Active | - | Why: Intel at generational lows (P/B 0.9x, P/S 1.8x) with new engineering-led CE |
+| 2027-01-02 | JPM | BUY | N/A | $10.00 | 8/10 | Active | - | Why: Best-in-class global bank: fortress balance sheet (CET1 15%+), 18%+ ROE thr |
+| 2027-01-02 | GLD | BUY | N/A | $325.00 | 7/10 | Active | - | Why: Zero precious metals exposure in a 73% tech/AI concentrated portfolio. Gold |
