@@ -2745,3 +2745,8 @@ Track every investment decision, its reasoning, and outcome.
 | 2027-01-02 | C | BUY | N/A | N/A | 9/10 | Active | - | THESIS: Citigroup is poised for a earnings‑driven rebound as higher‑for‑longer r |
 | 2027-01-02 | ISRG | BUY | N/A | N/A | 8/10 | Active | - | THESIS: Intuitive Surgical will sustain above‑average growth as robotic‑assisted |
 | 2027-01-02 | FCX | BUY | N/A | N/A | 8/10 | Active | - | THESIS: Copper prices are entering a structural uptrend on AI‑driven demand and  |
+| 2027-01-02 | PLTR | BUY | $210.54 | $15.00 | 10/10 | Active | - | Why: PLTR at 49.2% of portfolio is an existential concentration risk. A 20% draw |
+| 2027-01-02 | SMCI | BUY | $25.65 | N/A | 9/10 | Active | - | Why: -35% unrealized loss, accounting irregularities, auditor resignation (EY),  |
+| 2027-01-02 | GLD | BUY | $326.88 | $365.00 | 8/10 | Active | - | Why: Portfolio has 0% precious metals, 72% tech concentration, and negative corr |
+| 2027-01-02 | JPM | BUY | N/A | $285.00 | 7/10 | Active | - | Why: JPM earnings in 12 days (Jan 14). Best-in-class bank fortress balance sheet |
+| 2027-01-02 | INDA | BUY | N/A | $62.00 | 7/10 | Active | - | Why: Portfolio 100% US. India: 7%+ GDP growth, demographic dividend (median age  |
