@@ -2742,3 +2742,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2027-01-02 | INTC | BUY | N/A | $35.00 | 8/10 | Active | - | Why: Intel at generational lows (P/B 0.9x, P/S 1.8x) with new engineering-led CE |
 | 2027-01-02 | JPM | BUY | N/A | $10.00 | 8/10 | Active | - | Why: Best-in-class global bank: fortress balance sheet (CET1 15%+), 18%+ ROE thr |
 | 2027-01-02 | GLD | BUY | N/A | $325.00 | 7/10 | Active | - | Why: Zero precious metals exposure in a 73% tech/AI concentrated portfolio. Gold |
+| 2027-01-02 | C | BUY | N/A | N/A | 9/10 | Active | - | THESIS: Citigroup is poised for a earnings‑driven rebound as higher‑for‑longer r |
+| 2027-01-02 | ISRG | BUY | N/A | N/A | 8/10 | Active | - | THESIS: Intuitive Surgical will sustain above‑average growth as robotic‑assisted |
+| 2027-01-02 | FCX | BUY | N/A | N/A | 8/10 | Active | - | THESIS: Copper prices are entering a structural uptrend on AI‑driven demand and  |

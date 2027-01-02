@@ -3,11 +3,9 @@
 ## 📋 Watchlist Recommendations
 | # | Ticker | Entry | Target | Conviction | Status | Current | P&L | Horizon | Source |
 |---|--------|-------|--------|------------|--------|---------|-----|---------|--------|
-| 1 | **PLTR** | $210.54 | $25.00 | 10/10 |  Active  |  $210.54  |  +0.0%  | Immediate | Watchlist |
-| 2 | **SMCI** | $25.65 | $10.00 | 9/10 |  Active  |  $25.65  |  +0.0%  | Immediate | Watchlist |
-| 3 | **INTC** | Market | $35.00 | 8/10 |  Active  |  Fetching...  |  +0.0%  | Medium (6-18 months) | Watchlist |
-| 4 | **JPM** | Market | $10.00 | 8/10 |  Active  |  Fetching...  |  +0.0%  | Long (1-3 years) | Watchlist |
-| 5 | **GLD** | Market | $325.00 | 7/10 |  Active  |  Fetching...  |  +0.0%  | Long (2-3 years) | Watchlist |
+| 1 | **C** | Market | TBD | 9/10 |  Active  |  Fetching...  |  +0.0%  | Swing | Watchlist |
+| 2 | **ISRG** | Market | TBD | 8/10 |  Active  |  Fetching...  |  +0.0%  | Swing | Watchlist |
+| 3 | **FCX** | Market | TBD | 8/10 |  Active  |  Fetching...  |  +0.0%  | Swing | Watchlist |
 
 ## 🏦 Alpaca Paper Trading Holdings
 | Ticker | Qty | Avg Cost | Current | P&L |
