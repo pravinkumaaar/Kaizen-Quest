@@ -2750,3 +2750,6 @@ Track every investment decision, its reasoning, and outcome.
 | 2027-01-02 | GLD | BUY | $326.88 | $365.00 | 8/10 | Active | - | Why: Portfolio has 0% precious metals, 72% tech concentration, and negative corr |
 | 2027-01-02 | JPM | BUY | N/A | $285.00 | 7/10 | Active | - | Why: JPM earnings in 12 days (Jan 14). Best-in-class bank fortress balance sheet |
 | 2027-01-02 | INDA | BUY | N/A | $62.00 | 7/10 | Active | - | Why: Portfolio 100% US. India: 7%+ GDP growth, demographic dividend (median age  |
+| 2027-01-02 | PLTR | BUY | $210.54 | N/A | 8/10 | Active | - | Why: Palantir has been your biggest winner (+235.9%) but now represents dangerou |
+| 2027-01-02 | ASML | BUY | $850.22 | $38.00 | 8/10 | Active | - | Why: The only EUV lithography provider is trading at 12-month lows despite 30% E |
+| 2027-01-02 | EIDO | BUY | $32.50 | $40.00 | 7/10 | Active | - | Why: Indonesia is the "new China" for manufacturing with 5% GDP growth, young po |

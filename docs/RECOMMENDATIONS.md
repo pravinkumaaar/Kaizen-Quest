@@ -3,11 +3,9 @@
 ## 📋 Watchlist Recommendations
 | # | Ticker | Entry | Target | Conviction | Status | Current | P&L | Horizon | Source |
 |---|--------|-------|--------|------------|--------|---------|-----|---------|--------|
-| 1 | **PLTR** | $210.54 | $15.00 | 10/10 |  Active  |  $210.54  |  +0.0%  | Immediate (risk management) | **Conviction:** 10/10 (not optional) | **Track:** Yes | Watchlist |
-| 2 | **SMCI** | $25.65 | TBD | 9/10 |  Active  |  $25.65  |  +0.0%  | Immediate | **Conviction:** 9/10 | **Track:** Yes | Watchlist |
-| 3 | **GLD** | $326.88 | $365.00 | 8/10 |  Active  |  $326.88  |  +0.0%  | Medium 6-18mo | **Conviction:** 8/10 | **Track:** Yes | Watchlist |
-| 4 | **JPM** | Market | $285.00 | 7/10 |  Active  |  Fetching...  |  +0.0%  | Swing 4-8wk (pre/post earnings) | **Conviction:** 7/10 | **Track:** Yes | Watchlist |
-| 5 | **INDA** | Market | $62.00 | 7/10 |  Active  |  Fetching...  |  +0.0%  | Long 2-3yr | **Conviction:** 7/10 | **Track:** Yes | Watchlist |
+| 1 | **PLTR** | $210.54 | TBD | 8/10 |  Active  |  $210.54  |  +0.0%  | Immediate action | Watchlist |
+| 2 | **ASML** | $850.22 | $38.00 | 8/10 |  Active  |  $850.22  |  +0.0%  | 6-12 months | Watchlist |
+| 3 | **EIDO** | $32.50 | $40.00 | 7/10 |  Active  |  $32.50  |  +0.0%  | 2-3 years | Watchlist |
 
 ## 🏦 Alpaca Paper Trading Holdings
 | Ticker | Qty | Avg Cost | Current | P&L |
